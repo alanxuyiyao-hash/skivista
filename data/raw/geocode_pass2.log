@@ -1,0 +1,24 @@
+pass2 targets: 215
+pass2 10/215 | new:0 | total matched:217 missing:215
+pass2 20/215 | new:1 | total matched:218 missing:214
+pass2 30/215 | new:2 | total matched:219 missing:213
+pass2 40/215 | new:4 | total matched:221 missing:211
+pass2 50/215 | new:6 | total matched:223 missing:209
+pass2 60/215 | new:11 | total matched:228 missing:204
+pass2 70/215 | new:14 | total matched:231 missing:201
+pass2 80/215 | new:15 | total matched:232 missing:200
+pass2 90/215 | new:17 | total matched:234 missing:198
+pass2 100/215 | new:21 | total matched:238 missing:194
+pass2 110/215 | new:22 | total matched:239 missing:193
+pass2 120/215 | new:22 | total matched:239 missing:193
+pass2 130/215 | new:22 | total matched:239 missing:193
+pass2 140/215 | new:22 | total matched:239 missing:193
+pass2 150/215 | new:23 | total matched:240 missing:192
+pass2 160/215 | new:24 | total matched:241 missing:191
+pass2 170/215 | new:27 | total matched:244 missing:188
+pass2 180/215 | new:27 | total matched:244 missing:188
+pass2 190/215 | new:27 | total matched:244 missing:188
+pass2 200/215 | new:27 | total matched:244 missing:188
+pass2 210/215 | new:28 | total matched:245 missing:187
+PASS2 DONE | new:29 | matched:246 converted:5 kept:20 missing:186
+still missing: ["hefei-hotsnow","lianhuashan-jinzhai","sijiliuyuan","badaling","beijing-qiaobo","guojia-gaoshan","huabin","jingzhihu","lianhuashan-shunyi","shijinglong","wanlong-bayi","xishan","xuedu","yunfoshan","yunju","chongqing-hotsnow","dafengbao","fuzhou-zuohai-guangnian","hubei-ningde","jinraoshan","xiamen-maluanwan","xiamen-snowone","baiyin-base","baolongshan-fenghuangling","qingjuanshan","taerwan","wenshushan","xuanbi","lianzhou","shenzhen-jinxiu-zhonghua","shenzhen-karoo","liuzhou-sunac","qiyuling","taiyangping","yunding","liuliu-tianyuan","nangaoji","qianxi-fenghuangshan","qinhuang-gudao","shuangyanshan","tiannv-xiaozhen","zhengding-hotsnow","dahongzhai","dangyangyu","wulongshan","bachagou","harbin-hotsnow","linkou-feiyan","mingren","shihoushan","touyizhuang","wangyunfeng","wofoshan","xinhongji","xuanyangling","yabuli-haohanpo","yabuli-xuedu","yilan-danqinghu","yingshanhong","yinhushan","yuquan-dongao","yuquan-luminggu","yuquan-shuangxue","yuquan-xingwang","yuquan-yufeng","sanjiaoshan","shennongjia-longjiangping","shennongjia-zhonghe","wuhan-ws-hotsnow","xianning-jihua","dongshanfeng","liuyang-ruixiang","qixingshan","ziquejie","changbaishan-nanshan","lujiaocun","mantianxing","qianyehu","qilinshan","xianfeng","xuexiang-yanbian","dajingshan","dugongshan","huxi-donghai","shuimo-danian","suzhou-hotsnow","tashanhu","wuxi-hotsnow","yuanboyuan-xuzhou","ganzhou-taidi","qixingling","dalian-xuesiji","hongxigu","jinshi-tangfeng","lvyuan-xiaomaju","shenyang-longzhimeng","arxan","dahewan","daihai","daogu-nanshan","fenghuangshan-yakeshi","hailar-dongshan","jiuchenggong","kunlun","ouxiang-jiujiu","taiwei","helanshan-yanhua","mingcuihu","suyukou","yahao","caihong-buluo","qili-huahai","zhaobishan","baoshan-zibo","dixia-hualang","fulaiqing","jinan-qibu-hotsnow","jinan-zhangqiu","nanli-bijie","tiantai-jimo","wenwangshan-bijie","yuejishan","baimasi","caiwei","caoxihe","delan","donghuashan","dongyishan","fengqi","hongyaxia","jiulongshan-linfen","jiurun","meiyuan-nanshan","nanshan-xinjing","qingliangshan-shuozhou","wolongshan-datong","wulong","xiaoshizi","xiling","xinanshan","yongji-nanshan","baoji-bijie","jinyanan","longquan","longweipo","qinling-siji","xian-hotsnow","xian-jihua","yuanjiacun","ziboshan","shanghai-songjiang-hotsnow","shanghai-yinqixing","bashan-luopanding","qiongqia","shenmulei","yueba","riduo","baiyun","dujia-nanshan","dushanzi-bingfeng","fuhai-mogui","hongshulin","huocheng-fushoushan","kalajun","karamay-longshan","nalati","nalati-hayinsai","qinggeli-langshan","sayram-lake","weisite","wenquan-cross","wukesong","wuqia-yunfeng","yangguang","yekaxia","yiligedai","qixingxue","hangzhou-hotsnow","hangzhou-xuejixing","huzhou-longzhimeng","lishui-nanminghu","taizhou-hotsnow","taizhou-tiantaishan","wencheng-tianebao","wenzhou-qite","wenzhou-zhongti"]

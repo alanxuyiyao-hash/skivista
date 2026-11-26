@@ -1,0 +1,4494 @@
+{
+  "resorts": [
+    {
+      "id": "silk-road",
+      "name_official": "丝绸之路国际度假区",
+      "aliases": [
+        "丝绸之路国际滑雪场",
+        "丝绸之路山地度假区",
+        "Silk Road International Ski Resort"
+      ],
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "乌鲁木齐县",
+      "location": {
+        "lat": 43.4361118,
+        "lng": 87.4150851,
+        "system": "GCJ02",
+        "source": "雪纳瑞雪场页高德地图POI（近似中心点） https://www.xuenarui.com/resorts/59"
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "滑雪仅冬季运营（约11月中旬至次年3月底/4月初），夏季为山地度假项目",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 21,
+        "total_length_km": 30.1,
+        "vertical_m": 700,
+        "lifts_count": 8,
+        "area_hectares": 170,
+        "summit_elev_m": 2500,
+        "base_elev_m": 1800
+      },
+      "opened_year": 2003,
+      "notes": "5S级滑雪场，乌鲁木齐南山滑雪旅游度假地核心。知名高级道：玄奘大道（最大坡度37°、坡长2600米）、艾文大道、非常道。落差口径不一（早期资料460/500米，2025年中国日报报道最高海拔2500米、落差700多米，与海拔1800-2500米区间一致）。雪道面积170万平方米，道外野雪约360万平方米。缆车8条（含3条高速缆车，8人吊厢观光高速缆车直达2500米山顶）。；雪道数口径不一：21条/30.1km（2022冬鼎奖官方受访）、12条（2025新疆文旅厅）、20余条（2025乌鲁木齐市政府）；原记录23条/61km系可可托海数据误植，已纠正。具名高山道6条全收录，其余为初中级区编号道",
+      "sources": [
+        "https://new.qq.com/rain/a/20251021A02WM000",
+        "https://cnews.chinadaily.com.cn/a/202511/21/WS691fbaf1a310942cc4992924.html",
+        "https://www.xuenarui.com/resorts/59",
+        "https://m.wlmq.bendibao.com/xiuxian/66858.shtm",
+        "https://news.sina.cn/j_uc.d.html?docid=iznezxs3465312",
+        "https://m.toutiao.com/article/7185458214472024636/",
+        "http://wlt.xinjiang.gov.cn/wlt/5sjhxc/202506/9d14f10ff11c46a1b261adaa791ae3f5.shtml",
+        "http://www.urumqi.gov.cn/wlmqs/c119055/202512/b599767938304b7e91d2c59614307614.shtml"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "tianshan-tianchi",
+      "name_official": "天山天池国际滑雪场",
+      "aliases": [
+        "天山国际滑雪场"
+      ],
+      "province": "新疆维吾尔自治区",
+      "city": "昌吉回族自治州",
+      "district": "阜康市",
+      "location": {
+        "lat": 43.9673442,
+        "lng": 88.0677671,
+        "system": "GCJ02",
+        "source": "雪纳瑞雪场页高德地图POI（近似中心点） https://www.xuenarui.com/resorts/395"
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营（约12月上旬至次年3月中旬）",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 7,
+        "total_length_km": 15,
+        "vertical_m": 420,
+        "lifts_count": 6,
+        "area_hectares": null,
+        "summit_elev_m": 1980,
+        "base_elev_m": 1200
+      },
+      "opened_year": null,
+      "notes": "5S级，新天集团投资，位于天山天池5A级景区脚下花儿沟。第十三届全国冬季运动会雪上赛事举办地。1号道长1.8公里（曾称新疆最长专业雪道），另有越野雪道、赛事级单板U型池。雪具大厅建筑面积24000平方米。缆车口径：雪纳瑞记6条；早期资料为高速四人观光缆车2条+拖牵2条+魔毯2条。最高海拔1980米为雪纳瑞数据，场址海拔约1200米。",
+      "sources": [
+        "https://www.fk.gov.cn/xwzx/bmdt/918393.htm",
+        "https://baike.baidu.com/item/%E5%A4%A9%E5%B1%B1%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/2759357",
+        "https://www.xuenarui.com/resorts/395",
+        "http://wlt.shanxi.gov.cn/zxw/zh/webpage/theme/fukang/scenic.shtml?id=2"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jiangjunshan",
+      "name_official": "将军山国际滑雪度假区",
+      "aliases": [
+        "将军山滑雪场",
+        "阿勒泰将军山滑雪场"
+      ],
+      "province": "新疆维吾尔自治区",
+      "city": "阿勒泰地区",
+      "district": "阿勒泰市",
+      "location": {
+        "lat": 47.8318973,
+        "lng": 88.1580069,
+        "system": "GCJ02",
+        "source": "雪纳瑞雪场页高德地图POI（近似中心点） https://www.xuenarui.com/index.php/resorts/70"
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，有效雪期10月下旬至次年4月初，开放夜场",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 72,
+        "total_length_km": 70,
+        "vertical_m": 460,
+        "lifts_count": 8,
+        "area_hectares": 185,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "全国唯一坐落于城市中的高山滑雪场，距阿勒泰市区约10分钟车程。2条雪道通过国际雪联（FIS）认证。雪道数口径：2025年10月腾讯新闻72条/70公里，雪纳瑞61条/65公里。造雪面积185万平方米，道外野雪逾300万平方米。缆车8条、魔毯8条，每小时运力约16000人。BK滑雪公园、心流全线公园、业余U型池等地形； 附近萨尔阔布建有国家级越野/冬季两项训练基地及HS106/75/40/20跳台群。；雪道数口径：官方简介2023-2025为61条/65km（2025-07另称在建10条），2024-12起营销口径72条/70km，2026-27雪季开板又增6条；无官方逐条雪道图，差额为编号变体/连接道/道外野雪/跳台赛道。现表收录59条",
+      "sources": [
+        "https://new.qq.com/rain/a/20251021A02WM000",
+        "https://www.xuenarui.com/index.php/resorts/70",
+        "https://m.sohu.com/a/1087628886_122739158/",
+        "https://www.aksxw.com/sy/rdxw/xj/202507/t20250709_29497343.html",
+        "https://www.xj.chinanews.com.cn/shipin/2026-11-06/detail-ihfmttrw8663156.shtml",
+        "https://www.sohu.com/a/837688837_122139028"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "kekutuohai",
+      "name_official": "可可托海国际滑雪度假区",
+      "aliases": [
+        "可可托海国际滑雪场",
+        "阿尔泰山可可托海国际滑雪场",
+        "可可托海滑雪场"
+      ],
+      "province": "新疆维吾尔自治区",
+      "city": "阿勒泰地区",
+      "district": "富蕴县",
+      "location": {
+        "lat": 47.1825591,
+        "lng": 90.0659507,
+        "system": "GCJ02",
+        "source": "雪纳瑞雪场页高德地图POI（近似中心点） https://www.xuenarui.com/skiresort/62.html"
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "全国开板最早、封板最晚的雪场之一，雪季约10月至次年5月",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 23,
+        "total_length_km": 61,
+        "vertical_m": 1350,
+        "lifts_count": 8,
+        "area_hectares": 193,
+        "summit_elev_m": 3100,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "第二批国家级滑雪旅游度假地（2023年），位于可可托海5A级景区/世界地质公园内，距可可托海镇约18公里。宝石大道全长9.7公里、纵穿林海，为国内最长机压雪道之一；黑钻道高差约222-227米、最大坡度71.28%（国内最陡）。规划雪道80条/121公里。雪道面积193万平方米，野雪专区592万平方米。落差口径：山体落差1200米（雪道区最低1900米），最大垂直落差1350米（2025年官方媒体）。另有资料称44条雪道，取23条已建成口径。",
+      "sources": [
+        "https://new.qq.com/rain/a/20251021A02WM000",
+        "https://m.163.com/dy/article/L7DVUV0P0529SL28.html",
+        "http://m.wlmq.bendibao.com/xiuxian/69000.shtm",
+        "https://www.xuenarui.com/skiresort/62.html"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jikepulin",
+      "name_official": "吉克普林国际滑雪度假区",
+      "aliases": [
+        "禾木吉克普林国际滑雪场",
+        "禾木滑雪场",
+        "吉克普林国际滑雪场",
+        "Jikepulin International Ski Resort"
+      ],
+      "province": "新疆维吾尔自治区",
+      "city": "阿勒泰地区",
+      "district": "布尔津县",
+      "location": {
+        "lat": 48.610399,
+        "lng": 87.5579718,
+        "system": "GCJ02",
+        "source": "雪纳瑞雪场页高德地图POI（近似中心点） https://www.xuenarui.com/index.php/resorts/63"
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "雪季约11月中旬至次年4月底（部分资料10月至5月），夏季缆车观光",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 103,
+        "total_length_km": 108,
+        "vertical_m": 1466,
+        "lifts_count": 8,
+        "area_hectares": 392,
+        "summit_elev_m": 2848,
+        "base_elev_m": null
+      },
+      "opened_year": 2021,
+      "notes": "位于喀纳斯5A景区禾木乡禾木村东侧约5公里。国内垂直落差最大（1466米）、单条雪道最长（11.176公里）的雪场，8条雪道落差超1000米（吉克普林道、可可托海道、将军山道、野卡峡道、洪巴斯道、泰加林道、金莲花道、青格里道）。103条雪道含22条机压道+81条天然地形道、12条FIS认证赛道、28条野雪道；雪道面积392公顷（含野雪道110公顷），道外野雪区大于2500公顷。规划索道18条，已建成8条（2025-26雪季口径，早期7条），魔毯4条。FWT世界野雪巡回赛举办地，国家级滑雪旅游度假地。2025年12月曾发生道外雪崩事故。",
+      "sources": [
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=3223273627",
+        "https://baike.baidu.com/item/%E5%90%89%E5%85%8B%E6%99%AE%E6%9E%97%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/64002760",
+        "https://www.xuenarui.com/index.php/resorts/63",
+        "http://m.wlmq.bendibao.com/xiuxian/69000.shtm",
+        "https://new.qq.com/rain/a/20251114A06VAV00"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "yekaxia",
+      "name_official": "野卡峡野雪公园",
+      "aliases": [
+        "野卡峡滑雪场",
+        "阿尔泰山野卡峡国际滑雪场",
+        "野卡峡野雪"
+      ],
+      "province": "新疆维吾尔自治区",
+      "city": "阿勒泰地区",
+      "district": "阿勒泰市",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "以野雪/雪猫滑雪为主，有效雪期9月下旬至次年5月下旬（约200余天）",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": 1400,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": 3400,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "位于阿勒泰市至禾木公路58公里处，距阿勒泰机场约62公里。3个峡谷5座山7面坡，山下海拔1900-2000米、山顶3000-3400米，有效高差（大于15°坡）1000-1400米，积雪厚2-3米。规划滑雪面积200余平方公里。阿勒泰'四区一园'冰雪体系中的野雪公园，与将军山联动。无固定索道资料，以雪地摩托/压雪车运送为主（待核实）。",
+      "sources": [
+        "https://baike.baidu.com/item/%E9%87%8E%E5%8D%A1%E5%B3%A1%E6%BB%91%E9%9B%AA/24397251",
+        "https://you.ctrip.com/travels/china110000/4082214.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "qinggeli-langshan",
+      "name_official": "青格里狼山国际滑雪场",
+      "aliases": [
+        "青格里狼山国际滑雪度假区",
+        "狼山滑雪场"
+      ],
+      "province": "新疆维吾尔自治区",
+      "city": "阿勒泰地区",
+      "district": "青河县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "雪季约11月至次年5月；2026-2027雪季11月7日试运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 13,
+        "total_length_km": 19,
+        "vertical_m": 640,
+        "lifts_count": 2,
+        "area_hectares": 160,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": 2022,
+      "notes": "4S级，位于青河县青格里狼山景区内，距县城约12公里。造雪面积160万平方米（称全国第三），高级道垂直落差640米。'狼王道'坡度39.9°，称全国最陡机压雪道之一。分A/B两区，规划42条雪道，已建成13条（含雪圈道口径不一：另有资料9条/11条），索道2条，B区规划新增缆车。山顶有瑙云烽火台。",
+      "sources": [
+        "http://www.altxw.com/tj/202512/t20251226_32238842.html",
+        "https://new.qq.com/rain/a/20251217A06H6C00",
+        "http://wlmq.bendibao.com/xiuxian/20251117/66598.shtm",
+        "https://www.xuenarui.com/resorts/220"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "baiyun",
+      "name_official": "白云国际滑雪场度假区",
+      "aliases": [
+        "白云滑雪场",
+        "白云国际滑雪场"
+      ],
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "乌鲁木齐县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营（约11月中旬至次年3月底），有夜场",
+      "website": null,
+      "official_accounts": {
+        "wechat": "白云滑雪场",
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 13,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": 2,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": 1997,
+      "notes": "5S级，乌鲁木齐县水西沟镇东湾村老虎沟，距市中心约45公里，占地2000余亩。初/中/高级及越野雪道共13条（另有资料称含雪圈道8条），缆车2条、魔毯4条。2024年新增200亩越野滑雪基地并优化夜场灯光。滑雪学校含前国家队教练。乌鲁木齐最早的大众滑雪场之一，适合初学者。",
+      "sources": [
+        "https://baike.baidu.com/item/%E7%99%BD%E4%BA%91%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/12650719",
+        "https://www.baigolf.com/skiing.php?act=skiing_info&skiing_id=706",
+        "https://new.qq.com/rain/a/20251114A06VAV00",
+        "https://finance.sina.com.cn/jjxw/2026-11-16/doc-iniyxchy8899809.shtml"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "weisite",
+      "name_official": "维斯特滑雪场",
+      "aliases": [],
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 12,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "水磨沟区温泉东路287号，离乌鲁木齐市区最近的滑雪场，场地总面积24万平方米，初/中/高级雪道及雪圈道共12条，紧邻温泉酒店。适合初学者。",
+      "sources": [
+        "https://zhidao.baidu.com/question/470510229207271325/answer/5077173167",
+        "http://m.wlmq.bendibao.com/xiuxian/54152.shtm"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "hongshulin",
+      "name_official": "新疆红树林国际滑雪度假区",
+      "aliases": [
+        "红树林国际滑雪度假区"
+      ],
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "新建雪场，仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "水磨沟区石人子沟街道观景台。规划建设13条雪道，分A/B两区（A区核心滑雪区）。开板时间口径不一：乌鲁木齐本地宝载1月11日建成开板首滑，大众点评2026年1月称'今冬新增'，开业年份待核实。",
+      "sources": [
+        "http://wlmq.bendibao.com/xiuxian/20251010/66232.shtm",
+        "https://m.dianping.com/ugcdetail/320036927?bizType=29"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yangguang",
+      "name_official": "阳光滑雪场",
+      "aliases": [
+        "乌鲁木齐阳光滑雪场"
+      ],
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "乌鲁木齐县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": 2003,
+      "notes": "乌鲁木齐县水西沟镇羊圈沟风景区，相对小众、雪道较宽，设专用越野滑雪雪道，适合新手和家庭。",
+      "sources": [
+        "https://zhidao.baidu.com/question/470510229207271325/answer/5077173167",
+        "https://finance.sina.com.cn/jjxw/2026-11-16/doc-iniyxchy8899809.shtml"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wukesong",
+      "name_official": "五棵松滑雪场",
+      "aliases": [],
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "乌鲁木齐县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，2026-2027雪季筹备开板中",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "乌鲁木齐南山小型雪场，详见乌鲁木齐晚报2026年11月报道。",
+      "sources": [
+        "https://finance.sina.com.cn/jjxw/2026-11-16/doc-iniyxchy8899809.shtml"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "dujia-nanshan",
+      "name_official": "度假南山大众滑雪场",
+      "aliases": [],
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "乌鲁木齐县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，2026-2027雪季筹备开板中",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "乌鲁木齐南山小型大众雪场，名称按乌鲁木齐晚报报道原文。",
+      "sources": [
+        "https://finance.sina.com.cn/jjxw/2026-11-16/doc-iniyxchy8899809.shtml"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "nalati",
+      "name_official": "那拉提国际滑雪场",
+      "aliases": [
+        "伊犁那拉提滑雪场",
+        "那拉提滑雪场"
+      ],
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "新源县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "4S级旅游滑雪场（新疆文旅厅名录），新源县别斯托别乡哈木斯特村，那拉提景区周边。",
+      "sources": [
+        "https://m.maigoo.com/news/649844.html",
+        "https://news.sina.cn/j_uc.d.html?docid=mzzpyuc6962153"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nalati-hayinsai",
+      "name_official": "那拉提哈茵赛滑雪场",
+      "aliases": [],
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "新源县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "见于文旅部冰雪旅游精品线路名单，运营详情待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "那拉提哈茵赛民俗村附近小型雪场。",
+      "sources": [
+        "https://news.sina.cn/j_uc.d.html?docid=mzzpyuc6962153"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "huocheng-fushoushan",
+      "name_official": "霍城福寿山滑雪场",
+      "aliases": [],
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍城县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "见于文旅部冰雪旅游精品线路名单，运营详情待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "霍城福寿山景区小型雪场。",
+      "sources": [
+        "https://news.sina.cn/j_uc.d.html?docid=mzzpyuc6962153"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "yiligedai",
+      "name_official": "伊力格代滑雪场",
+      "aliases": [],
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "见于文旅部冰雪旅游精品线路名单，运营详情待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": null,
+      "sources": [
+        "https://news.sina.cn/j_uc.d.html?docid=mzzpyuc6962153"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "kalajun",
+      "name_official": "喀拉峻滑雪场",
+      "aliases": [],
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "特克斯县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "见于文旅部冰雪旅游精品线路名单，运营详情待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "喀拉峻景区（特克斯县）冬季滑雪项目。",
+      "sources": [
+        "https://news.sina.cn/j_uc.d.html?docid=mzzpyuc6962153"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "sayram-lake",
+      "name_official": "赛里木湖国际滑雪度假区",
+      "aliases": [
+        "赛里木湖国际滑雪场"
+      ],
+      "province": "新疆维吾尔自治区",
+      "city": "博尔塔拉蒙古自治州",
+      "district": "博乐市",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "2025-2026雪季已开板",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": 1314,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": 3539,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "位于赛里木湖5A级景区东南角，最高海拔3539米、最大垂直落差1314米，平均海拔居全国雪场之首（2025年11月腾讯新闻/新疆是个好地方）。新建大雪场，雪道明细待补。",
+      "sources": [
+        "https://new.qq.com/rain/a/20251114A06VAV00",
+        "https://news.sina.cn/j_uc.d.html?docid=mzzpyuc6962153"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wenquan-cross",
+      "name_official": "温泉越野滑雪场",
+      "aliases": [],
+      "province": "新疆维吾尔自治区",
+      "city": "博尔塔拉蒙古自治州",
+      "district": "温泉县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "见于文旅部冰雪旅游精品线路名单，以越野滑雪为主，详情待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": null,
+      "sources": [
+        "https://news.sina.cn/j_uc.d.html?docid=mzzpyuc6962153"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "fuhai-mogui",
+      "name_official": "福海海上魔鬼城滑雪场",
+      "aliases": [],
+      "province": "新疆维吾尔自治区",
+      "city": "阿勒泰地区",
+      "district": "福海县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "见于文旅部冰雪旅游精品线路名单，运营详情待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "福海海上魔鬼城景区冬季滑雪项目。",
+      "sources": [
+        "https://news.sina.cn/j_uc.d.html?docid=mzzpyuc6962153"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "karamay-longshan",
+      "name_official": "克拉玛依龙山滑雪场",
+      "aliases": [
+        "龙山滑雪场（克拉玛依）"
+      ],
+      "province": "新疆维吾尔自治区",
+      "city": "克拉玛依市",
+      "district": "克拉玛依区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "4S级旅游滑雪场（新疆文旅厅名录），克拉玛依区准噶尔路6号。注意与兰州皋兰龙山国际滑雪场同名不同场。",
+      "sources": [
+        "https://m.maigoo.com/news/649844.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "dushanzi-bingfeng",
+      "name_official": "独山子冰峰滑雪场",
+      "aliases": [
+        "冰峰滑雪场"
+      ],
+      "province": "新疆维吾尔自治区",
+      "city": "克拉玛依市",
+      "district": "独山子区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "4S级旅游滑雪场（新疆文旅厅名录），独山子区217国道旁。",
+      "sources": [
+        "https://m.maigoo.com/news/649844.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "wuqia-yunfeng",
+      "name_official": "乌恰县云峰滑雪场",
+      "aliases": [
+        "云峰滑雪场"
+      ],
+      "province": "新疆维吾尔自治区",
+      "city": "克孜勒苏柯尔克孜自治州",
+      "district": "乌恰县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "4S级旅游滑雪场（新疆文旅厅名录），乌恰县黑孜苇乡阿依布拉克村。",
+      "sources": [
+        "https://m.maigoo.com/news/649844.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "xinglongshan",
+      "name_official": "兰州兴隆山滑雪场",
+      "aliases": [
+        "兴隆山滑雪场"
+      ],
+      "province": "甘肃省",
+      "city": "兰州市",
+      "district": "榆中县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营（约11月底至次年3月上旬）",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": 85,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "甘肃省首家滑雪场，榆中县兴隆山村，距兰州市区38公里，占地227亩。一期2条中初级雪道总长760米（另有资料称含雪圈道全长1500米），垂直落差85米，最大坡度30°。2012年雪季新增1条初级道。",
+      "sources": [
+        "https://wapbaike.baidu.com/item/%E7%94%98%E8%82%83%E6%BB%91%E9%9B%AA%E5%9C%BA/18259722?from=2001k",
+        "https://m.ctrip.com/webapp/you/guides/new/231/40490.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "daqingshan",
+      "name_official": "兰州安宁大青山滑雪场",
+      "aliases": [
+        "安宁滑雪场",
+        "西北高原（兰州）滑雪场"
+      ],
+      "province": "甘肃省",
+      "city": "兰州市",
+      "district": "安宁区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 6,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "兰州市安宁区孔家崖费家营大青山，占地600亩，6条雪道，曾称西北规模最大现代滑雪场（宣传口径）。",
+      "sources": [
+        "https://wapbaike.baidu.com/item/%E7%94%98%E8%82%83%E6%BB%91%E9%9B%AA%E5%9C%BA/18259722?from=2001k",
+        "https://m.ctrip.com/webapp/you/guides/new/231/40490.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "longshan",
+      "name_official": "龙山国际滑雪场",
+      "aliases": [
+        "兰州龙山滑雪场",
+        "皋兰龙山国际滑雪场"
+      ],
+      "province": "甘肃省",
+      "city": "兰州市",
+      "district": "皋兰县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 13,
+        "total_length_km": 15,
+        "vertical_m": 300,
+        "lifts_count": null,
+        "area_hectares": 40,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "皋兰县什川镇，毗邻万亩梨园。造雪面积40万平方米，垂直落差300米，雪道总长15公里：高级道1条、中级道6条、初级道2条、魔毯练习道4条（甘肃日报2026年1月）。注意与克拉玛依龙山滑雪场同名不同场。",
+      "sources": [
+        "https://www.gscn.com.cn/tourism/system/2026/01/04/013437731.shtml",
+        "https://gs.ifeng.com/c/8pdrR1oeP4i"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "songmingyan",
+      "name_official": "松鸣岩国际滑雪场",
+      "aliases": [
+        "甘肃松鸣岩户外健身训练基地",
+        "临夏松鸣岩滑雪场"
+      ],
+      "province": "甘肃省",
+      "city": "临夏回族自治州",
+      "district": "和政县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，夏季为避暑度假景区",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 12,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "和政县松鸣岩4A级景区旁，距临夏市45公里、兰州120公里。占地1350亩，总造雪20多万平方米（一期造雪6万平方米）。雪道12条总长2000多米（高级1/中级2/初级2/环形1/雪圈1/练习1/猫跳2/波浪2）；2026年甘肃日报口径为高级3/中级2/初级4/练习2。运力：魔毯5条、高级道缆车1条、拖牵1条。单板公园1处。",
+      "sources": [
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=2220427651",
+        "https://www.zxzidian.com/nst/eWOI.html",
+        "https://gs.ifeng.com/c/8pdrR1oeP4i"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "baolongshan-fenghuangling",
+      "name_official": "抱龙山凤凰岭滑雪场",
+      "aliases": [
+        "永靖抱龙山凤凰岭滑雪场",
+        "甘肃抱龙山凤凰岭滑雪场",
+        "凤凰岭滑雪场"
+      ],
+      "province": "甘肃省",
+      "city": "临夏回族自治州",
+      "district": "永靖县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": 400,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "永靖县抱龙山，练习/初/中/高级雪道齐全，高级道垂直落差400米，配索道及魔毯。宣传称横跨陕甘宁规模较大高山滑雪场（待核实）。",
+      "sources": [
+        "https://wapbaike.baidu.com/item/%E7%94%98%E8%82%83%E6%BB%91%E9%9B%AA%E5%9C%BA/18259722?from=2001k",
+        "https://www.gscn.com.cn/tourism/system/2026/01/04/013437731.shtml",
+        "https://zhidao.baidu.com/question/1896431803424882588.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "qingjuanshan",
+      "name_official": "天水青鹃山滑雪场",
+      "aliases": [
+        "青鹃山滑雪场"
+      ],
+      "province": "甘肃省",
+      "city": "天水市",
+      "district": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "青鹃山旅游度假区内，设初/中级雪道及魔毯，有滑雪学校。",
+      "sources": [
+        "https://wapbaike.baidu.com/item/%E7%94%98%E8%82%83%E6%BB%91%E9%9B%AA%E5%9C%BA/18259722?from=2001k",
+        "https://zhidao.baidu.com/question/1896431803424882588.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "qilianshan",
+      "name_official": "张掖祁连山国际滑雪场",
+      "aliases": [
+        "祁连山滑雪场"
+      ],
+      "province": "甘肃省",
+      "city": "张掖市",
+      "district": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，夏季缆车观光",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "祁连山北麓，近祁连山9号公路/巴尔斯生态旅游区，张掖市冰雪旅游重点项目。以滑雪为主、娱雪为辅。",
+      "sources": [
+        "https://zhidao.baidu.com/question/1896431803424882588.html",
+        "https://mbd.baidu.com/newspage/data/landingshare?context=%7B%22nid%22:%22news_9622524272675893085%22,%22sourceFrom%22:%22wise_feedlist%22%7D"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wenshushan",
+      "name_official": "张掖文殊山滑雪场",
+      "aliases": [
+        "文殊山滑雪场"
+      ],
+      "province": "甘肃省",
+      "city": "张掖市",
+      "district": "肃南裕固族自治县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "运营状态待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "肃南县祁丰藏族乡文殊山景区，占地约3.2万平方米，曾称甘肃第三家高山国际滑雪场。",
+      "sources": [
+        "https://zhuanlan.zhihu.com/p/673869654"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "taerwan",
+      "name_official": "武威塔儿湾滑雪场",
+      "aliases": [
+        "凉州塔儿湾滑雪场",
+        "塔儿湾祁连冰雪嘉年华"
+      ],
+      "province": "甘肃省",
+      "city": "武威市",
+      "district": "凉州区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "武威凉州塔儿湾景区冬季滑雪/冰雪嘉年华项目。",
+      "sources": [
+        "https://zhuanlan.zhihu.com/p/673869654",
+        "https://wapbaike.baidu.com/item/%E7%94%98%E8%82%83%E6%BB%91%E9%9B%AA%E5%9C%BA/18259722?from=2001k"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "wushaoling",
+      "name_official": "天祝乌鞘岭国际滑雪场",
+      "aliases": [
+        "乌鞘岭国际滑雪场"
+      ],
+      "province": "甘肃省",
+      "city": "武威市",
+      "district": "天祝藏族自治县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "资料仅见规划/招商介绍，是否建成运营待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "规划含服务区、度假休闲区、藏族文化风情街等。",
+      "sources": [
+        "https://zhidao.baidu.com/question/1896431803424882588.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "xuanbi",
+      "name_official": "嘉峪关悬壁长城四季滑雪场",
+      "aliases": [
+        "悬壁滑雪场",
+        "悬壁长城四季滑雪场"
+      ],
+      "province": "甘肃省",
+      "city": "嘉峪关市",
+      "district": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "旱雪场，采用旱雪技术全年运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "悬壁长城景区旁，旱雪（非真雪）四季运营，建模时注意区分。",
+      "sources": [
+        "https://wapbaike.baidu.com/item/%E7%94%98%E8%82%83%E6%BB%91%E9%9B%AA%E5%9C%BA/18259722?from=2001k",
+        "https://mbd.baidu.com/newspage/data/landingshare?context=%7B%22nid%22:%22news_9622524272675893085%22,%22sourceFrom%22:%22wise_feedlist%22%7D"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "baiyin-base",
+      "name_official": "白银国家雪上项目训练基地",
+      "aliases": [],
+      "province": "甘肃省",
+      "city": "白银市",
+      "district": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "专业训练基地（越野/冬季两项类），对外开放情况待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "称西北规模较大的专业雪上训练场地。",
+      "sources": [
+        "https://wapbaike.baidu.com/item/%E7%94%98%E8%82%83%E6%BB%91%E9%9B%AA%E5%9C%BA/18259722?from=2001k"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "kangle",
+      "name_official": "大通康乐滑雪场",
+      "aliases": [
+        "康乐山庄滑雪场",
+        "鹞子沟康乐山庄滑雪场"
+      ],
+      "province": "青海省",
+      "city": "西宁市",
+      "district": "大通回族土族自治县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 6,
+        "total_length_km": 0.8,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "大通县东峡镇鹞子沟国家森林公园（3A）内，距西宁约53-60公里。6条滑雪道、长度约800米，雪期长、雪质松软，另有雪地摩托等娱雪项目。",
+      "sources": [
+        "https://www.sohu.com/a/750995719_121106869",
+        "http://www.moa.gov.cn/ztzl/2023_dnq/202312/t20231208_6442341.htm",
+        "https://m.8264.com/xuechang-1624752.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jindishun",
+      "name_official": "大通金帝顺滑雪场",
+      "aliases": [
+        "东峡金帝顺滑雪场"
+      ],
+      "province": "青海省",
+      "city": "西宁市",
+      "district": "大通回族土族自治县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": 1,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "大通县鹞子沟3A级国家森林公园内，初/中级标准滑雪道全长1000米，配滑雪专用传送电梯（魔毯）。",
+      "sources": [
+        "https://zhidao.baidu.com/question/509665152229320404.html",
+        "https://m.ctrip.com/html5/you/travels/youyouctripstar100032/4046963.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "laoyeshan",
+      "name_official": "大通老爷山滑雪场",
+      "aliases": [
+        "老爷山滑雪场"
+      ],
+      "province": "青海省",
+      "city": "西宁市",
+      "district": "大通回族土族自治县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "大通县老爷山4A级景区后山。",
+      "sources": [
+        "https://m.ctrip.com/html5/you/travels/youyouctripstar100032/4046963.html",
+        "https://zhuanlan.zhihu.com/p/673869654"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "qutan",
+      "name_official": "乐都瞿昙国际滑雪场",
+      "aliases": [
+        "瞿昙国际滑雪场"
+      ],
+      "province": "青海省",
+      "city": "海东市",
+      "district": "乐都区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "青海省体育局认定的标准化滑雪场，距西宁约85公里，高/中/初级雪道结合，可容纳千人滑雪，近瞿昙寺。",
+      "sources": [
+        "http://yjt.qinghai.gov.cn/Mobile/Article.html?lmid=117&sjid=14705&type=0",
+        "https://m.dianping.com/ugcdetail/142186584?bizType=29"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "caihong-buluo",
+      "name_official": "互助彩虹部落土族园滑雪场",
+      "aliases": [
+        "彩虹部落滑雪场"
+      ],
+      "province": "青海省",
+      "city": "海东市",
+      "district": "互助土族自治县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，景区内冬季滑雪/戏雪项目",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "互助县威远镇彩虹大道彩虹部落土族园内，雪上飞碟、雪橇、山地滑雪等项目。",
+      "sources": [
+        "http://yjt.qinghai.gov.cn/Mobile/Article.html?lmid=117&sjid=14705&type=0",
+        "https://zhuanlan.zhihu.com/p/673869654"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "zhaobishan",
+      "name_official": "门源照壁山滑雪场",
+      "aliases": [
+        "照壁山滑雪场"
+      ],
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "门源回族自治县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，以戏雪娱乐项目为主",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "距西宁约180公里，雪地摩托、雪上飞碟等娱雪项目为主，近岗什卡雪峰。",
+      "sources": [
+        "https://baijiahao.baidu.com/s?id=1788707053598296847"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "aositai",
+      "name_official": "西宁奥斯陆滑雪场",
+      "aliases": [
+        "青海总寨奥斯陆滑雪场",
+        "奥斯陆冰雪世界滑雪场"
+      ],
+      "province": "青海省",
+      "city": "西宁市",
+      "district": "城中区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "总寨镇总南村总寨塬，距西宁市区约10公里，初/中级雪道及雪圈道。区县口径不一（城中区/湟中区），待核实。",
+      "sources": [
+        "https://zhidao.baidu.com/question/509665152229320404.html",
+        "https://zhuanlan.zhihu.com/p/673869654"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "qili-huahai",
+      "name_official": "民和七里花海滑雪场",
+      "aliases": [
+        "七里花海景区滑雪场"
+      ],
+      "province": "青海省",
+      "city": "海东市",
+      "district": "民和回族土族自治县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，景区戏雪/滑雪项目",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "七里花海景区内，400米中级雪橇滑道、雪圈滑道等，以戏雪为主。",
+      "sources": [
+        "http://yjt.qinghai.gov.cn/Mobile/Article.html?lmid=117&sjid=14705&type=0",
+        "https://m.ctrip.com/html5/you/travels/youyouctripstar100032/4046963.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "suyukou",
+      "name_official": "苏峪口滑雪场",
+      "aliases": [
+        "贺兰山苏峪口国家森林公园滑雪场",
+        "苏峪口国家森林公园滑雪场"
+      ],
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，2025-2026雪季11月15日开园",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "贺兰山国家级自然保护区苏峪口森林公园内，距银川市区约40公里，人工造雪为主，曾称西北规模较大的专业人工滑雪场。",
+      "sources": [
+        "https://www.sohu.com/a/975293528_122001006",
+        "https://www.xjlxw.com/xb/nx/lygl/50192.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "helanshan-yanhua",
+      "name_official": "贺兰山岩画滑雪场",
+      "aliases": [],
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，2025-2026雪季11月20日试营业",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "贺兰山岩画景区附近，宁夏三大主流雪场之一（2025年报道）。",
+      "sources": [
+        "https://m.sohu.com/a/954691321_121239079"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "liupanshan",
+      "name_official": "六盘山国际滑雪场",
+      "aliases": [
+        "六盘山滑雪场"
+      ],
+      "province": "宁夏回族自治区",
+      "city": "固原市",
+      "district": "泾源县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营（约11月下旬至次年3月中旬）",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": 39,
+        "lifts_count": null,
+        "area_hectares": 11.5,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "泾源县六盘山周沟村，固原首个冬季旅游滑雪项目。景区官方介绍：占地11.5万平方米，初级道长170米宽43米、中级道长250米宽30米、高差39米，雪圈区长173米。另有自媒体称'12条雪道总长8公里、海拔2800米'，与景区介绍差距大，待核实。与娅豪国际滑雪场关系待核实。",
+      "sources": [
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=457083",
+        "https://m.tianqi.com/jingdian/250709.html",
+        "https://m.sohu.com/a/954691321_121239079"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yahao",
+      "name_official": "娅豪国际滑雪场",
+      "aliases": [],
+      "province": "宁夏回族自治区",
+      "city": "固原市",
+      "district": "泾源县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "运营状态及与六盘山国际滑雪场是否同一项目待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "六盘山腹地，资料称海拔1958米。",
+      "sources": [
+        "https://m.toutiao.com/topic/7546756314500794407/"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "shahu",
+      "name_official": "沙湖滑雪场",
+      "aliases": [],
+      "province": "宁夏回族自治区",
+      "city": "石嘴山市",
+      "district": "平罗县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，景区冬季项目",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "沙湖5A级景区冬季滑雪/戏雪项目，地势起伏较小。",
+      "sources": [
+        "https://m.toutiao.com/topic/7546756314500794407/"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "yuehai",
+      "name_official": "宁夏阅海滑雪场",
+      "aliases": [
+        "阅海滑雪场"
+      ],
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "阅海国家湿地公园内，适合初学者和家庭。",
+      "sources": [
+        "https://m.toutiao.com/topic/7546756314500794407/"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "xixia-fengqing",
+      "name_official": "宁夏西夏风情园滑雪场",
+      "aliases": [
+        "西夏风情园滑雪场"
+      ],
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "西夏区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，景区冬季项目",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "西夏风情园景区内滑雪/戏雪项目。",
+      "sources": [
+        "https://m.toutiao.com/topic/7546756314500794407/"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "mingcuihu",
+      "name_official": "银川鸣翠湖四季滑雪场",
+      "aliases": [
+        "鸣翠湖四季滑雪场"
+      ],
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "兴庆区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "资料称全年营业，疑似旱雪/戏雪为主，类型待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "鸣翠湖国家湿地公园旁。",
+      "sources": [
+        "https://m.toutiao.com/topic/7546756314500794407/"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "aoshan",
+      "name_official": "鳌山滑雪场",
+      "aliases": [
+        "太白鳌山滑雪场",
+        "鳌山滑雪度假区",
+        "鳌山国际滑雪场"
+      ],
+      "province": "陕西省",
+      "city": "宝鸡市",
+      "district": "太白县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "雪季约120天（11月底/12月至次年3月），有夜场",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 28,
+        "total_length_km": 31,
+        "vertical_m": 810,
+        "lifts_count": 4,
+        "area_hectares": 105,
+        "summit_elev_m": 2595,
+        "base_elev_m": null
+      },
+      "opened_year": 2016,
+      "notes": "2016年12月26日投运，首批国家级滑雪旅游度假地（2022年，陕西唯一），称西北西南标准最高、规模最大滑雪场。太白县咀头镇塘口村，秦岭第二主峰鳌山北麓，距县城8公里。雪道数口径：最新百科28条/总长超31公里，早期资料21条/19-21公里。造雪面积105万平方米，最大坡度27°，高速缆车4条+魔毯7条（索道总长18.2公里）。蘑菇道、旗门道、跳台、灯光高级道、地形公园。",
+      "sources": [
+        "https://baike.baidu.com/item/%E9%B3%8C%E5%B1%B1%E6%BB%91%E9%9B%AA%E5%9C%BA/63915002",
+        "https://baike.quark.cn/baike?id=80139095c6484da3be569f4fbe678bae",
+        "https://www.shaanxi.gov.cn/xw/sxyw/202202/t20220209_2209991_wap.html",
+        "https://news.sina.cn/j_uc.d.html?docid=iznezxs3465312"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuihuashan",
+      "name_official": "西安翠华山滑雪场",
+      "aliases": [
+        "翠华山滑雪场"
+      ],
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "长安区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营（约12月上旬开板）",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": 0.8,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": 1200,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "长安区太乙宫镇翠华山国家地质公园内（天池与甘湫池之间），距西安市区约20公里，称西安唯一天然滑雪场、'秦岭第一雪场'。雪道总长约800米、平均宽70米，分初雪区与滑雪区，可容1000人。雪道海拔约1200米。",
+      "sources": [
+        "https://m.iwanshow.com/goods/24",
+        "https://m.dianping.com/ugcdetail/206004970?bizType=29",
+        "https://m.sohu.com/a/972040591_121106869"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "bailuyuan",
+      "name_official": "白鹿原滑雪场",
+      "aliases": [
+        "白鹿塬滑雪场",
+        "西安白鹿原滑雪场"
+      ],
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "灞桥区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营（约12月中旬开板），昼夜开放",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 2,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": 2005,
+      "notes": "灞桥区狄寨街办水安路86号，距西安市区最近的滑雪场，2条雪道（初/中级各1），坡度缓（约7°）、宽约60米，适合新手，近白鹿仓景区。",
+      "sources": [
+        "https://m.sohu.com/a/972040591_121106869",
+        "https://m.dianping.com/ugcdetail/206004970?bizType=29"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "zhulinpan",
+      "name_official": "竹林畔滑雪场",
+      "aliases": [
+        "西安竹林畔滑雪场"
+      ],
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "蓝田县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 3,
+        "total_length_km": 1,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": 6,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "蓝田县焦岱镇大洋峪村，造雪面积约6万平方米，雪道3条共约1000米（初/中级），旁有汤峪温泉。",
+      "sources": [
+        "https://m.dianping.com/ugcdetail/206004970?bizType=29",
+        "https://zhidao.baidu.com/question/1716925206518876460.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "zhaojin",
+      "name_official": "照金国际滑雪场",
+      "aliases": [
+        "照金滑雪场"
+      ],
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "耀州区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营（约11月底开板），有夜场",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 12,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "耀州区照金红色旅游名镇东侧（紧邻照金牧场）。初/中/高级雪道共12条（2026年1月陕西文旅口径；另有资料记6条），儿童滑雪区、教学区、亲子戏雪乐园，西安周边性价比雪场。",
+      "sources": [
+        "https://m.sohu.com/a/972040591_121106869",
+        "https://m.dianping.com/ugcdetail/206004970?bizType=29",
+        "https://zhidao.baidu.com/question/1716925206518876460.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuhuagong",
+      "name_official": "玉华宫滑雪场",
+      "aliases": [
+        "玉华山滑雪场"
+      ],
+      "province": "陕西省",
+      "city": "铜川市",
+      "district": "印台区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，积雪期约3个月",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 3,
+        "total_length_km": 0.6,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": 5,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "印台区玉华镇玉华宫景区内，占地5万平方米，初/中级雪道3条、平均宽50米、长600多米，3500平方米嬉雪区。",
+      "sources": [
+        "https://m.dianping.com/ugcdetail/206004970?bizType=29",
+        "https://m.8264.com/index.php?act=skiinglist&c=dianping&d=forum&m=skiinglist&pro=1350"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "taibaishan",
+      "name_official": "太白山滑雪场",
+      "aliases": [],
+      "province": "陕西省",
+      "city": "宝鸡市",
+      "district": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "见于8264陕西雪场榜，近年运营状态待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "太白山脚下小型雪场，与鳌山滑雪场为不同项目。",
+      "sources": [
+        "https://m.8264.com/index.php?act=skiinglist&c=dianping&d=forum&m=skiinglist&pro=1350"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "ziboshan",
+      "name_official": "紫柏山国际滑雪场",
+      "aliases": [
+        "紫柏山滑雪场"
+      ],
+      "province": "陕西省",
+      "city": "汉中市",
+      "district": "留坝县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 5,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "留坝县紫柏山景区，初级道4条、中级道1条（陕西滑雪场盘点口径）。",
+      "sources": [
+        "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v6_2.quark.cn&id=28_c17ec3ba35f64db7e90ca0e636c4fb1a",
+        "https://m.8264.com/index.php?act=skiinglist&c=dianping&d=forum&m=skiinglist&pro=1350"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "longtoushan",
+      "name_official": "龙头山国际旅游度假区滑雪场",
+      "aliases": [
+        "龙头山滑雪场"
+      ],
+      "province": "陕西省",
+      "city": "汉中市",
+      "district": "南郑区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，景区冬季项目",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 2,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "汉中龙头山国际旅游度假区内，初级道1条、中级道1条（陕西滑雪场盘点口径）。",
+      "sources": [
+        "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v6_2.quark.cn&id=28_c17ec3ba35f64db7e90ca0e636c4fb1a"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "qinling-siji",
+      "name_official": "秦岭四季滑雪场",
+      "aliases": [],
+      "province": "陕西省",
+      "city": "安康市",
+      "district": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "名称含'四季'，是否旱雪/戏雪为主待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 2,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "安康市境内，初级道1条、中级道1条（陕西滑雪场盘点口径）。",
+      "sources": [
+        "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v6_2.quark.cn&id=28_c17ec3ba35f64db7e90ca0e636c4fb1a"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "yanan-guoji",
+      "name_official": "延安国际滑雪场",
+      "aliases": [],
+      "province": "陕西省",
+      "city": "延安市",
+      "district": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 2,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "初级道1条、中级道1条（陕西滑雪场盘点口径）。",
+      "sources": [
+        "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v6_2.quark.cn&id=28_c17ec3ba35f64db7e90ca0e636c4fb1a"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "jinyanan",
+      "name_official": "金延安滑雪场",
+      "aliases": [],
+      "province": "陕西省",
+      "city": "延安市",
+      "district": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，景区冬季项目",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 1,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "金延安文化旅游产业园区内，初级道1条。",
+      "sources": [
+        "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v6_2.quark.cn&id=28_c17ec3ba35f64db7e90ca0e636c4fb1a"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "longquan",
+      "name_official": "龙泉国际滑雪场",
+      "aliases": [
+        "龙泉公社滑雪场"
+      ],
+      "province": "陕西省",
+      "city": "咸阳市",
+      "district": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 4,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "咸阳龙泉公社景区，初级道2条、中级道2条（陕西滑雪场盘点口径）。",
+      "sources": [
+        "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v6_2.quark.cn&id=28_c17ec3ba35f64db7e90ca0e636c4fb1a"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "yuanjiacun",
+      "name_official": "袁家村必捷滑雪场",
+      "aliases": [
+        "袁家村滑雪场"
+      ],
+      "province": "陕西省",
+      "city": "咸阳市",
+      "district": "礼泉县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营（约12月中旬开板）",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 1,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": 5,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "礼泉县袁家村以北约1.9公里，雪场面积约5万平方米，1条雪道，滑雪+关中民俗美食。",
+      "sources": [
+        "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v6_2.quark.cn&id=28_c17ec3ba35f64db7e90ca0e636c4fb1a",
+        "https://zhidao.baidu.com/question/1716925206518876460.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "muhuguan",
+      "name_official": "牧护关滑雪场",
+      "aliases": [],
+      "province": "陕西省",
+      "city": "商洛市",
+      "district": "商州区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "见于8264陕西雪场榜，运营状态待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "商州区牧护关镇。",
+      "sources": [
+        "https://m.8264.com/index.php?act=skiinglist&c=dianping&d=forum&m=skiinglist&pro=1350"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "longweipo",
+      "name_official": "渭南龙尾坡必捷滑雪场",
+      "aliases": [
+        "渭南必捷滑雪场"
+      ],
+      "province": "陕西省",
+      "city": "渭南市",
+      "district": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 1,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "初级道1条（陕西滑雪场盘点口径）。",
+      "sources": [
+        "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v6_2.quark.cn&id=28_c17ec3ba35f64db7e90ca0e636c4fb1a",
+        "https://m.8264.com/index.php?act=skiinglist&c=dianping&d=forum&m=skiinglist&pro=1350"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "jingongshan",
+      "name_official": "韩城晋公山滑雪场",
+      "aliases": [],
+      "province": "陕西省",
+      "city": "渭南市",
+      "district": "韩城市",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "见于8264陕西雪场榜，运营状态待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": null,
+      "sources": [
+        "https://m.8264.com/index.php?act=skiinglist&c=dianping&d=forum&m=skiinglist&pro=1350"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "fuxiling",
+      "name_official": "蓝田簸箕掌伏羲岭滑雪场",
+      "aliases": [
+        "伏羲岭滑雪场"
+      ],
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "蓝田县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "unknown",
+      "status_note": "见于8264陕西雪场榜，运营状态待核实",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "蓝田县簸箕掌村伏羲岭。",
+      "sources": [
+        "https://m.8264.com/index.php?act=skiinglist&c=dianping&d=forum&m=skiinglist&pro=1350"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "baoji-bijie",
+      "name_official": "宝鸡必捷滑雪场",
+      "aliases": [],
+      "province": "陕西省",
+      "city": "宝鸡市",
+      "district": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 1,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "初级道1条（陕西滑雪场盘点口径）。",
+      "sources": [
+        "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v6_2.quark.cn&id=28_c17ec3ba35f64db7e90ca0e636c4fb1a"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "riduo",
+      "name_official": "日多滑雪场",
+      "aliases": [
+        "墨多滑雪场",
+        "拉萨日多滑雪场"
+      ],
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "墨竹工卡县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，2024年12月正式对外开放；西藏首个设施较完备的滑雪场",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": 2024,
+      "notes": "墨竹工卡县日多乡拉龙村，场址海拔约4500米，距拉萨市区约120公里。分滑雪区与嬉雪区（雪圈、雪地转转、雪地坦克/摩托、碰碰球等），规模较小。林芝等地暂无核实到的运营雪场。",
+      "sources": [
+        "https://www.chinanews.com.cn/shipin/cns-d/2024/12-23/news1008637.shtml",
+        "http://media.tibet.cn/wap/video/video_content_1602293.shtml",
+        "https://wap.peopleapp.com/column/30047802516-500006010637"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "xiling",
+      "name_official": "西岭雪山滑雪场",
+      "aliases": [
+        "成都西岭雪山滑雪场",
+        "西岭雪山后山滑雪场"
+      ],
+      "province": "四川省",
+      "city": "成都市",
+      "district": "大邑县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "滑雪季约12月中下旬至次年3月底，有夜场；夏季滑草/山地运动",
+      "website": "http://xiling.cn",
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 6,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": 7,
+        "area_hectares": null,
+        "summit_elev_m": 2400,
+        "base_elev_m": 2200
+      },
+      "opened_year": 1998,
+      "notes": "1998年成立，中国南方规模最大、设施最完善的高山滑雪场之一，首批国家级滑雪旅游度假地（南方地区）。西岭雪山后山半坡，滑雪区海拔2200-2400米，区域面积约7-8平方公里。雪道口径：初级5条（总长3公里）+中级1条（2公里）；近年宣传6条滑雪道（熊猫道630米/牛羚道660米/雪豹道220米/野牛道830米/黑熊道620米/儿童道180米），总长口径不一（5-10公里）。场内吊箱缆车1条+四人吊椅1条+拖牵5条，另有山下至雪场脱挂/脉冲式索道2条、雪场至日月坪观光索道（长2580米、落差约1000米）。景区最高峰大雪塘5364米（非雪道海拔）。",
+      "sources": [
+        "https://baike.baidu.com/view/30875.htm",
+        "http://xiling.cn/website/survey/tour",
+        "https://m.dianping.com/ugcdetail/152004352?bizType=29",
+        "https://baike.quark.cn/baike?id=6c475f7a04a948889551ba67a5af7354"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "taiziling",
+      "name_official": "九鼎山太子岭滑雪场",
+      "aliases": [
+        "太子岭滑雪场",
+        "茂县九鼎山国际高山滑雪场",
+        "太子岭"
+      ],
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "茂县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "雪季约12月下旬至次年3月（2025-2026雪季12月26日开板）",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": "微信小程序：九鼎山太子岭滑雪场直营店"
+      },
+      "scale": {
+        "trails_count": 11,
+        "total_length_km": 4.2,
+        "vertical_m": 238,
+        "lifts_count": 1,
+        "area_hectares": 14.2,
+        "summit_elev_m": 2971,
+        "base_elev_m": 2733
+      },
+      "opened_year": 2013,
+      "notes": "茂县九鼎山风景区青龙坪（南新镇，213国道铜钟隧道右转上山约25公里），距成都约160公里。2013年1月一期示范区开放、同年12月正式开放。法国DGA+MAS雪岭公司设计，总体规划35平方公里分三期。截至2025-2026雪季开放雪道11条（初3/中3/高3及戏雪道），总长约4.2公里；雪道上站2971米、下站2733米、落差238米。四人吊椅索道1条（运力2400人/小时）+魔毯11条。雪季70%晴天，称西南专业滑雪首选。",
+      "sources": [
+        "https://baike.baidu.com/item/%E5%A4%AA%E5%AD%90%E5%B2%AD/15515349",
+        "https://baike.baidu.com/item/%E5%A4%AA%E5%AD%90%E6%BB%91%E9%9B%AA%E5%9C%BA/16932061",
+        "https://m.ly.com/scenery/scenerydetail_30328.html?refid=18024458",
+        "https://www.sclyxw.com/preview/1/10/9379"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "qiangrengu",
+      "name_official": "羌人谷滑雪场",
+      "aliases": [
+        "汶川羌人谷滑雪场"
+      ],
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "汶川县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "汶川县灞州镇阿尔沟，海拔3000多米，成都出发约2-2.5小时。设初级道、进阶道等多条雪道及雪地摩托等娱雪项目，近年新建/升级雪场。",
+      "sources": [
+        "https://www.sclyxw.com/preview/1/10/9379",
+        "https://cbgc.scol.com.cn/home/7226943",
+        "https://view.inews.qq.com/wxn/20260106A07C1700"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "zhegushan",
+      "name_official": "鹧鸪山自然公园滑雪场",
+      "aliases": [
+        "鹧鸪山滑雪场"
+      ],
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "理县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": 2.5,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": 3733,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "理县鹧鸪山自然公园，海拔约3733米，雪道总长约2.5公里，林海雪原景观，戏雪区面积大，亲子向。",
+      "sources": [
+        "https://zhidao.baidu.com/question/2024366087559241508.html",
+        "https://m.dianping.com/ugcdetail/235072610?bizType=29"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "bipenggou",
+      "name_official": "毕棚沟滑雪场",
+      "aliases": [],
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "理县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，景区冬季滑雪/戏雪项目",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "毕棚沟景区内，四川17个重点滑雪场之一（大众点评盘点）。",
+      "sources": [
+        "https://m.dianping.com/ugcdetail/235072610?bizType=29"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "mengtun",
+      "name_official": "孟屯河谷滑雪场",
+      "aliases": [],
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "理县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "理县孟屯河谷景区，四川17个重点滑雪场之一。",
+      "sources": [
+        "https://m.dianping.com/ugcdetail/235072610?bizType=29"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "jiuhuangshan",
+      "name_official": "九皇山滑雪场",
+      "aliases": [
+        "北川九皇山滑雪场"
+      ],
+      "province": "四川省",
+      "city": "绵阳市",
+      "district": "北川羌族自治县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，景区冬季项目",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "北川九皇山景区内。",
+      "sources": [
+        "https://m.dianping.com/ugcdetail/235072610?bizType=29"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "qixiagou",
+      "name_official": "奇峡沟冰雪欢乐谷",
+      "aliases": [
+        "松潘奇峡沟滑雪场",
+        "奇峡沟滑雪场"
+      ],
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "松潘县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "松潘县奇峡沟，滑雪+冰雪娱乐。",
+      "sources": [
+        "https://m.dianping.com/ugcdetail/235072610?bizType=29",
+        "http://cd.bendibao.com/tour/202616/204494.shtm"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "gukede",
+      "name_official": "谷克德滑雪场",
+      "aliases": [
+        "谷克德雪人谷",
+        "昭觉谷克德滑雪场"
+      ],
+      "province": "四川省",
+      "city": "凉山彝族自治州",
+      "district": "昭觉县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "昭觉县谷克德高山湿地/七里坝区域，凉山州冬季滑雪项目。",
+      "sources": [
+        "https://m.dianping.com/ugcdetail/235072610?bizType=29",
+        "http://cd.bendibao.com/tour/202616/204494.shtm"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "micangshan",
+      "name_official": "米仓山国家森林公园滑雪场",
+      "aliases": [
+        "大坝滑雪场",
+        "米仓山滑雪场"
+      ],
+      "province": "四川省",
+      "city": "巴中市",
+      "district": "南江县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "南江县米仓山（光雾山）区域大坝滑雪场，巴中冬季滑雪代表。",
+      "sources": [
+        "https://m.dianping.com/ugcdetail/235072610?bizType=29",
+        "http://cd.bendibao.com/tour/202616/204494.shtm"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "bashan-luopanding",
+      "name_official": "巴山大峡谷罗盘顶滑雪场",
+      "aliases": [
+        "罗盘顶滑雪场"
+      ],
+      "province": "四川省",
+      "city": "达州市",
+      "district": "宣汉县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "宣汉巴山大峡谷景区罗盘顶。",
+      "sources": [
+        "https://m.dianping.com/ugcdetail/235072610?bizType=29"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "bataishan",
+      "name_official": "八台山滑雪场",
+      "aliases": [],
+      "province": "四川省",
+      "city": "达州市",
+      "district": "万源市",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "万源八台山景区。",
+      "sources": [
+        "https://m.dianping.com/ugcdetail/235072610?bizType=29"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "wanggangping",
+      "name_official": "王岗坪滑雪场",
+      "aliases": [],
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "石棉县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "石棉县王岗坪景区（贡嘎山东坡观景平台区域）。",
+      "sources": [
+        "https://m.dianping.com/ugcdetail/235072610?bizType=29"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "shenmulei",
+      "name_official": "神木垒滑雪场",
+      "aliases": [],
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "宝兴县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "宝兴县神木垒景区。",
+      "sources": [
+        "https://m.dianping.com/ugcdetail/235072610?bizType=29"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "zengjiashan",
+      "name_official": "曾家山国际滑雪场",
+      "aliases": [
+        "曾家山滑雪场",
+        "广元曾家山滑雪场"
+      ],
+      "province": "四川省",
+      "city": "广元市",
+      "district": "朝天区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，2025-2026雪季1月9日开板",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "朝天区曾家山景区内，占地2000余亩，初/中/高级滑道齐全，广元旅游直通车直达（利州广场/长途客运站发车）。",
+      "sources": [
+        "https://view.inews.qq.com/wxn/20260106A07C1700",
+        "http://cd.bendibao.com/tour/202616/204494.shtm",
+        "https://www.sclyxw.com/preview/1/10/9379"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yueba",
+      "name_official": "月坝滑雪场",
+      "aliases": [],
+      "province": "四川省",
+      "city": "广元市",
+      "district": "利州区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "利州区月坝高山湿地区域。",
+      "sources": [
+        "http://cd.bendibao.com/tour/202616/204494.shtm"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "emeishan",
+      "name_official": "峨眉山滑雪场",
+      "aliases": [
+        "峨眉山雷洞坪滑雪场"
+      ],
+      "province": "四川省",
+      "city": "乐山市",
+      "district": "峨眉山市",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营（约12月至次年3月），雷洞坪区域",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "峨眉山雷洞坪附近高山滑雪场，四川17个重点滑雪场之一，规模较小、以旅游体验为主。",
+      "sources": [
+        "https://m.dianping.com/ugcdetail/235072610?bizType=29",
+        "https://m.57023.com/info/6639"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "qiongqia",
+      "name_official": "穹恰冰雪大世界",
+      "aliases": [],
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "九寨沟县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，以戏雪娱乐为主",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "九寨沟县域冰雪乐园，携程榜单称有多条雪道及娱雪活动，滑雪规模待核实。",
+      "sources": [
+        "https://m.ctrip.com/webapp/xranking/cranking/crankingCity/10070100009161.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "hongchiba",
+      "name_official": "红池坝国际滑雪度假村",
+      "aliases": [
+        "红池坝滑雪场",
+        "巫溪红池坝滑雪场"
+      ],
+      "province": "重庆市",
+      "city": "重庆市",
+      "district": "巫溪县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，积雪期约3个月",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "巫溪县红池坝风景区云中花海内，天子城/银厂坪冬季积雪厚50-80厘米、最深超1米，天然雪条件好。",
+      "sources": [
+        "https://cqcb.com/travel/flight1/2025-12-27/6037932_pc.html",
+        "https://m.163.com/dy/article_cambrian/JJU5S9EU05346936.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nantianhu",
+      "name_official": "南天湖国际滑雪场",
+      "aliases": [
+        "丰都南天湖滑雪场"
+      ],
+      "province": "重庆市",
+      "city": "重庆市",
+      "district": "丰都县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 9,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": 45,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": 2018,
+      "notes": "丰都县南天湖旅游度假区内，2018年建成投用。总面积45万平方米：高级道2条、中高级道1条、中级道1条、初级道5条（另有超级雪圈道1条、雪圈道2条），近年新增高级道与缆车。滑雪装备5000余套，嵩悦滑雪学校。湖畔另有约5万平方米冰雪乐园。",
+      "sources": [
+        "https://baijiahao.baidu.com/s?id=1819324956711178845",
+        "https://m.dianping.com/ugcdetail/153683645?bizType=29",
+        "https://cqcb.com/travel/flight1/2025-12-27/6037932_pc.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jinfoshan",
+      "name_official": "金佛山滑雪场",
+      "aliases": [
+        "金佛山西坡滑雪场",
+        "金佛山北坡滑雪场"
+      ],
+      "province": "重庆市",
+      "city": "重庆市",
+      "district": "南川区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，冰雪期约4个月（11月中旬至次年3月）",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 4,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": 10,
+        "summit_elev_m": 2238,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "南川金佛山景区内共3处雪场（西坡/北坡等），总面积超10万平方米，初级滑道3条、中高级滑道1条，单板公园，装备2000多套。距重庆中心城区最近、积雪条件最好的高山雪场之一，景区最高海拔2238米。",
+      "sources": [
+        "https://baijiahao.baidu.com/s?id=1819324956711178845",
+        "https://m.163.com/dy/article_cambrian/JJU5S9EU05346936.html",
+        "https://m.dianping.com/ugcdetail/153683645?bizType=29"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "xiannvshan",
+      "name_official": "仙女山滑雪场",
+      "aliases": [
+        "仙女山国际滑雪场",
+        "仙女山国家森林公园滑雪场",
+        "武隆仙女山滑雪场"
+      ],
+      "province": "重庆市",
+      "city": "重庆市",
+      "district": "武隆区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营（约11月至次年2月）",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 4,
+        "total_length_km": 2,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": 12,
+        "summit_elev_m": null,
+        "base_elev_m": 1900
+      },
+      "opened_year": null,
+      "notes": "武隆区仙女山国家森林公园内（乌江北岸），平均海拔约1900米、最高峰2033米。人工滑雪场总面积12万平方米（另有资料称5万平方米），4条滑雪道各配牵引索道，每条宽65米、平均长500米、最大坡度12°，可容约1500人。'南国雪原/东方瑞士'，夏季滑草。",
+      "sources": [
+        "https://m.baike.so.com/doc/5334649-5570087.html",
+        "https://m.163.com/dy/article_cambrian/JJU5S9EU05346936.html",
+        "https://m.57023.com/info/6639"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "dafengbao",
+      "name_official": "大风堡滑雪场",
+      "aliases": [
+        "黄水大风堡滑雪场"
+      ],
+      "province": "重庆市",
+      "city": "重庆市",
+      "district": "石柱土家族自治县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "石柱县黄水镇大风堡区域，重庆冬季耍雪地图收录；黄水另有白天滑雪场等小型项目。",
+      "sources": [
+        "https://m.tianqi.com/chongqing/",
+        "https://m.dianping.com/ugcdetail/153683645?bizType=29"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "maocaoba",
+      "name_official": "茅草坝滑雪场",
+      "aliases": [
+        "奉节茅草坝滑雪场"
+      ],
+      "province": "重庆市",
+      "city": "重庆市",
+      "district": "奉节县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": 6,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "奉节县茅草坝（五坝村），面积约6万平方米，初/中级旅游雪道，坡度5-15°。",
+      "sources": [
+        "https://m.dianping.com/ugcdetail/218987147?bizType=29",
+        "https://map.baidu.com/place/chongqing_1558_16626/9/13"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yunyang-longgang",
+      "name_official": "云阳龙缸滑雪场",
+      "aliases": [
+        "龙缸滑雪场"
+      ],
+      "province": "重庆市",
+      "city": "重庆市",
+      "district": "云阳县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "云阳县歧山草场（龙缸景区方向）。",
+      "sources": [
+        "https://map.baidu.com/place/chongqing_1558_16626/9/13"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "dahai-caoshan",
+      "name_official": "会泽大海草山国际滑雪度假区",
+      "aliases": [
+        "大海草山滑雪场",
+        "曲靖大海草山滑雪场",
+        "会泽大海草山国际滑雪场",
+        "大海草山滑雪旅游度假区"
+      ],
+      "province": "云南省",
+      "city": "曲靖市",
+      "district": "会泽县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，雪季约100-120天",
+      "website": null,
+      "official_accounts": {
+        "wechat": "会泽大海草山国际滑雪场",
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 4,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": 19,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": 2018,
+      "notes": "会泽县大海乡大海草山4A景区内，乌蒙山区，平均海拔3541米，称西南地区规模最大滑雪场。2018年开放，规划造雪面积50万平方米，现有规模19万平方米。雪道口径随年份变化：早期初级200米+中级300米；2025年开放初级1条、中级2条、高级1条（云南首条高级道2024年初开放）。戏雪区约2.8万平方米。2025-2026云南省大众冰雪季启动地。",
+      "sources": [
+        "https://baike.baidu.com/item/%E4%BA%91%E5%8D%97%E4%BC%9A%E6%B3%BD%E5%A4%A7%E6%B5%B7%E8%8D%89%E5%B1%B1%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%BA%A6%E5%81%87%E5%8C%BA/23126199",
+        "https://m.hubpd.com/hubpd/rss/uc/index.html?contentId=576460752306821748",
+        "http://www.isenlin.cn/sf_5951026BCF294C538BDECFA137F6FF13_209_78D697FA971.html",
+        "https://view.inews.qq.com/a/20261114A0E4NA00/",
+        "https://m.mafengwo.cn/i/21435481.html"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "qixingxue",
+      "name_official": "香格里拉七星雪滑雪场",
+      "aliases": [
+        "七星雪滑雪场"
+      ],
+      "province": "云南省",
+      "city": "迪庆藏族自治州",
+      "district": "香格里拉市",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，雪期可达半年",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 2,
+        "total_length_km": 0.78,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": 1.2,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "香格里拉市尼西乡汤堆村哈拉社，距市区约18公里（G214旁），三江并流风景名胜区腹地，高山野外雪场。初级道320米、中级道460米，雪场面积约1.2万平方米，戏雪项目丰富。约2022-2023年开业（2023年1月报道'近期开业'）。另有资料提及配套室内滑雪馆（约200米滑道），是否同一项目待核实。",
+      "sources": [
+        "http://www.yunnangateway.com/html/2025/cn_xw2023_0114/118871.html",
+        "https://view.inews.qq.com/a/20261114A0E4NA00/",
+        "https://m.hubpd.com/hubpd/rss/uc/index.html?contentId=576460752306821748"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jiaozi",
+      "name_official": "轿子雪山国际滑雪场",
+      "aliases": [
+        "轿子山室外滑雪场",
+        "昆明轿子雪山滑雪场",
+        "轿子雪山室外滑雪场"
+      ],
+      "province": "云南省",
+      "city": "昆明市",
+      "district": "禄劝彝族苗族自治县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，依赖自然气温，往年雪季约65天；2026-2027为第八个雪季，升级改造后新增夜场",
+      "website": null,
+      "official_accounts": {
+        "wechat": "轿子雪山室外滑雪场",
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "昆明首家/唯一室外滑雪场，禄劝县乌蒙乡轿子雪山4A景区内，场址海拔约3150米。压雪车、魔毯、雪具齐全，日接待数千人。约2018-2019年首开（2026年报道第八个雪季）。",
+      "sources": [
+        "https://society.yunnan.cn/system/2026/11/14/034195355.shtml",
+        "https://m.163.com/dy/article/LBNVMU7H0550AN9P.html",
+        "https://view.inews.qq.com/a/20261114A0E4NA00/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yushe",
+      "name_official": "玉舍雪山滑雪场",
+      "aliases": [
+        "玉舍滑雪场",
+        "野玉海玉舍滑雪场"
+      ],
+      "province": "贵州省",
+      "city": "六盘水市",
+      "district": "水城区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营（2025-2026雪季约1月10日开放）",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": 5,
+        "total_length_km": null,
+        "vertical_m": 70,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": 2268,
+        "base_elev_m": 2198
+      },
+      "opened_year": null,
+      "notes": "水城区勺米乡范家寨村玉舍国家森林公园内，贵州首家高山滑雪场，全国纬度最低的高山滑雪场（北纬26°附近）。政府介绍：最高海拔2268米、最低2198米、落差70米，雪场面积2万平方米（另有2024年资料约3万平方米）。2025-2026雪季5条雪道，新增中级/高级道及贵州首家单板公园，曾承办省运会越野滑雪。与百车河温泉联动套票。",
+      "sources": [
+        "https://www.gzlps.gov.cn/zjld/tsld/ngbxc/?isMobile=false",
+        "https://m.sohu.com/a/974907011_122001006/",
+        "https://view.inews.qq.com/wxn/20260215A0434G00",
+        "https://www.dahepiao.com/jingqu/ysxshxcmp/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "meihuashan",
+      "name_official": "梅花山国际滑雪场",
+      "aliases": [
+        "梅花山滑雪场"
+      ],
+      "province": "贵州省",
+      "city": "六盘水市",
+      "district": "钟山区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营，夜场开放至21时",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": 1.88,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": 9.17,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": 2015,
+      "notes": "2015年始建，梅花山旅游景区内（跨钟山/水城，政府旧资料记水城区湾子大山），距六盘水市中心直线约5公里，自称'西南最大滑雪场'。占地9.17万平方米，雪道总长1880米，分高/中/初三级，魔毯输送，可容5000人。'南国雪乡'98栋雪乡木屋、夜间灯光雪道。梅花山索道全长9.91公里（世界最长同路径山地索道，高差620米）经滑雪场中继站，可作上山交通。",
+      "sources": [
+        "https://www.gzlps.gov.cn/zjld/tsld/ngbxc/?isMobile=false",
+        "http://www.infzm.com/content/342897",
+        "https://m.sohu.com/a/974907011_122001006/",
+        "https://baijiahao.baidu.com/s?id=1854988801637245841"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wumeng",
+      "name_official": "乌蒙滑雪场",
+      "aliases": [
+        "盘州乌蒙滑雪场"
+      ],
+      "province": "贵州省",
+      "city": "六盘水市",
+      "district": "盘州市",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": 5,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": 2017,
+      "notes": "2017年建成，盘州市坪地彝族乡乌蒙大草原景区核心区天池旁（长海子水库附近），占地5万平方米，宣传'世界纬度最低滑雪场'之一。",
+      "sources": [
+        "https://www.gzlps.gov.cn/rdzt/lpslyfw/ztyx/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yunding",
+      "name_official": "贵阳云顶滑雪场",
+      "aliases": [
+        "花溪云顶滑雪场",
+        "贵阳花溪云顶滑雪场"
+      ],
+      "province": "贵州省",
+      "city": "贵阳市",
+      "district": "花溪区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "花溪区高坡乡云顶草原区域，2026年贵州省冰雪运动季参与场馆。",
+      "sources": [
+        "https://www.gzstv.cn/a/d9d51f809aa74300923dd3f02792c160",
+        "https://m.toutiao.com/c/user/token/Cidj7FVk0-Q4i9QDDAHcGARvcYQALtZTPjN3wxzRfUYoKRCe5j0vnmUaSQo8AAAAAAAAAAAAAE-Iq-9J-wabyiiWfzMkZkIuh6vzqUGmlEWXUzWDtCv6jQJ7AmbG7FVKmyEBWV0O3HsoEKi9_Q0Yw8WD6gQiAQNI_o9p/"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "daloushan",
+      "name_official": "大娄山滑雪场",
+      "aliases": [
+        "遵义大娄山滑雪场"
+      ],
+      "province": "贵州省",
+      "city": "遵义市",
+      "district": "桐梓县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "桐梓县黄莲乡黄石公园景区内。",
+      "sources": [
+        "https://m.toutiao.com/c/user/token/Cidj7FVk0-Q4i9QDDAHcGARvcYQALtZTPjN3wxzRfUYoKRCe5j0vnmUaSQo8AAAAAAAAAAAAAE-Iq-9J-wabyiiWfzMkZkIuh6vzqUGmlEWXUzWDtCv6jQJ7AmbG7FVKmyEBWV0O3HsoEKi9_Q0Yw8WD6gQiAQNI_o9p/"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "taiyangping",
+      "name_official": "太阳坪滑雪场",
+      "aliases": [
+        "遵义乌当太阳坪滑雪场",
+        "播州太阳坪滑雪场"
+      ],
+      "province": "贵州省",
+      "city": "遵义市",
+      "district": "播州区",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "播州区太阳坪，2026年贵州省冰雪运动季参与场馆（别名中'乌当'为误传可能，以播州区为准待核实）。",
+      "sources": [
+        "https://www.gzstv.cn/a/d9d51f809aa74300923dd3f02792c160"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "qiyuling",
+      "name_official": "关岭奇遇岭滑雪场",
+      "aliases": [
+        "安顺关岭奇遇岭滑雪场",
+        "奇遇岭滑雪场"
+      ],
+      "province": "贵州省",
+      "city": "安顺市",
+      "district": "关岭布依族苗族自治县",
+      "location": {
+        "lat": null,
+        "lng": null,
+        "system": "unknown",
+        "source": null
+      },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "仅冬季运营",
+      "website": null,
+      "official_accounts": {
+        "wechat": null,
+        "weibo": null,
+        "douyin": null,
+        "other": null
+      },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": null,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "关岭县永宁镇中兴村奇遇岭景区。",
+      "sources": [
+        "https://m.toutiao.com/c/user/token/Cidj7FVk0-Q4i9QDDAHcGARvcYQALtZTPjN3wxzRfUYoKRCe5j0vnmUaSQo8AAAAAAAAAAAAAE-Iq-9J-wabyiiWfzMkZkIuh6vzqUGmlEWXUzWDtCv6jQJ7AmbG7FVKmyEBWV0O3HsoEKi9_Q0Yw8WD6gQiAQNI_o9p/"
+      ],
+      "data_quality": "stub"
+    }
+  ]
+}

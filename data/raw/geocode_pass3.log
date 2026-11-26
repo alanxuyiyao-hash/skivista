@@ -1,0 +1,22 @@
+osm bulk: 468 elements -> 448 clusters
+pass3 targets: 186
+pass3 10/186 | local:7 photon:0 nomi:0 | matched:253 missing:179
+pass3 20/186 | local:11 photon:1 nomi:0 | matched:258 missing:174
+pass3 30/186 | local:11 photon:2 nomi:0 | matched:259 missing:173
+pass3 40/186 | local:11 photon:2 nomi:0 | matched:259 missing:173
+pass3 50/186 | local:13 photon:4 nomi:0 | matched:263 missing:169
+pass3 60/186 | local:13 photon:4 nomi:1 | matched:264 missing:168
+pass3 70/186 | local:14 photon:5 nomi:1 | matched:266 missing:166
+pass3 80/186 | local:16 photon:5 nomi:1 | matched:268 missing:164
+pass3 90/186 | local:19 photon:6 nomi:1 | matched:272 missing:160
+pass3 100/186 | local:22 photon:7 nomi:1 | matched:276 missing:156
+pass3 110/186 | local:24 photon:7 nomi:2 | matched:279 missing:153
+pass3 120/186 | local:28 photon:7 nomi:2 | matched:283 missing:149
+pass3 130/186 | local:30 photon:7 nomi:2 | matched:285 missing:147
+pass3 140/186 | local:35 photon:7 nomi:3 | matched:291 missing:141
+pass3 150/186 | local:41 photon:7 nomi:3 | matched:297 missing:135
+pass3 160/186 | local:45 photon:7 nomi:3 | matched:301 missing:131
+pass3 170/186 | local:48 photon:7 nomi:3 | matched:304 missing:128
+pass3 180/186 | local:51 photon:7 nomi:4 | matched:308 missing:124
+PASS3 DONE | local:53 photon:7 nomi:4 | matched:310 converted:5 kept:20 missing:122
+still missing: ["sijiliuyuan","beijing-qiaobo","huabin","wanlong-bayi","xuedu","dafengbao","fuzhou-zuohai-guangnian","jinraoshan","xiamen-maluanwan","xiamen-snowone","baiyin-base","baolongshan-fenghuangling","qingjuanshan","taerwan","wenshushan","lianzhou","shenzhen-jinxiu-zhonghua","shenzhen-karoo","liuzhou-sunac","qiyuling","taiyangping","yunding","liuliu-tianyuan","nangaoji","qianxi-fenghuangshan","qinhuang-gudao","shuangyanshan","tiannv-xiaozhen","dahongzhai","dangyangyu","linkou-feiyan","mingren","shihoushan","touyizhuang","wangyunfeng","wofoshan","xinhongji","xuanyangling","yabuli-xuedu","yilan-danqinghu","yingshanhong","yinhushan","yuquan-dongao","yuquan-luminggu","yuquan-shuangxue","yuquan-xingwang","yuquan-yufeng","sanjiaoshan","shennongjia-longjiangping","xianning-jihua","dongshanfeng","liuyang-ruixiang","qixingshan","ziquejie","lujiaocun","mantianxing","qilinshan","xianfeng","xuexiang-yanbian","dajingshan","dugongshan","huxi-donghai","shuimo-danian","ganzhou-taidi","qixingling","dalian-xuesiji","hongxigu","lvyuan-xiaomaju","shenyang-longzhimeng","dahewan","hailar-dongshan","jiuchenggong","kunlun","ouxiang-jiujiu","helanshan-yanhua","mingcuihu","yahao","qili-huahai","zhaobishan","dixia-hualang","fulaiqing","jinan-zhangqiu","tiantai-jimo","yuejishan","baimasi","caiwei","caoxihe","delan","dongyishan","fengqi","hongyaxia","jiurun","wolongshan-datong","wulong","xiaoshizi","longquan","qinling-siji","xian-jihua","ziboshan","shanghai-yinqixing","qiongqia","shenmulei","yueba","riduo","dushanzi-bingfeng","fuhai-mogui","hongshulin","huocheng-fushoushan","kalajun","karamay-longshan","sayram-lake","weisite","wenquan-cross","wuqia-yunfeng","yiligedai","qixingxue","hangzhou-xuejixing","huzhou-longzhimeng","lishui-nanminghu","taizhou-tiantaishan","wenzhou-qite","wenzhou-zhongti"]

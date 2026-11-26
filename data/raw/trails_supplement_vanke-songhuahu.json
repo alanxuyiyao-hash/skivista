@@ -1,0 +1,387 @@
+{
+  "$comment": "松花湖西扩副中心（H区）及连接道补充。2024-25雪季西扩新增50万㎡雪道，全山达50条/55km/220万㎡（万科官方/吉林日报）。H区位于主山西侧（126.59-126.60），H索为吊厢索道（OSM way/1564657038）。雪道长度取OSM几何实测，难度取OSM标注（官方分区清单未逐条公布，data_quality=partial）。跳台K30（way/1469895568）为跳台设施非雪道，不录入。",
+  "trails": [
+    {
+      "id": "vanke-songhuahu--h1",
+      "resort_id": "vanke-songhuahu",
+      "name": "H1",
+      "number": "H1",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "【2026-11核对】OSM way/1564657040标intermediate；西扩H区主道之一，与H2/H3共用山顶起点",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1560,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--h2",
+        "vanke-songhuahu--h3"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-h"
+      ],
+      "lighting": null,
+      "snowmaking": true,
+      "sources": [
+        "https://www.openstreetmap.org/way/1564657040",
+        "https://www.vanke.com/news/data?newsid=8406&typeid=1",
+        "https://m.163.com/dy/article/JGBB8KF205509UST.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--h2",
+      "resort_id": "vanke-songhuahu",
+      "name": "H2",
+      "number": "H2",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "【2026-11核对】OSM way/1564657041标intermediate；西扩H区，与H1/H3共用山顶起点",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 918,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--h1",
+        "vanke-songhuahu--h3"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-h"
+      ],
+      "lighting": null,
+      "snowmaking": true,
+      "sources": [
+        "https://www.openstreetmap.org/way/1564657041",
+        "https://www.vanke.com/news/data?newsid=8406&typeid=1"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--h3",
+      "resort_id": "vanke-songhuahu",
+      "name": "H3",
+      "number": "H3",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "【2026-11核对】OSM way/1564657039标intermediate；西扩H区，与H1/H2共用山顶起点",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1000,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--h1",
+        "vanke-songhuahu--h2"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-h"
+      ],
+      "lighting": null,
+      "snowmaking": true,
+      "sources": [
+        "https://www.openstreetmap.org/way/1564657039",
+        "https://www.vanke.com/news/data?newsid=8406&typeid=1"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--h4",
+      "resort_id": "vanke-songhuahu",
+      "name": "H4",
+      "number": "H4",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "【2026-11核对】OSM way/1344952004标intermediate，grooming=classic",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 494,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-h"
+      ],
+      "lighting": null,
+      "snowmaking": true,
+      "sources": [
+        "https://www.openstreetmap.org/way/1344952004",
+        "https://www.vanke.com/news/data?newsid=8406&typeid=1"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--h5",
+      "resort_id": "vanke-songhuahu",
+      "name": "H5",
+      "number": "H5",
+      "difficulty_official": "advanced",
+      "difficulty_note": "【2026-11核对】OSM way/1344952005标advanced，grooming=backcountry（野雪/树林道，西扩新增树林公园区域）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 536,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-h"
+      ],
+      "lighting": false,
+      "snowmaking": false,
+      "sources": [
+        "https://www.openstreetmap.org/way/1344952005",
+        "https://m.163.com/news/article/JFTEJOO10550V4WF.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--27a",
+      "resort_id": "vanke-songhuahu",
+      "name": "27A",
+      "number": "27A",
+      "difficulty_official": "beginner",
+      "difficulty_note": "【2026-11核对】OSM way/1097141809标easy；A区下部短道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 269,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-a"
+      ],
+      "lighting": null,
+      "snowmaking": true,
+      "sources": [
+        "https://www.openstreetmap.org/way/1097141809"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--17a-connector",
+      "resort_id": "vanke-songhuahu",
+      "name": "C/A区连接道（17A）",
+      "number": "17A",
+      "difficulty_official": "beginner",
+      "difficulty_note": "【2026-11核对】OSM way/896035846名C/A zone connecting trail，alt_name=17A，标easy；连接C区与A区",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 538,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--c1",
+        "vanke-songhuahu--a1"
+      ],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": true,
+      "sources": [
+        "https://www.openstreetmap.org/way/896035846"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--af-connector",
+      "resort_id": "vanke-songhuahu",
+      "name": "A-F连接道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "【2026-11核对】OSM way/1245468909名A-F connect，标intermediate，单向道；连接A区与F区",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 301,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--f1",
+        "vanke-songhuahu--f2"
+      ],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": false,
+      "snowmaking": true,
+      "sources": [
+        "https://www.openstreetmap.org/way/1245468909"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--ag-connector",
+      "resort_id": "vanke-songhuahu",
+      "name": "A-G连接道",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "【2026-11核对】OSM way/1561697275名A-G连接道，未标难度；山顶区域连接A区与G区",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 274,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--g1"
+      ],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.openstreetmap.org/way/1561697275"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--summit-connector",
+      "resort_id": "vanke-songhuahu",
+      "name": "山顶连接路",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "【2026-11核对】OSM way/1561697272名山顶连接路，未标难度；青山顶短连接段",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 85,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--ag-connector"
+      ],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.openstreetmap.org/way/1561697272"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--h-connector",
+      "resort_id": "vanke-songhuahu",
+      "name": "连接路",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "【2026-11核对】OSM way/1566806888名连接路，标easy；H索山顶站至H1/H2/H3起点的连接段；名称与OSM一致以便几何匹配（H区）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 137,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--h1",
+        "vanke-songhuahu--h2",
+        "vanke-songhuahu--h3"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-h"
+      ],
+      "lighting": null,
+      "snowmaking": true,
+      "sources": [
+        "https://www.openstreetmap.org/way/1566806888"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--park-venue",
+      "resort_id": "vanke-songhuahu",
+      "name": "公园场地（V-PARK）",
+      "number": null,
+      "difficulty_official": "terrain_park",
+      "difficulty_note": "【2026-11核对】OSM way/1567009031名公园场地，piste:type=snow_park，标easy；V-PARK公园6.0含树林公园/自由公园（官方2024-25升级）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 159,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": true,
+      "sources": [
+        "https://www.openstreetmap.org/way/1567009031",
+        "https://m.163.com/news/article/JFTEJOO10550V4WF.html"
+      ],
+      "data_quality": "partial"
+    }
+  ],
+  "lifts": [
+    {
+      "id": "vanke-songhuahu--lift-h",
+      "resort_id": "vanke-songhuahu",
+      "name": "H索（西扩副中心吊厢）",
+      "type": "gondola",
+      "length_m": 920,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "vanke-songhuahu--h1",
+        "vanke-songhuahu--h2",
+        "vanke-songhuahu--h3",
+        "vanke-songhuahu--h4",
+        "vanke-songhuahu--h5"
+      ],
+      "manufacturer": null,
+      "year_built": 2024,
+      "sources": [
+        "https://www.openstreetmap.org/way/1564657038",
+        "https://www.vanke.com/news/data?newsid=8406&typeid=1",
+        "https://m.163.com/dy/article/JGBB8KF205509UST.html"
+      ],
+      "data_quality": "partial"
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "trails": [
+    {
+      "id": "wanda-changbaishan--xiaozhen-chujiqu",
+      "resort_id": "wanda-changbaishan",
+      "name": "小镇初级区",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "2026-27雪季官方开放计划列名'小镇初级区'（11月16日试滑）；万达酒店及度假村官方微博称'小镇初级魔毯区'（《骄阳似我》夜滑取景地）；携程攻略：小镇魔毯区靠近小镇滑雪服务中心，是三大魔毯区中最长最宽的一条，靠近锦华套房/锦华度假/喜来登/威斯汀酒店，道缓且长，适合第一次滑双板者；吉林文旅称小镇魔毯长400米（魔毯长度，非雪道长度）",
+      "start_point": "小镇滑雪服务中心旁魔毯区",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-motan"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://m.thepaper.cn/newsdetail_forward_34491178",
+        "https://e.weibo.com/2745603103/Qmkd4uSlP",
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?allianceId=1049189&articleId=28724277",
+        "https://www.thepaper.cn/newsDetail_forward_29449881"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--gelasi-chujiqu",
+      "resort_id": "wanda-changbaishan",
+      "name": "格蕾丝初级区",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "2026-27雪季官方开放计划列名'格蕾丝初级区'（11月16日试滑）；万达酒店及度假村官方微博：'格蕾丝初级魔毯区：坡道缓、雪道宽，适合初次滑雪的小伙伴'；去哪儿引2025-26雪季开放信息：11月15-19日试滑开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-motan"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.thepaper.cn/newsdetail_forward_34491178",
+        "https://e.weibo.com/2745603103/Qmkd4uSlP",
+        "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--bake-chujiqu",
+      "resort_id": "wanda-changbaishan",
+      "name": "巴克初级区",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "2026-27雪季官方开放计划列名'巴克初级区'（11月21日开放，与小白虎/白龙同批）；去哪儿引2025-26雪季开放信息同批次（11月20日）名为'万豪初级区'，疑为同一区域改名，待核实（另见万豪初级区记录，勿重复计数）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-motan"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.thepaper.cn/newsdetail_forward_34491178",
+        "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--wanhao-chujiqu",
+      "resort_id": "wanda-changbaishan",
+      "name": "万豪初级区",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "仅见于去哪儿引2025-26雪季开放信息（11月20日开放，与小白虎/白龙同批）；2026-27雪季官方开放计划同批次名为'巴克初级区'，未再列'万豪初级区'，疑为同一区域改名，待核实（与巴克初级区勿重复计数）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-motan"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--guosong-motanqu",
+      "resort_id": "wanda-changbaishan",
+      "name": "果松魔毯区",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "携程攻略原文：'果松魔毯在果松滑雪服务中心旁，离悦华酒店、智选假日酒店和Momoland魔法森林酒店很近。它的雪道长度和宽度仅次于小镇魔毯，它的坡度上半段比下半段略陡，无论是单板还是双板滑雪者都可以在这里进行练习'；马蜂窝攻略：果松滑雪服务中心也有初级、中级雪道，龙索通往山顶；官方区域命名待核实",
+      "start_point": "果松滑雪服务中心旁",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-motan"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?allianceId=1049189&articleId=28724277",
+        "https://m.mafengwo.cn/mmobile/wanfaguide/?aggregate_id=1110000010813611370&gid=380624&source=default"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--sanshuai",
+      "resort_id": "wanda-changbaishan",
+      "name": "三帅",
+      "number": "S5",
+      "difficulty_official": "expert",
+      "difficulty_note": "2026-27官方开放计划列于野雪道组（12月24日视降雪量开放），未直标难度；聪明旅行攻略（xinfinite转载）：'帅索的大帅、次帅、三帅、四帅都是野雪，整体难度很大'；夸克攻略：大/次/三/四帅野雪道，滑到淑女下到底；雪纳瑞标双黑道、OSM测算长628m、坡度26.1°（度数未换算，与官方口径可能有出入）；编号S5来自雪纳瑞/OSM，对应旧版官方雪道图2M（西区）编号体系 【2026-11核对】难度仅次于大帅和黑龙（smzdm a0vw0opw），非机压野雪。OSM标expert，advanced→expert。",
+      "start_point": "帅索山顶",
+      "end_point": "淑女道方向下到底",
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 628,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--shunv"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-shuai"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "https://m.thepaper.cn/newsdetail_forward_34491178",
+        "https://www.xinfinite.net/t/topic/13723",
+        "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v5_1.quark.cn&id=28_28b3a530a92cd864c1d1189c023c88fe",
+        "https://www.xuenarui.com/resorts/3",
+        "https://post.smzdm.com/p/a0vw0opw/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--sishuai",
+      "resort_id": "wanda-changbaishan",
+      "name": "四帅",
+      "number": "S6",
+      "difficulty_official": "expert",
+      "difficulty_note": "2026-27官方开放计划列于野雪道组（12月24日视降雪量开放），未直标难度；聪明旅行攻略（xinfinite转载）：帅索的大帅、次帅、三帅、四帅都是野雪，整体难度很大；夸克攻略：大/次/三/四帅野雪道，滑到淑女下到底；雪纳瑞标双黑道、OSM测算长589m、坡度26.7°（度数未换算，与官方口径可能有出入）；编号S6来自雪纳瑞/OSM，对应旧版官方雪道图2M（西区）编号体系 【2026-11核对】帅索野雪组（大/次/三/四帅）均为非机压野雪、整体难度很大（xinfinite/百家号）。OSM标expert，advanced→expert。",
+      "start_point": "帅索山顶",
+      "end_point": "淑女道方向下到底",
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 589,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--shunv"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-shuai"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "https://m.thepaper.cn/newsdetail_forward_34491178",
+        "https://www.xinfinite.net/t/topic/13723",
+        "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v5_1.quark.cn&id=28_28b3a530a92cd864c1d1189c023c88fe",
+        "https://www.xuenarui.com/resorts/3",
+        "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_5141633525749062364"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--jiangshuai",
+      "resort_id": "wanda-changbaishan",
+      "name": "将帅",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "2026-27官方开放计划列于野雪道组（12月24日视降雪量开放），官方难度未标称；夸克攻略：'将帅⭐⭐（野雪道，虽适合初级双板但窄且平，不适合单板新手）'；雪纳瑞标高级道、OSM测算长501m、坡度21.1°（与攻略描述有出入，待核实）；百度知道提及将帅道曾暂未开放；名称似连接将军/帅两区，对应索道待核实",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 501,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.thepaper.cn/newsdetail_forward_34491178",
+        "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v5_1.quark.cn&id=28_28b3a530a92cd864c1d1189c023c88fe",
+        "https://www.xuenarui.com/resorts/3",
+        "https://zhidao.baidu.com/question/951208045021909572.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--suidao",
+      "resort_id": "wanda-changbaishan",
+      "name": "隧道",
+      "number": "E1",
+      "difficulty_official": "unknown",
+      "difficulty_note": "2026-27官方开放计划列名'隧道'（11月28日开放，与大将军/小绅士同批）；去哪儿引2025-26雪季为11月29日；夸克攻略：'白虎索-连接道-小隧道-往左绅士下；往右淑女下，坐帅索上山顶'，即白虎区与绅士/淑女区之间的连接隧道；雪纳瑞标高级道（疑误标）、OSM测算长435m、坡度17.3°；编号E1来自雪纳瑞/OSM",
+      "start_point": "白虎索上站附近连接道末端",
+      "end_point": "绅士/淑女区岔口",
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 435,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--shenshi-baihu-lianjie",
+        "wanda-changbaishan--xiaoshenshi",
+        "wanda-changbaishan--shenshi",
+        "wanda-changbaishan--shunv"
+      ],
+      "forks": "出隧道后往左绅士/小绅士方向、往右淑女方向（夸克攻略）",
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.thepaper.cn/newsdetail_forward_34491178",
+        "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide",
+        "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v5_1.quark.cn&id=28_28b3a530a92cd864c1d1189c023c88fe",
+        "https://www.xuenarui.com/resorts/3"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--shenshi-baihu-lianjie",
+      "resort_id": "wanda-changbaishan",
+      "name": "绅士白虎连接道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "雪纳瑞/OSM收录名'绅士白虎连接道'，标初级道，测算长409m、坡度8°（度数未换算）；夸克攻略称'两索间连接路'（白虎索-连接道-小隧道-往左绅士下/往右淑女下），主观难度⭐⭐；官方开放计划未单列此名（仅列'隧道'）",
+      "start_point": "白虎索上站附近",
+      "end_point": "隧道入口",
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 409,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--baihu",
+        "wanda-changbaishan--xiaobaihu",
+        "wanda-changbaishan--suidao",
+        "wanda-changbaishan--shenshi",
+        "wanda-changbaishan--xiaoshenshi",
+        "wanda-changbaishan--shunv"
+      ],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/3",
+        "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v5_1.quark.cn&id=28_28b3a530a92cd864c1d1189c023c88fe"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--junzi",
+      "resort_id": "wanda-changbaishan",
+      "name": "君子道",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "吉林文旅（悠游吉林）2026-27试滑公告：'君子道、三将军还增设趣味障碍与回转设计……感受林间滑行的乐趣'；官方开放计划以'嘻哈公园(君子)'列名（12月29日开放），即嘻哈公园设于君子道；难度/参数官方未标称",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--xiha-park"
+      ],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.thepaper.cn/newsdetail_forward_34491178",
+        "https://news.tom.com/202610/4918377871.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--xiha-park",
+      "resort_id": "wanda-changbaishan",
+      "name": "嘻哈公园（君子）",
+      "number": null,
+      "difficulty_official": "park",
+      "difficulty_note": "2026-27官方开放计划'嘻哈公园(君子)'12月29日开放；去哪儿引2025-26雪季开放计划亦有'嘻哈公园'（12月29日）；设于君子道（见君子道记录）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--junzi"
+      ],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.thepaper.cn/newsdetail_forward_34491178",
+        "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--momo-shulin",
+      "resort_id": "wanda-changbaishan",
+      "name": "MOMO树林道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "2026-27官方开放计划'MOMO树林道(小白虎)'12月5日根据降雪量开放；去哪儿引2025-26雪季为12月6日；携程攻略称其为初级道：'另外我们还有两条初级道，Momo树林道和统帅。这两条雪道呢难度较高一些，需要熟练掌握转弯技术和刹车技巧'；位于小白虎区域林间",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--xiaobaihu"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-baihu"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.thepaper.cn/newsdetail_forward_34491178",
+        "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide",
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?allianceId=1049189&articleId=28724277"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--sanjiangjun-shulin",
+      "resort_id": "wanda-changbaishan",
+      "name": "三将军树林道",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "2026-27官方开放计划'三将军树林道'12月12日开放（与白虎/趣味公园(三将军)/统帅同批）；林间雪道，难度未标称；去哪儿引2025-26雪季同批次名为'威斯汀树林道'，是否改名待核实（见威斯汀树林道记录）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--sanjiangjun"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-jiangjun"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.thepaper.cn/newsdetail_forward_34491178",
+        "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--weisiting-shulin",
+      "resort_id": "wanda-changbaishan",
+      "name": "威斯汀树林道",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "仅见于去哪儿引2025-26雪季开放信息（12月13日开放，与白虎/趣味公园/统帅同批）；2026-27雪季官方开放计划同批次为'三将军树林道'，未再列此名，是否同一雪道改名待核实；威斯汀酒店位于度假区中心左侧、靠近新人魔毯区（去哪儿酒店位置攻略），与三将军坡面位置关系待核实",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--chuji-park",
+      "resort_id": "wanda-changbaishan",
+      "name": "初级公园（魔毯区）",
+      "number": null,
+      "difficulty_official": "park",
+      "difficulty_note": "2026-27官方开放计划'初级公园(魔毯区)'11月28日开放；去哪儿引2025-26雪季'初级公园'11月29日开放；魔毯区内的初级地形公园",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-motan"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.thepaper.cn/newsdetail_forward_34491178",
+        "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--quwei-park",
+      "resort_id": "wanda-changbaishan",
+      "name": "趣味公园（三将军）",
+      "number": null,
+      "difficulty_official": "park",
+      "difficulty_note": "2026-27官方开放计划'趣味公园(三将军)'12月12日开放；去哪儿引2025-26雪季'趣味公园'12月13日开放；吉林文旅公告：三将军增设趣味障碍与回转设计；设于三将军道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--sanjiangjun"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-jiangjun"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.thepaper.cn/newsdetail_forward_34491178",
+        "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--gaoji-park",
+      "resort_id": "wanda-changbaishan",
+      "name": "高级公园（黑龙）",
+      "number": null,
+      "difficulty_official": "park",
+      "difficulty_note": "2026-27官方开放计划'高级公园(黑龙)'12月29日开放；去哪儿引2025-26雪季'高级公园'12月29日开放；设于黑龙道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--heilong"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-long"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.thepaper.cn/newsdetail_forward_34491178",
+        "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--chuji-xunliandao",
+      "resort_id": "wanda-changbaishan",
+      "name": "初级训练道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "雪纳瑞/OSM收录名'初级训练道'，标初级道，测算长294m、坡度7.4°（度数未换算）；疑为魔毯区练习道，与小镇/格蕾丝/巴克/果松各初级区的对应关系待核实",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 294,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/3"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--xuedao-1",
+      "resort_id": "wanda-changbaishan",
+      "name": "1号雪道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "雪纳瑞/OSM收录名'1号雪道'，标初级道，测算长222m、坡度8.6°（度数未换算）；疑为魔毯区练习道，官方命名与归属待核实",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 222,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/3"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--xuedao-2",
+      "resort_id": "wanda-changbaishan",
+      "name": "2号雪道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "雪纳瑞/OSM收录名'2号雪道'，标中级道，测算长103m、坡度11.8°（度数未换算）；疑为魔毯区练习道，官方命名与归属待核实",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 103,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/3"
+      ],
+      "data_quality": "partial"
+    }
+  ],
+  "lifts": [
+    {
+      "id": "wanda-changbaishan--lift-taizi",
+      "resort_id": "wanda-changbaishan",
+      "name": "太子索（7条索道之一，太子区域近年暂未开放）",
+      "type": "unknown",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.ctrip.com/webapp/you/community/detail?articleId=25585149",
+        "https://baijiahao.baidu.com/s?id=1844488816707892848",
+        "https://m.dianping.com/ugcdetail/246373147"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--lift-liangdao",
+      "resort_id": "wanda-changbaishan",
+      "name": "粮道索（7条索道之一，近年暂未开放）",
+      "type": "unknown",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.ctrip.com/webapp/you/community/detail?articleId=25585149",
+        "https://baijiahao.baidu.com/s?id=1844488816707892848"
+      ],
+      "data_quality": "partial"
+    }
+  ]
+}

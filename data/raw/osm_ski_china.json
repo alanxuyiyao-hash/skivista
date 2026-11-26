@@ -1,0 +1,6930 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-17T16:09:42Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 301100183,
+  "lat": 42.4084266,
+  "lon": 78.4662079,
+  "tags": {
+    "email": "info@karakol-ski.kg",
+    "highest_summit": "3040",
+    "leisure": "ski_resort",
+    "name": "Горнолыжная база \"Каракол\"",
+    "name:en": "Mountain ski base \"Karakol\"",
+    "name:ru": "Горнолыжная база \"Каракол\"",
+    "phone": "+996(772)53-40-81",
+    "sport": "skiing",
+    "website": "https://www.karakol-ski.kg/"
+  }
+},
+{
+  "type": "node",
+  "id": 368663679,
+  "lat": 35.9079372,
+  "lon": 127.7555849,
+  "tags": {
+    "name": "실크로드스키샵",
+    "name:ko": "실크로드스키샵",
+    "shop": "sports",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 385611949,
+  "lat": 52.0493569,
+  "lon": 113.5762307,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "СОК Высокогорье",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 513156873,
+  "lat": 34.0496234,
+  "lon": 74.3867626,
+  "tags": {
+    "name": "Ski Rental",
+    "shop": "rental",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 513175047,
+  "lat": 34.0617800,
+  "lon": 74.3988800,
+  "tags": {
+    "name": "Babareshi, Slope 1",
+    "piste:difficulty": "intermediate",
+    "piste:type": "freeride",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 513175257,
+  "lat": 34.0726996,
+  "lon": 74.3976187,
+  "tags": {
+    "name": "VIKAT BABARISHI",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 513175747,
+  "lat": 34.0617100,
+  "lon": 74.4000800,
+  "tags": {
+    "name": "Babareshi, Slope 2",
+    "piste:difficulty": "intermediate",
+    "piste:type": "freeride",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 513175749,
+  "lat": 34.0614800,
+  "lon": 74.4011800,
+  "tags": {
+    "name": "Babareshi, Slope 3",
+    "piste:difficulty": "intermediate",
+    "piste:type": "freeride",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 567851157,
+  "lat": 53.3071134,
+  "lon": 83.7597599,
+  "tags": {
+    "name": "Лыжная база АлтГУ",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 582452986,
+  "lat": 53.6694633,
+  "lon": 87.1342315,
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 599916618,
+  "lat": 53.3098627,
+  "lon": 83.7560032,
+  "tags": {
+    "name": "Лыжная база АГМУ",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 652987921,
+  "lat": 35.3890950,
+  "lon": 134.5690110,
+  "tags": {
+    "name": "ハイパーボウル東鉢 (Hyper bowl Tohachi)",
+    "name:en": "Hyper bowl Tohachi",
+    "name:ja": "ハイパーボウル東鉢",
+    "piste:type": "snow_park",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 692808913,
+  "lat": 53.6288356,
+  "lon": 87.1960812,
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 692808934,
+  "lat": 53.6329488,
+  "lon": 87.1910768,
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 702394016,
+  "lat": 35.5040012,
+  "lon": 134.6525983,
+  "tags": {
+    "name": "Kanabe Ski Resort",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 928104616,
+  "lat": 51.8144985,
+  "lon": 85.8076275,
+  "tags": {
+    "name": "ВГЛК \"Манжерок\"",
+    "name:en": "All season ski resort Manzherok",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 1243954947,
+  "lat": 50.2038010,
+  "lon": 82.7025100,
+  "tags": {
+    "name": "вехняя точка 2-го подъёмника",
+    "piste:difficulty": "intermediate",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 1545506878,
+  "lat": 44.1239069,
+  "lon": 133.3307112,
+  "tags": {
+    "name": "Арсеньев",
+    "name:ja": "アルセーニエフ",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 1671567802,
+  "lat": 51.8989796,
+  "lon": 85.3875342,
+  "tags": {
+    "name": "ГК Давегор",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 1671584375,
+  "lat": 51.7995652,
+  "lon": 85.7198738,
+  "tags": {
+    "name": "ГК Бирюзовая Катунь",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 2084262259,
+  "lat": 52.4370950,
+  "lon": 103.7551110,
+  "tags": {
+    "name": "Юбилейный",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 2085397505,
+  "lat": 52.4365000,
+  "lon": 103.7259140,
+  "tags": {
+    "name": "Ангарская горка",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 2085397508,
+  "lat": 52.4136584,
+  "lon": 103.7301995,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Лыжно-биатлонный комплекс Ангарskiй",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 2171659745,
+  "lat": 51.9649871,
+  "lon": 86.3837659,
+  "tags": {
+    "name": "ГК Солнечное сияние",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 2449532246,
+  "lat": 52.1568273,
+  "lon": 104.0997119,
+  "tags": {
+    "addr:housenumber": "41А",
+    "addr:postcode": "666022",
+    "addr:street": "Карьерная улица",
+    "name": "Горнолыжный комплекс \"Олха\"",
+    "phone": "+7 3952 400483",
+    "sport": "skiing",
+    "website": "https://angara.net/ski/olha/"
+  }
+},
+{
+  "type": "node",
+  "id": 2449553829,
+  "lat": 51.5095480,
+  "lon": 104.1209677,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Горнолыжный курорт \"Гора Соболиная\"",
+    "sport": "skiing",
+    "website": "https://baikalski.net/"
+  }
+},
+{
+  "type": "node",
+  "id": 2972123358,
+  "lat": 35.8905220,
+  "lon": 127.7368433,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "무주덕유산리조트",
+    "name:ko": "Muju Deogyusan Resort",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 3105626818,
+  "lat": 37.6610356,
+  "lon": 128.6786846,
+  "tags": {
+    "man_made": "tower",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 3298577317,
+  "lat": 52.9275671,
+  "lon": 91.3613100,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Гладенькая",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 3389125563,
+  "lat": 34.0518266,
+  "lon": 74.3983272,
+  "tags": {
+    "name": "Himalayan Edges",
+    "shop": "sports",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 3406040131,
+  "lat": 43.4199599,
+  "lon": 126.6127559,
+  "tags": {
+    "name": "北大壶雪场",
+    "name:en": "Beidahu Ski Resort",
+    "name:zh": "北大壶雪场",
+    "sport": "skiing",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 3523617545,
+  "lat": 35.3135467,
+  "lon": 133.9838498,
+  "tags": {
+    "name": "恩原高原スキー場",
+    "source": "GSImaps/std",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 4114670610,
+  "lat": 53.6918900,
+  "lon": 88.0831455,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Феникс",
+    "opening_hours": "8:00-20:00",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 4317864557,
+  "lat": 49.9445045,
+  "lon": 83.0073157,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Алтайские альпы",
+    "name:en": "Altay Alps",
+    "name:ru": "Алтайские Альпы",
+    "opening_hours": "24/7",
+    "phone": "87232243026",
+    "sport": "skiing",
+    "website": "https://alps.altay.kz/"
+  }
+},
+{
+  "type": "node",
+  "id": 4963602737,
+  "lat": 42.6393664,
+  "lon": 74.6288419,
+  "tags": {
+    "ele": "2000",
+    "email": "info@chunkurchak.kg",
+    "leisure": "ski_resort",
+    "name": "Горнолыжная база Чункурчак",
+    "name:en": "Ski base Chunkurchak",
+    "phone": "+996558586898",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 6926956938,
+  "lat": 37.1737327,
+  "lon": 102.8511580,
+  "tags": {
+    "description": "Hotel accepts foreigners (Oct 2019)",
+    "leisure": "ski_resort",
+    "name": "乌鞘岭国际滑雪场"
+  }
+},
+{
+  "type": "node",
+  "id": 6944175246,
+  "lat": 42.3127524,
+  "lon": 73.8088114,
+  "tags": {
+    "leisure": "ski_resort",
+    "name": "Горнолыжная база ТОО-АШУУ",
+    "name:en": "Ski base Too Ashuu",
+    "phone": "+996312511226",
+    "sport": "skiing",
+    "website": "http://too-ashuu.kg/"
+  }
+},
+{
+  "type": "node",
+  "id": 7130366931,
+  "lat": 42.7189258,
+  "lon": 75.5808923,
+  "tags": {
+    "name": "Лыжная база \"Орловка\"",
+    "name:en": "Ski base \"Orlovka\"",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 7986774668,
+  "lat": 47.8680968,
+  "lon": 107.0463491,
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 8270231539,
+  "lat": 35.4235916,
+  "lon": 128.9856720,
+  "tags": {
+    "leisure": "ski_resort",
+    "name": "스키장"
+  }
+},
+{
+  "type": "node",
+  "id": 9391133034,
+  "lat": 50.3838018,
+  "lon": 127.6327162,
+  "tags": {
+    "leisure": "pitch",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 10542639730,
+  "lat": 33.9970193,
+  "lon": 118.3246413,
+  "tags": {
+    "access": "customers",
+    "leisure": "pitch",
+    "name": "宿迁运河湾滑雪场",
+    "sport": "skiing",
+    "surface": "dirt"
+  }
+},
+{
+  "type": "node",
+  "id": 11950885876,
+  "lat": 43.1975225,
+  "lon": 133.0824649,
+  "tags": {
+    "leisure": "pitch",
+    "name": "Лыжная трасса",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 12729438247,
+  "lat": 51.5278224,
+  "lon": 81.2219608,
+  "tags": {
+    "club": "sport",
+    "name": "Рубцовчанин",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 13075938133,
+  "lat": 22.8540051,
+  "lon": 112.7581578,
+  "tags": {
+    "leisure": "pitch",
+    "name": "鹭湖旱雪小镇",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 13075938134,
+  "lat": 22.8536998,
+  "lon": 112.7588147,
+  "tags": {
+    "leisure": "pitch",
+    "name": "滑圈道",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "node",
+  "id": 13355582027,
+  "lat": 34.0457372,
+  "lon": 74.3842953,
+  "tags": {
+    "leisure": "ski_area",
+    "name": "Ski Gulmarg",
+    "sport": "skiing",
+    "tourism": "attraction",
+    "website": "https://skigulmarg.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13511948441,
+  "lat": 37.6747121,
+  "lon": 128.7008370,
+  "tags": {
+    "name": "K2스키샵",
+    "shop": "sports",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 32083800,
+  "center": {
+    "lat": 37.1941108,
+    "lon": 128.8291426
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "recreation_ground",
+    "name": "하이원스키장",
+    "name:en": "HiOne Ski",
+    "sport": "skiing",
+    "website": "https://www.high1.com/ski/index.do"
+  }
+},
+{
+  "type": "way",
+  "id": 39016082,
+  "center": {
+    "lat": 52.0483266,
+    "lon": 113.5863607
+  },
+  "tags": {
+    "leisure": "track",
+    "name": "СОК Высокогорье",
+    "piste:difficulty": "easy",
+    "piste:type": "nordic",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 39016083,
+  "center": {
+    "lat": 52.0478886,
+    "lon": 113.5811464
+  },
+  "tags": {
+    "leisure": "track",
+    "name": "СОК Высокогорье",
+    "piste:difficulty": "easy",
+    "piste:type": "nordic",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 39016110,
+  "center": {
+    "lat": 52.0475946,
+    "lon": 113.5899843
+  },
+  "tags": {
+    "leisure": "track",
+    "name": "СОК Высокогорье",
+    "piste:difficulty": "easy",
+    "piste:type": "nordic",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 39016112,
+  "center": {
+    "lat": 52.0477501,
+    "lon": 113.5829001
+  },
+  "tags": {
+    "leisure": "track",
+    "name": "СОК Высокогорье",
+    "piste:difficulty": "easy",
+    "piste:type": "nordic",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703430,
+  "center": {
+    "lat": 34.0332250,
+    "lon": 74.4008550
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703434,
+  "center": {
+    "lat": 34.0373295,
+    "lon": 74.4087100
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703436,
+  "center": {
+    "lat": 34.0359000,
+    "lon": 74.4070050
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703438,
+  "center": {
+    "lat": 34.0304991,
+    "lon": 74.3982100
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703440,
+  "center": {
+    "lat": 34.0259650,
+    "lon": 74.3958100
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703443,
+  "center": {
+    "lat": 34.0248300,
+    "lon": 74.3944000
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703444,
+  "center": {
+    "lat": 34.0234200,
+    "lon": 74.3897800
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703445,
+  "center": {
+    "lat": 34.0225000,
+    "lon": 74.3759850
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703446,
+  "center": {
+    "lat": 34.0214950,
+    "lon": 74.3810800
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703447,
+  "center": {
+    "lat": 34.0219850,
+    "lon": 74.3763850
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703449,
+  "center": {
+    "lat": 34.0218600,
+    "lon": 74.3766400
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703450,
+  "center": {
+    "lat": 34.0246800,
+    "lon": 74.3737300
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703451,
+  "center": {
+    "lat": 34.0233700,
+    "lon": 74.3753400
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703452,
+  "center": {
+    "lat": 34.0255050,
+    "lon": 74.3716050
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703472,
+  "center": {
+    "lat": 34.0644950,
+    "lon": 74.4032200
+  },
+  "tags": {
+    "name": "Slope 3",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703475,
+  "center": {
+    "lat": 34.0654300,
+    "lon": 74.3999550
+  },
+  "tags": {
+    "name": "Slope 1",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703479,
+  "center": {
+    "lat": 34.0349900,
+    "lon": 74.4037350
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703482,
+  "center": {
+    "lat": 34.0622050,
+    "lon": 74.4000700
+  },
+  "tags": {
+    "name": "2",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703486,
+  "center": {
+    "lat": 34.0249181,
+    "lon": 74.3684057
+  },
+  "tags": {
+    "name": "trail in Drang Valley",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703493,
+  "center": {
+    "lat": 34.0346050,
+    "lon": 74.4046300
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703499,
+  "center": {
+    "lat": 34.0505100,
+    "lon": 74.3870450
+  },
+  "tags": {
+    "aerialway": "drag_lift",
+    "name": "T-Lift- 2",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703507,
+  "center": {
+    "lat": 34.0501700,
+    "lon": 74.3887100
+  },
+  "tags": {
+    "aerialway": "drag_lift",
+    "name": "T-Lift-1",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703508,
+  "center": {
+    "lat": 34.0500184,
+    "lon": 74.3887399
+  },
+  "tags": {
+    "area": "yes",
+    "landuse": "sport",
+    "name": "Bunny Slopes",
+    "piste:difficulty": "novice",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41703509,
+  "center": {
+    "lat": 34.0505037,
+    "lon": 74.3872788
+  },
+  "tags": {
+    "area": "yes",
+    "landuse": "sport",
+    "name": "Bunny Slopes",
+    "piste:difficulty": "novice",
+    "piste:grooming": "classic",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41704027,
+  "center": {
+    "lat": 34.0369200,
+    "lon": 74.4066150
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 41704030,
+  "center": {
+    "lat": 34.0357850,
+    "lon": 74.4050450
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 46999143,
+  "center": {
+    "lat": 40.3299657,
+    "lon": 116.8564861
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "南山滑雪场",
+    "name:en": "Nanshan Ski Resort",
+    "name:zh": "南山滑雪场",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 59366465,
+  "center": {
+    "lat": 35.2184745,
+    "lon": 134.3863245
+  },
+  "tags": {
+    "landuse": "recreation_ground",
+    "name": "ちくさ高原スキー場",
+    "source": "Landsat",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 66824494,
+  "center": {
+    "lat": 53.8311281,
+    "lon": 87.1856238
+  },
+  "tags": {
+    "addr:housenumber": "24",
+    "addr:street": "Горьковская улица",
+    "amenity": "training",
+    "building": "yes",
+    "name": "СДЮШОР по горным лыжам и сноуборду",
+    "sport": "skiing",
+    "training": "sport"
+  }
+},
+{
+  "type": "way",
+  "id": 93185635,
+  "center": {
+    "lat": 53.7237394,
+    "lon": 78.0150095
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Лыжная база",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 93871908,
+  "center": {
+    "lat": 43.2076292,
+    "lon": 132.0785248
+  },
+  "tags": {
+    "leisure": "stadium",
+    "lit": "yes",
+    "name": "Детская горка для тюбингов",
+    "source": "survey",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 95924662,
+  "center": {
+    "lat": 42.7164861,
+    "lon": 75.5836677
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "lit": "yes",
+    "name": "Лыжная база \"Орловка\"",
+    "name:en": "Ski base \"Orlovka\"",
+    "name:ru": "Лыжная база \"Орловка\"",
+    "phone": "+996312937873",
+    "piste:difficulty": "easy",
+    "piste:type": "skitour",
+    "website": "http://orlovka.kg"
+  }
+},
+{
+  "type": "way",
+  "id": 96520101,
+  "center": {
+    "lat": 43.1666962,
+    "lon": 132.7269140
+  },
+  "tags": {
+    "leisure": "pitch",
+    "lit": "no",
+    "name": "горнолыжный спуск \"С-Нежная\"",
+    "piste:difficulty": "easy",
+    "piste:type": "downhill",
+    "source": "survey",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 97189994,
+  "center": {
+    "lat": 35.3860049,
+    "lon": 134.5353508
+  },
+  "tags": {
+    "piste:difficulty": "novice",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 104144195,
+  "center": {
+    "lat": 53.2847883,
+    "lon": 83.7675345
+  },
+  "tags": {
+    "piste:difficulty": "easy",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 104144280,
+  "center": {
+    "lat": 53.2837641,
+    "lon": 83.7673289
+  },
+  "tags": {
+    "piste:difficulty": "easy",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 104144289,
+  "center": {
+    "lat": 53.2825057,
+    "lon": 83.7667453
+  },
+  "tags": {
+    "piste:difficulty": "easy",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 107530089,
+  "center": {
+    "lat": 43.2080858,
+    "lon": 132.0783208
+  },
+  "tags": {
+    "leisure": "stadium",
+    "lit": "yes",
+    "name": "Детская горка для тюбингов",
+    "source": "survey",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 117754832,
+  "center": {
+    "lat": 35.2134853,
+    "lon": 129.0056658
+  },
+  "tags": {
+    "leisure": "ice_rink",
+    "name": "북구 문화 빙상센터",
+    "name:en": "Bukgu ice skite center",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 140834904,
+  "center": {
+    "lat": 43.2056657,
+    "lon": 132.0742482
+  },
+  "tags": {
+    "leisure": "stadium",
+    "lit": "yes",
+    "name": "3-я трасса (взрослая)",
+    "source": "survey",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 143448124,
+  "center": {
+    "lat": 34.7962131,
+    "lon": 132.4584272
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "スキーパーク寒曳",
+    "name:en": "Ski Park Kanbiki",
+    "note": "A13-06_34.xml",
+    "source": "MLIT, Japan"
+  }
+},
+{
+  "type": "way",
+  "id": 144711615,
+  "center": {
+    "lat": 43.4080897,
+    "lon": 132.5289939
+  },
+  "tags": {
+    "leisure": "stadium",
+    "name": "Детская горка для тюбингов",
+    "source": "image",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 144711618,
+  "center": {
+    "lat": 43.4057539,
+    "lon": 132.5313493
+  },
+  "tags": {
+    "leisure": "stadium",
+    "lit": "yes",
+    "name": "Склон для начинающих 350 м",
+    "source": "image",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 144712468,
+  "center": {
+    "lat": 43.4070338,
+    "lon": 132.5334006
+  },
+  "tags": {
+    "leisure": "stadium",
+    "source": "survey",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 146183171,
+  "center": {
+    "lat": 43.1667440,
+    "lon": 132.7252127
+  },
+  "tags": {
+    "leisure": "stadium",
+    "lit": "no",
+    "name": "Детская горка для тюбингов",
+    "piste:difficulty": "easy",
+    "piste:grooming": "backcountry",
+    "piste:type": "sled",
+    "source": "survey",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 146227004,
+  "center": {
+    "lat": 53.7038232,
+    "lon": 91.5162916
+  },
+  "tags": {
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 146456431,
+  "center": {
+    "lat": 34.8131044,
+    "lon": 132.3648959
+  },
+  "tags": {
+    "abandoned": "yes",
+    "landuse": "winter_sports",
+    "name": "アサヒテングストン",
+    "name:en": "Asahi Tengston Snow Park",
+    "note": "A13-06_32.xml",
+    "source": "MLIT, Japan"
+  }
+},
+{
+  "type": "way",
+  "id": 158305094,
+  "center": {
+    "lat": 52.1507699,
+    "lon": 104.0970439
+  },
+  "tags": {
+    "name": "Горнолыжная трасса",
+    "piste:difficulty": "intermediate",
+    "piste:grooming": "classic",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 158305095,
+  "center": {
+    "lat": 52.1500689,
+    "lon": 104.0999125
+  },
+  "tags": {
+    "piste:difficulty": "advanced",
+    "piste:grooming": "mogul",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 158305098,
+  "center": {
+    "lat": 52.1503248,
+    "lon": 104.0931908
+  },
+  "tags": {
+    "name": "Горнолыжная трасса",
+    "piste:difficulty": "easy",
+    "piste:grooming": "classic",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 190067120,
+  "center": {
+    "lat": 52.8497019,
+    "lon": 80.9442598
+  },
+  "tags": {
+    "addr:city": "Завьялово",
+    "addr:housenumber": "70",
+    "addr:street": "Боровая улица",
+    "building": "school",
+    "leisure": "sports_centre",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 195016595,
+  "center": {
+    "lat": 50.0183973,
+    "lon": 82.6896343
+  },
+  "tags": {
+    "addr:country": "KZ",
+    "building": "yes",
+    "name": "9 километр",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 206098030,
+  "center": {
+    "lat": 43.1721010,
+    "lon": 132.7414257
+  },
+  "tags": {
+    "description": "лыжня",
+    "highway": "path",
+    "piste:difficulty": "novice",
+    "piste:grooming": "classic",
+    "piste:type": "nordic",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 224610062,
+  "center": {
+    "lat": 37.7964196,
+    "lon": 127.2511065
+  },
+  "tags": {
+    "disused": "yes",
+    "landuse": "winter_sports",
+    "name": "베어스타운리조트 (Bears Town Resort)",
+    "name:en": "Bears Town Resort",
+    "name:ko": "베어스타운리조트",
+    "note": "Resort boundary is estimated."
+  }
+},
+{
+  "type": "way",
+  "id": 229258510,
+  "center": {
+    "lat": 37.7991760,
+    "lon": 127.2484944
+  },
+  "tags": {
+    "colour": "#117911",
+    "name": "리틀베어 (Little Bear)",
+    "name:ko": "리틀베어 (Little Bear)",
+    "piste:difficulty": "easy",
+    "piste:type": "downhill",
+    "ref": "10",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 229258511,
+  "center": {
+    "lat": 37.7960129,
+    "lon": 127.2568582
+  },
+  "tags": {
+    "colour": "#384180",
+    "name": "리틀폴라 (Little Polar)",
+    "name:ko": "리틀폴라 (Little Polar)",
+    "piste:difficulty": "intermediate",
+    "piste:type": "downhill",
+    "ref": "8",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 229258512,
+  "center": {
+    "lat": 37.7984118,
+    "lon": 127.2508927
+  },
+  "tags": {
+    "colour": "#B46B43",
+    "name": "빅베어 (Big Bear)",
+    "name:ko": "빅베어 (Big Bear)",
+    "piste:difficulty": "easy;intermediate",
+    "piste:type": "downhill",
+    "ref": "9",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 229258513,
+  "center": {
+    "lat": 37.7960901,
+    "lon": 127.2570975
+  },
+  "tags": {
+    "colour": "#3DCCE7",
+    "name": "빅폴라 (Big Polar)",
+    "name:ko": "빅폴라 (Big Polar)",
+    "piste:difficulty": "advanced",
+    "piste:type": "downhill",
+    "ref": "7",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 229258514,
+  "center": {
+    "lat": 37.7952724,
+    "lon": 127.2532856
+  },
+  "tags": {
+    "colour": "#98557D",
+    "name": "스노우캣 (Snow Cat)",
+    "name:ko": "스노우캣 (Snow Cat)",
+    "piste:difficulty": "intermediate",
+    "piste:type": "downhill",
+    "ref": "4",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 229258515,
+  "center": {
+    "lat": 37.7953579,
+    "lon": 127.2532181
+  },
+  "tags": {
+    "colour": "#DE4631",
+    "name": "챌린지88 (Challenger)",
+    "name:ko": "챌린지88 (Challenger)",
+    "piste:difficulty": "advanced",
+    "piste:type": "downhill",
+    "ref": "10",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 229258516,
+  "center": {
+    "lat": 37.7973090,
+    "lon": 127.2511102
+  },
+  "tags": {
+    "colour": "#F1CC37",
+    "name": "챔피온 (Champion)",
+    "name:ko": "챔피온 (Champion)",
+    "piste:difficulty": "advanced",
+    "piste:type": "downhill",
+    "ref": "10",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 229258517,
+  "center": {
+    "lat": 37.7948805,
+    "lon": 127.2531687
+  },
+  "tags": {
+    "colour": "#B371AC",
+    "name": "파노라마 (Panorama)",
+    "name:ko": "파노라마 (Panorama)",
+    "piste:difficulty": "easy;intermediate",
+    "piste:type": "downhill",
+    "ref": "3",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 229258518,
+  "center": {
+    "lat": 37.8000649,
+    "lon": 127.2480504
+  },
+  "tags": {
+    "colour": "#8BD12B",
+    "name": "팬더 (Panda Bear)",
+    "name:ko": "팬더 (Panda Bear)",
+    "piste:difficulty": "novice",
+    "piste:type": "downhill;sled",
+    "ref": "11",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 229258519,
+  "center": {
+    "lat": 37.7962595,
+    "lon": 127.2513663
+  },
+  "tags": {
+    "colour": "#99BBDD",
+    "name": "환타지아 (Fantasia)",
+    "name:ko": "환타지아 (Fantasia)",
+    "piste:difficulty": "easy;intermediate",
+    "piste:type": "downhill",
+    "ref": "2",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 229258520,
+  "center": {
+    "lat": 37.7950788,
+    "lon": 127.2505745
+  },
+  "tags": {
+    "colour": "#D42E30",
+    "name": "훼밀리 (Family Slope)",
+    "name:ko": "훼밀리 (Family Slope)",
+    "piste:difficulty": "advanced",
+    "piste:type": "downhill",
+    "ref": "1",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 232743412,
+  "center": {
+    "lat": 38.8719401,
+    "lon": 121.6076583
+  },
+  "tags": {
+    "building": "yes",
+    "indoor": "yes",
+    "leisure": "sports_centre",
+    "name": "奥特曼冰雪世界",
+    "sport": "skiing",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 249911419,
+  "center": {
+    "lat": 43.2116826,
+    "lon": 76.9337980
+  },
+  "tags": {
+    "addr:city": "Алматы",
+    "addr:country": "KZ",
+    "addr:housenumber": "128Б",
+    "fixme": "add \"addr:street\"",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 255894006,
+  "center": {
+    "lat": 45.6083566,
+    "lon": 84.9272172
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "侏罗纪滑雪场",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 264350257,
+  "center": {
+    "lat": 22.5373919,
+    "lon": 113.9678109
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_hall",
+    "name": "阿尔卑斯冰雪世界",
+    "name:en": "Alps Ice and Snow World",
+    "name:zh": "阿尔卑斯冰雪世界",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 264545586,
+  "center": {
+    "lat": 52.2221450,
+    "lon": 104.3276677
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 282497843,
+  "center": {
+    "lat": 35.6920732,
+    "lon": 118.4184417
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 292818837,
+  "center": {
+    "lat": 33.9698659,
+    "lon": 109.0180810
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "翠华山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 320417628,
+  "center": {
+    "lat": 42.6310586,
+    "lon": 74.6363591
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "Горнолыжная база Чункурчак",
+    "name:en": "Ski base Chunkurchak",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 328504452,
+  "center": {
+    "lat": 38.2650559,
+    "lon": 128.3827301
+  },
+  "tags": {
+    "abandoned": "yes",
+    "landuse": "winter_sports",
+    "name": "Alps Resort",
+    "name:ko": "알프스리조트"
+  }
+},
+{
+  "type": "way",
+  "id": 365054524,
+  "center": {
+    "lat": 37.6621781,
+    "lon": 127.2659905
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "스타힐리조트",
+    "old_name": "천마산스키장",
+    "wikidata": "Q85981404",
+    "wikipedia": "ko:스타힐리조트"
+  }
+},
+{
+  "type": "way",
+  "id": 374650385,
+  "center": {
+    "lat": 22.6536781,
+    "lon": 120.2928488
+  },
+  "tags": {
+    "addr:city": "高雄市",
+    "addr:country": "TW",
+    "addr:district": "鼓山區",
+    "addr:full": "804高雄市鼓山區大順一路990號",
+    "addr:housenumber": "990",
+    "addr:postcode": "804",
+    "addr:street": "大順一路",
+    "branch": "高雄店",
+    "building": "yes",
+    "club": "sport",
+    "name": "Easyski 滑雪基地",
+    "old_name": "富祥汽車",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 377688820,
+  "center": {
+    "lat": 37.6271568,
+    "lon": 128.6770604
+  },
+  "tags": {
+    "alt_name:en": "Mona Yongpyong",
+    "alt_name:ko": "모나용평",
+    "landuse": "winter_sports",
+    "name": "용평리조트",
+    "name:en": "Yongpyong Resort",
+    "name:ko": "용평리조트",
+    "website": "https://www.yongpyong.co.kr/",
+    "wikidata": "Q485409",
+    "wikipedia": "en:Yongpyong Resort"
+  }
+},
+{
+  "type": "way",
+  "id": 407720449,
+  "center": {
+    "lat": 35.8152409,
+    "lon": 104.0792704
+  },
+  "tags": {
+    "fee": "10",
+    "landuse": "winter_sports",
+    "name": "兴隆山滑雪场",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 449158039,
+  "center": {
+    "lat": 35.4030264,
+    "lon": 134.5471360
+  },
+  "tags": {
+    "contact:phone": "0796-96-0201",
+    "contact:website": "https://www.hachi-hachikita.co.jp/",
+    "landuse": "winter_sports",
+    "name": "ハチ北高原スキー場",
+    "name:en": "Hachi Kita Ski Area",
+    "wikidata": "Q11326401",
+    "wikipedia": "ja:ハチ北スキー場"
+  }
+},
+{
+  "type": "way",
+  "id": 469518150,
+  "center": {
+    "lat": 37.3344797,
+    "lon": 127.2893508
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "곤지암스키장",
+    "name:en": "Konjiam Resort",
+    "name:ko": "곤지암스키장",
+    "website": "https://www.konjiamresort.co.kr/main.dev"
+  }
+},
+{
+  "type": "way",
+  "id": 471307387,
+  "center": {
+    "lat": 37.2137759,
+    "lon": 127.3430665
+  },
+  "tags": {
+    "contact:website": "https://www.jisanresort.co.kr/en/main.asp",
+    "landuse": "winter_sports",
+    "name": "지산포레스트리조트",
+    "name:en": "Jisan Forest Ski Resort"
+  }
+},
+{
+  "type": "way",
+  "id": 472468823,
+  "center": {
+    "lat": 46.8587842,
+    "lon": 134.4408930
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "Медвежья Долина"
+  }
+},
+{
+  "type": "way",
+  "id": 500404490,
+  "center": {
+    "lat": 37.3191288,
+    "lon": 126.8045678
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "안산썰매장"
+  }
+},
+{
+  "type": "way",
+  "id": 506135080,
+  "center": {
+    "lat": 43.7341070,
+    "lon": 131.9331085
+  },
+  "tags": {
+    "leisure": "stadium",
+    "lit": "yes",
+    "name": "Горка для тюбингов",
+    "source": "survey",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 507703932,
+  "center": {
+    "lat": 40.8832852,
+    "lon": 115.4361237
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "太舞滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 521709139,
+  "center": {
+    "lat": 51.9800750,
+    "lon": 84.9533469
+  },
+  "tags": {
+    "addr:housenumber": "77Д",
+    "addr:street": "улица Славского",
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Благодать",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 526595463,
+  "center": {
+    "lat": 31.9484506,
+    "lon": 104.6939657
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "九皇山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 526640325,
+  "center": {
+    "lat": 39.9464026,
+    "lon": 117.6009387
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "京东玉龙湾滑雪场",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 529265602,
+  "center": {
+    "lat": 36.0735626,
+    "lon": 117.2150743
+  },
+  "tags": {
+    "area": "yes",
+    "landuse": "winter_sports",
+    "piste:type": "yes",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 533578599,
+  "center": {
+    "lat": 40.9624521,
+    "lon": 115.3899806
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "Wanlong Paradise Resort",
+    "name:zh": "万龙度假天堂"
+  }
+},
+{
+  "type": "way",
+  "id": 533579023,
+  "center": {
+    "lat": 40.9479409,
+    "lon": 115.4190709
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "密苑云顶乐园",
+    "name:en": "Yunding Resort Secret Garden",
+    "name:zh": "云顶滑雪公园"
+  }
+},
+{
+  "type": "way",
+  "id": 533580382,
+  "center": {
+    "lat": 40.8337380,
+    "lon": 115.3724852
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "多乐美地度假山庄&滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 535229143,
+  "center": {
+    "lat": 35.2831872,
+    "lon": 118.3901564
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "临沂市茶山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 536749985,
+  "center": {
+    "lat": 36.1248878,
+    "lon": 103.9807349
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "兰州龙山国际滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 546824548,
+  "center": {
+    "lat": 36.4733976,
+    "lon": 117.1093522
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "金象山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 549563446,
+  "center": {
+    "lat": 40.2380456,
+    "lon": 116.3255578
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "军都山滑雪场",
+    "operator": "乔伟"
+  }
+},
+{
+  "type": "way",
+  "id": 555897348,
+  "center": {
+    "lat": 30.4729956,
+    "lon": 119.5925489
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "安吉江南天池滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 556730347,
+  "center": {
+    "lat": 37.4616448,
+    "lon": 128.6043920
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "정선 알파인 경기장",
+    "name:cs": "Lyžařské středisko Čongson",
+    "name:en": "Jeongseon Alpine Centre",
+    "sport": "skiing",
+    "wikidata": "Q3190014",
+    "wikipedia": "ko:정선 알파인 경기장"
+  }
+},
+{
+  "type": "way",
+  "id": 556756203,
+  "center": {
+    "lat": 37.5782394,
+    "lon": 128.3178123
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "휘닉스 평창",
+    "name:en": "Pheonix Park",
+    "sport": "skiing",
+    "wikidata": "Q2909263",
+    "wikipedia": "ko:휘닉스 평창"
+  }
+},
+{
+  "type": "way",
+  "id": 583243276,
+  "center": {
+    "lat": 39.0759767,
+    "lon": 117.1496837
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "南翠屏滑雪场",
+    "piste:type": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 662307917,
+  "center": {
+    "lat": 42.3988678,
+    "lon": 78.4771013
+  },
+  "tags": {
+    "email": "info@karakol-ski.kg",
+    "highest_summit": "3040",
+    "landuse": "winter_sports",
+    "name": "Горнолыжная база \"Каракол\"",
+    "name:en": "Ski resort \"Karakol\"",
+    "name:ru": "Горнолыжная база \"Каракол\"",
+    "phone": "+996 (772) 53-40-81",
+    "website": "https://www.karakol-ski.kg/"
+  }
+},
+{
+  "type": "way",
+  "id": 673656706,
+  "center": {
+    "lat": 35.3473452,
+    "lon": 134.4928297
+  },
+  "tags": {
+    "contact:website": "http://www.hyounosen.co.jp/",
+    "landuse": "winter_sports",
+    "name": "わかさ氷ノ山スキー場",
+    "name:en": "Wakasa Hyonosen Ski Resort",
+    "name:ja": "わかさ氷ノ山スキー場",
+    "name:ja-Latn": "Wakasa hyōnosen sukī-ba",
+    "source": "GSImaps/std",
+    "sport": "ski",
+    "wikidata": "Q17216179",
+    "wikipedia": "ja:わかさ氷ノ山スキー場"
+  }
+},
+{
+  "type": "way",
+  "id": 685267707,
+  "center": {
+    "lat": 33.3495583,
+    "lon": 130.1447548
+  },
+  "tags": {
+    "contact:website": "http://www.tenzan-resort.co.jp/",
+    "landuse": "winter_sports",
+    "name": "天山スキー場",
+    "name:en": "Tenzan Ski Resort",
+    "natural": "grassland",
+    "sport": "ski"
+  }
+},
+{
+  "type": "way",
+  "id": 693565110,
+  "center": {
+    "lat": 36.4471138,
+    "lon": 117.0121186
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "卧虎山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 693915492,
+  "center": {
+    "lat": 35.8390074,
+    "lon": 129.2799673
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "스키썰매장"
+  }
+},
+{
+  "type": "way",
+  "id": 693915494,
+  "center": {
+    "lat": 35.8379442,
+    "lon": 129.2806590
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "눈썰매장"
+  }
+},
+{
+  "type": "way",
+  "id": 695951178,
+  "center": {
+    "lat": 35.2618841,
+    "lon": 103.4029609
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "松鸣岩国际滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 700570201,
+  "center": {
+    "lat": 34.8100582,
+    "lon": 73.2436528
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "Klavo"
+  }
+},
+{
+  "type": "way",
+  "id": 700572345,
+  "center": {
+    "lat": 34.8198114,
+    "lon": 73.2455250
+  },
+  "tags": {
+    "landuse": "winter_sports"
+  }
+},
+{
+  "type": "way",
+  "id": 742790547,
+  "center": {
+    "lat": 51.8149420,
+    "lon": 85.8115301
+  },
+  "tags": {
+    "landuse": "winter_sports"
+  }
+},
+{
+  "type": "way",
+  "id": 756859588,
+  "center": {
+    "lat": 40.4465215,
+    "lon": 116.6510813
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "怀北国际滑雪场",
+    "name:en": "Beijing Huaibei International Ski Resort"
+  }
+},
+{
+  "type": "way",
+  "id": 761915739,
+  "center": {
+    "lat": 43.8430254,
+    "lon": 126.5202717
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "北山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 791217772,
+  "center": {
+    "lat": 37.1735885,
+    "lon": 128.9380554
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "오투리조트",
+    "name:en": "O2 Resort",
+    "website": "https://www.o2resort.com/SKI/basicInfo.jsp"
+  }
+},
+{
+  "type": "way",
+  "id": 805223246,
+  "center": {
+    "lat": 36.6678847,
+    "lon": 118.4402886
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "layer": "2",
+    "name": "青州驼山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 807710684,
+  "center": {
+    "lat": 31.6247693,
+    "lon": 118.3308924
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "郑蒲港圣祥冰雪世界",
+    "name:zh-Hant": "鄭蒲港聖祥冰雪世界",
+    "sport": "skiing",
+    "tourism:level:CN": "AAA"
+  }
+},
+{
+  "type": "way",
+  "id": 807968006,
+  "center": {
+    "lat": 36.6680998,
+    "lon": 118.4410271
+  },
+  "tags": {
+    "layer": "1",
+    "leisure": "pitch",
+    "name": "驼山滑雪场",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 843109178,
+  "center": {
+    "lat": 34.0278841,
+    "lon": 74.3973761
+  },
+  "tags": {
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 844917262,
+  "center": {
+    "lat": 35.0676591,
+    "lon": 133.0674603
+  },
+  "tags": {
+    "contact:website": "https://hiroshima-kenmori.com/",
+    "landuse": "winter_sports",
+    "name": "県民の森スキー場",
+    "name:en": "Kenmin no Mori Ski Area"
+  }
+},
+{
+  "type": "way",
+  "id": 887434326,
+  "center": {
+    "lat": 40.1087544,
+    "lon": 117.3845972
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "玉龙滑雪场",
+    "opening_hours:covid19": "08:30-15:30",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 890903267,
+  "center": {
+    "lat": 38.9389025,
+    "lon": 121.5184062
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "欢乐雪世界滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 895176345,
+  "center": {
+    "lat": 42.8828732,
+    "lon": 76.1569038
+  },
+  "tags": {
+    "amenity": "sports_centre",
+    "area": "yes",
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "Горнолыжная база Актюз",
+    "name:en": "Aktyz Mountain Resort",
+    "phone": "+996775583660",
+    "sport": "skiing",
+    "website": "https://aktyz.kg/"
+  }
+},
+{
+  "type": "way",
+  "id": 900624624,
+  "center": {
+    "lat": 35.4256258,
+    "lon": 128.9843096
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "에덴벨리스키장",
+    "name:en": "Eden Valley Resort",
+    "name:ko": "에덴벨리스키장"
+  }
+},
+{
+  "type": "way",
+  "id": 902507962,
+  "center": {
+    "lat": 37.2115428,
+    "lon": 127.2978791
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "양지파인리조트",
+    "name:en": "Yangji Pine Ski Resort",
+    "name:ko": "양지파인리조트",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 905553682,
+  "center": {
+    "lat": 50.2929486,
+    "lon": 83.5362424
+  },
+  "tags": {
+    "landuse": "winter_sports"
+  }
+},
+{
+  "type": "way",
+  "id": 913214961,
+  "center": {
+    "lat": 47.8241972,
+    "lon": 88.1552783
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "将军山滑雪场",
+    "note": "Estimated area"
+  }
+},
+{
+  "type": "way",
+  "id": 916976901,
+  "center": {
+    "lat": 50.2741355,
+    "lon": 83.3873810
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "Эдельвейс",
+    "name:ru": "Эдельвейс",
+    "sport": "skiing",
+    "website": "http://bazaridder.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 917040354,
+  "center": {
+    "lat": 50.2201062,
+    "lon": 83.5190181
+  },
+  "tags": {
+    "contact:vk": "https://vk.com/club38382337",
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "Ridderhutte",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 917056195,
+  "center": {
+    "lat": 50.2970909,
+    "lon": 83.5373613
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Stardust camp",
+    "rental": "ski",
+    "sport": "skiing",
+    "website": "http://www.stardustcamp.kz/"
+  }
+},
+{
+  "type": "way",
+  "id": 920010113,
+  "center": {
+    "lat": 40.9724716,
+    "lon": 115.3197713
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "拾雪川滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 920010114,
+  "center": {
+    "lat": 40.9690876,
+    "lon": 115.3041348
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "富龙滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 920010115,
+  "center": {
+    "lat": 40.9987039,
+    "lon": 115.3054519
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "翠云山银河滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 920010506,
+  "center": {
+    "lat": 41.0056944,
+    "lon": 115.4534258
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "长城岭滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 924339807,
+  "center": {
+    "lat": 36.5889420,
+    "lon": 118.5127105
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "青州国际滑雪场",
+    "name:en": "Yunmenshan 4 Season Ski Area",
+    "source": "www.qingzhou.gov.cn/21/8a1af45778498a6a0178bb17ecc90096/xx21553999.html;https://www.mushroomdryski.com/news/html/?476.html"
+  }
+},
+{
+  "type": "way",
+  "id": 928488489,
+  "center": {
+    "lat": 42.6365983,
+    "lon": 74.5239972
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "Горнолыжная база Кашка-Суу",
+    "name:en": "Kashka Suu ski resort",
+    "phone": "+996550404068",
+    "sport": "skiing",
+    "website": "https://kashka-suu.kg/"
+  }
+},
+{
+  "type": "way",
+  "id": 948157307,
+  "center": {
+    "lat": 50.3709401,
+    "lon": 127.6012280
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Прокат лыж",
+    "shop": "sports",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 952183491,
+  "center": {
+    "lat": 35.3893729,
+    "lon": 134.5610384
+  },
+  "tags": {
+    "contact:website": "https://tohachi.jp/",
+    "landuse": "winter_sports",
+    "name": "ハイパーボウル東鉢",
+    "name:en": "Hyper Bowl Tohachi",
+    "name:ja": "ハイパーボウル東鉢)",
+    "name:ja-Latn": "Haipābouru tōhachi"
+  }
+},
+{
+  "type": "way",
+  "id": 952183492,
+  "center": {
+    "lat": 35.3952732,
+    "lon": 134.5647167
+  },
+  "tags": {
+    "contact:website": "https://skyvalley.jp/",
+    "landuse": "winter_sports",
+    "name": "スカイバレイスキー場",
+    "name:en": "Sky Valley Ski Area",
+    "name:ja": "スカイバレイスキー場",
+    "name:ja-Latn": "Sukai barei sukī-ba",
+    "wikidata": "Q11311262",
+    "wikipedia": "ja:スカイバレイスキー場"
+  }
+},
+{
+  "type": "way",
+  "id": 958363389,
+  "center": {
+    "lat": 40.5265247,
+    "lon": 115.9624626
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "万科石京龙滑雪场",
+    "name:en": "Shijinglong Ski Resort"
+  }
+},
+{
+  "type": "way",
+  "id": 965690079,
+  "center": {
+    "lat": 40.8961163,
+    "lon": 115.4732226
+  },
+  "tags": {
+    "alt_name:en": "Kuyangshu Cross-country Skiing Center",
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "国家越野滑雪中心",
+    "name:en": "National Cross-Country Centre",
+    "name:zh": "国家越野滑雪中心",
+    "wikidata": "Q110290882",
+    "wikipedia": "zh:国家越野滑雪中心"
+  }
+},
+{
+  "type": "way",
+  "id": 966123528,
+  "center": {
+    "lat": 40.9067174,
+    "lon": 115.4664681
+  },
+  "tags": {
+    "alt_name:en": "Kuyangshu Ski Jumping Center",
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "国家跳台滑雪中心",
+    "name:en": "National Ski Jumping Centre",
+    "name:zh": "国家跳台滑雪中心",
+    "wikidata": "Q97182470",
+    "wikipedia": "zh:国家跳台滑雪中心"
+  }
+},
+{
+  "type": "way",
+  "id": 973901268,
+  "center": {
+    "lat": 29.7226770,
+    "lon": 121.1984189
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "商量岗滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 976963312,
+  "center": {
+    "lat": 39.9101041,
+    "lon": 116.1452963
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "首钢滑雪大跳台",
+    "name:en": "Big Air Shougang",
+    "name:ru": "Биг-эйр Шоген",
+    "name:zh": "首钢滑雪大跳台",
+    "name:zh-Hans": "首钢滑雪大跳台",
+    "name:zh-Hant": "首鋼滑雪大跳台",
+    "wikidata": "Q108425071",
+    "wikimedia_commons": "Category:Big Air Shougang",
+    "wikipedia": "zh:首钢滑雪大跳台"
+  }
+},
+{
+  "type": "way",
+  "id": 978951513,
+  "center": {
+    "lat": 29.2324687,
+    "lon": 121.0457680
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_hall",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 992613791,
+  "center": {
+    "lat": 40.3631221,
+    "lon": 116.6516887
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "雁栖欢乐冰雪季"
+  }
+},
+{
+  "type": "way",
+  "id": 993636303,
+  "center": {
+    "lat": 36.0903935,
+    "lon": 103.6784093
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "piste:difficulty": "easy",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 996583003,
+  "center": {
+    "lat": 37.1804798,
+    "lon": 102.8503574
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "乌鞘岭滑雪场",
+    "piste:difficulty": "novice",
+    "piste:type": "downhill",
+    "sport": "ski"
+  }
+},
+{
+  "type": "way",
+  "id": 997113561,
+  "center": {
+    "lat": 40.5419831,
+    "lon": 115.8019159
+  },
+  "tags": {
+    "alt_name": "雪飞燕",
+    "alt_name:en": "Xiaohaituo Alpine Skiing Field",
+    "landuse": "winter_sports",
+    "name": "国家高山滑雪中心",
+    "name:de": "Nationales Ski-Alpin-Zentrum Xiaohaituo",
+    "name:en": "National Alpine Skiing Centre",
+    "name:it": "centro nazionale di sci alpino Xiaohaituo",
+    "name:ru": "Национальный горнолыжный центр",
+    "name:zh": "国家高山滑雪中心",
+    "wikidata": "Q55642733",
+    "wikipedia": "zh:国家高山滑雪中心"
+  }
+},
+{
+  "type": "way",
+  "id": 997114631,
+  "center": {
+    "lat": 40.9110205,
+    "lon": 115.4788852
+  },
+  "tags": {
+    "alt_name:en": "Kuyanshu Biathlon Center",
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "国家冬季两项中心",
+    "name:en": "National Biathlon Centre",
+    "name:zh": "国家冬季两项中心",
+    "wikidata": "Q110319564",
+    "wikipedia": "zh:国家冬季两项中心"
+  }
+},
+{
+  "type": "way",
+  "id": 998811773,
+  "center": {
+    "lat": 40.4715645,
+    "lon": 116.8760012
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "云佛山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1001088488,
+  "center": {
+    "lat": 36.9761294,
+    "lon": 127.4271603
+  },
+  "tags": {
+    "landuse": "winter_sports"
+  }
+},
+{
+  "type": "way",
+  "id": 1006791428,
+  "center": {
+    "lat": 50.2217573,
+    "lon": 83.4049756
+  },
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/eastpolekzfreeride",
+    "contact:instagram": "https://www.instagram.com/eastpolekz",
+    "int_name": "Şığıs polyus",
+    "landuse": "winter_sports",
+    "leisure": "resort",
+    "name": "Шығыс полюс",
+    "name:en": "East Pole",
+    "name:kk": "Шығыс полюс",
+    "name:ru": "Восточный полюс",
+    "resort": "tourist_camp",
+    "sport": "skiing",
+    "website": "https://www.eastpole.kz/"
+  }
+},
+{
+  "type": "way",
+  "id": 1007205572,
+  "center": {
+    "lat": 45.2506607,
+    "lon": 127.4443895
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "帽儿山滑雪场",
+    "opening_hours": "08:30-16:30"
+  }
+},
+{
+  "type": "way",
+  "id": 1007213246,
+  "center": {
+    "lat": 45.6170137,
+    "lon": 127.2478612
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "吉华长寿山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1008397445,
+  "center": {
+    "lat": 42.6454283,
+    "lon": 74.7632000
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "Горнолыжный комплекс \"ЗиЛ\"",
+    "name:en": "ZiL Ski Resort",
+    "operator": "ОсОО «Кентор групп»;ОсОО «Гест Флоу»",
+    "phone": "0555094609",
+    "sport": "skiing",
+    "website": "https://zil.kg/"
+  }
+},
+{
+  "type": "way",
+  "id": 1008397450,
+  "center": {
+    "lat": 42.3056107,
+    "lon": 73.8154650
+  },
+  "tags": {
+    "amenity": "sports_centre",
+    "landuse": "winter_sports",
+    "name": "Горнолыжная база ТОО-АШУУ",
+    "name:en": "Ski base Too Ashuu",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1008397451,
+  "center": {
+    "lat": 42.6468962,
+    "lon": 74.5460712
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "Горнолыжная база Ак Таш",
+    "name:en": "Ak Tash ski base",
+    "phone": "+996772574439",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1028662039,
+  "center": {
+    "lat": 40.0782581,
+    "lon": 117.1409297
+  },
+  "tags": {
+    "building": "yes",
+    "description": "http://www.yuyangski.com.cn/",
+    "landuse": "winter_sports",
+    "name": "北京渔阳国际滑雪场",
+    "name:en": "Beijing Yuyang International Ski Resort"
+  }
+},
+{
+  "type": "way",
+  "id": 1030939452,
+  "center": {
+    "lat": 40.0344670,
+    "lon": 116.1511359
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "温泉冰雪体育公园",
+    "seasonal": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1033576624,
+  "center": {
+    "lat": 40.1292012,
+    "lon": 113.3790499
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "大同万龙白登山国际滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1035929305,
+  "center": {
+    "lat": 33.9971534,
+    "lon": 118.3248598
+  },
+  "tags": {
+    "access": "customers",
+    "landuse": "winter_sports",
+    "name": "运河湾滑雪场",
+    "opening_hours": "Dec-Jan"
+  }
+},
+{
+  "type": "way",
+  "id": 1035930707,
+  "center": {
+    "lat": 40.5207671,
+    "lon": 115.7806714
+  },
+  "tags": {
+    "alt_name": "雪游龙",
+    "landuse": "winter_sports",
+    "name": "国家雪车雪橇中心",
+    "name:en": "National Sliding Center",
+    "name:zh": "国家雪车雪橇中心",
+    "wikidata": "Q20984069",
+    "wikipedia": "zh:国家雪车雪橇中心"
+  }
+},
+{
+  "type": "way",
+  "id": 1036250233,
+  "center": {
+    "lat": 37.4888289,
+    "lon": 128.2483081
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "모글코스"
+  }
+},
+{
+  "type": "way",
+  "id": 1036250243,
+  "center": {
+    "lat": 37.4882403,
+    "lon": 128.2526182
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "펀파크 A2"
+  }
+},
+{
+  "type": "way",
+  "id": 1036272166,
+  "center": {
+    "lat": 37.4898735,
+    "lon": 128.2507260
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "눈썰매장"
+  }
+},
+{
+  "type": "way",
+  "id": 1037156692,
+  "center": {
+    "lat": 34.0182749,
+    "lon": 107.4001645
+  },
+  "tags": {
+    "addr:city": "宝鸡",
+    "addr:district": "太白县",
+    "addr:province": "陕西",
+    "addr:street": "鳌山度假区",
+    "landuse": "winter_sports",
+    "name": "鳌山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1051962579,
+  "center": {
+    "lat": 40.0109650,
+    "lon": 116.3771089
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "北京奥森四季滑雪场",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1054497527,
+  "center": {
+    "lat": 47.1681772,
+    "lon": 119.9281418
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "阿尔山太伟滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1059359562,
+  "center": {
+    "lat": 34.2557355,
+    "lon": 113.0861190
+  },
+  "tags": {
+    "landuse": "winter_sports"
+  }
+},
+{
+  "type": "way",
+  "id": 1065847592,
+  "center": {
+    "lat": 42.2859953,
+    "lon": 128.1906143
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "长白山和平滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1065975025,
+  "center": {
+    "lat": 33.7948966,
+    "lon": 133.1296608
+  },
+  "tags": {
+    "contact:website": "https://www.ishizuchi.com/ski/",
+    "landuse": "winter_sports",
+    "name": "石鎚スキー場ピクニック園地",
+    "name:en": "Ishizuchi SKi & Snowbaord Resort",
+    "wikidata": "Q11587268",
+    "wikipedia": "ja:石鎚スキー場"
+  }
+},
+{
+  "type": "way",
+  "id": 1081726428,
+  "center": {
+    "lat": 39.9277986,
+    "lon": 116.1332851
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "广宁冰雪嘉年华"
+  }
+},
+{
+  "type": "way",
+  "id": 1086115253,
+  "center": {
+    "lat": 33.0977894,
+    "lon": 131.1838249
+  },
+  "tags": {
+    "contact:email": "info@kujuski.sakura.ne.jp",
+    "contact:phone": "0973-79-2200",
+    "contact:website": "https://www.kujyuski.co.jp/",
+    "landuse": "winter_sports",
+    "name": "九重森林公園スキー場",
+    "name:en": "Kuju Forest Park",
+    "wikidata": "Q11370462",
+    "wikipedia": "ja:九重森林公園スキー場"
+  }
+},
+{
+  "type": "way",
+  "id": 1086288219,
+  "center": {
+    "lat": 33.5399227,
+    "lon": 132.8297915
+  },
+  "tags": {
+    "contact:website": "http://www.sol-fa.com/",
+    "landuse": "winter_sports",
+    "name": "SOL-FAオダスキーゲレンデ",
+    "name:en": "SOL-FA Oda ski slopes",
+    "name:ja": "SOL-FAオダスキーゲレンデ"
+  }
+},
+{
+  "type": "way",
+  "id": 1087495295,
+  "center": {
+    "lat": 35.5039971,
+    "lon": 134.6786113
+  },
+  "tags": {
+    "contact:website": "https://www.kannabe.co.jp/",
+    "landuse": "winter_sports",
+    "name": "アップかんなべ",
+    "name:en": "UP Kannabe Ski Resort",
+    "natural": "grassland",
+    "wikidata": "Q11283830",
+    "wikipedia": "ja:アップかんなべスキー場"
+  }
+},
+{
+  "type": "way",
+  "id": 1095470835,
+  "center": {
+    "lat": 47.8366080,
+    "lon": 88.1579386
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "地形公园"
+  }
+},
+{
+  "type": "way",
+  "id": 1097096892,
+  "center": {
+    "lat": 41.6481315,
+    "lon": 125.9538926
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "万峰通化滑雪度假区",
+    "name:en": "Wanfeng Tonghua Ski Resort",
+    "name:zh": "万峰通化滑雪度假区"
+  }
+},
+{
+  "type": "way",
+  "id": 1101207107,
+  "center": {
+    "lat": 46.5338084,
+    "lon": 90.3515450
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "青格里狼山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1107727284,
+  "center": {
+    "lat": 30.9213187,
+    "lon": 121.9025639
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "ice_rink",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1116025091,
+  "center": {
+    "lat": 37.5106215,
+    "lon": 121.3956320
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "塔山滑雪场",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1118191446,
+  "center": {
+    "lat": 30.1353674,
+    "lon": 110.4998955
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "五峰国际滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1122817275,
+  "center": {
+    "lat": 36.6229193,
+    "lon": 109.4777595
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "延安国际滑雪场",
+    "name:en": "Yan'an International Ski Area",
+    "name:zh": "延安国际滑雪场",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1124786559,
+  "center": {
+    "lat": 43.2266890,
+    "lon": 77.1430879
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "Oi-Qaragai"
+  }
+},
+{
+  "type": "way",
+  "id": 1125982668,
+  "center": {
+    "lat": 39.5966850,
+    "lon": 115.7658313
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "云居滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1127891843,
+  "center": {
+    "lat": 48.6067956,
+    "lon": 87.5489866
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "禾木（吉克普林）国际滑雪度假区"
+  }
+},
+{
+  "type": "way",
+  "id": 1135626375,
+  "center": {
+    "lat": 34.0599969,
+    "lon": 107.8975456
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "太白山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1150933778,
+  "center": {
+    "lat": 30.7764989,
+    "lon": 116.4289470
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "天柱山滑雪胜地"
+  }
+},
+{
+  "type": "way",
+  "id": 1154028988,
+  "center": {
+    "lat": 44.5665669,
+    "lon": 81.4105063
+  },
+  "tags": {
+    "alt_name": "赛里木湖国际滑雪度假区",
+    "landuse": "winter_sports",
+    "name": "赛里木湖滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1156526896,
+  "center": {
+    "lat": 42.6458346,
+    "lon": 74.5050466
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "Политехник",
+    "seasonal": "winter",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1156579688,
+  "center": {
+    "lat": 29.3963741,
+    "lon": 114.6593527
+  },
+  "tags": {
+    "access": "customers",
+    "leisure": "pitch",
+    "name": "九宫山滑雪场",
+    "name:en": "Jiugong Mountain Ski Resort",
+    "name:zh": "九宫山滑雪场",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1157588066,
+  "center": {
+    "lat": 42.6645840,
+    "lon": 74.6598082
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "Ski Tatyr",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1157588069,
+  "center": {
+    "lat": 42.6417326,
+    "lon": 74.8675801
+  },
+  "tags": {
+    "int_name": "Toguz-Bulak lıja bazası",
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "Тогуз-Булак лыжа базасы",
+    "name:en": "Toguz Bulak Ski resort",
+    "name:ky": "Тогуз-Булак лыжа базасы",
+    "name:ru": "Горнолыжный курорт Тогуз Булак",
+    "sport": "skiing",
+    "video": "https://www.youtube.com/watch?v=GoO0k20Q5Cw",
+    "website": "https://www.tourister.ru/world/asia/kyrgyzstan/city/bishkek/snow/27513"
+  }
+},
+{
+  "type": "way",
+  "id": 1157588070,
+  "center": {
+    "lat": 42.6449919,
+    "lon": 74.7973573
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Норус",
+    "name:en": "Norus Ski Resort",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1157802711,
+  "center": {
+    "lat": 40.9494800,
+    "lon": 111.8173913
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "大青山太伟滑雪场",
+    "name:zh": "大青山太伟滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1157876063,
+  "center": {
+    "lat": 42.6257035,
+    "lon": 74.5474245
+  },
+  "tags": {
+    "abandoned": "yes",
+    "abandoned:leisure": "sports_centre",
+    "description": "Последний раз «Эдельвейс» работал зимой 2013-го. Когда-то при мэрии Бишкека была детская секция горнолыжного спорта. Здесь проводили соревнования. Сюда съезжались спортсмены со всей республики, Казахстана и России.",
+    "description:en": "Mountain skiing base Edelweiss (abandoned)",
+    "landuse": "winter_sports",
+    "name": "Эдельвейс",
+    "note": "https://24.kg/obschestvo/212501_edelveys_kak_segodnya_vyiglyadit_edinstvennaya_munitsipalnaya_gornolyijnaya_baza/",
+    "sport": "winte"
+  }
+},
+{
+  "type": "way",
+  "id": 1167705050,
+  "center": {
+    "lat": 36.1898111,
+    "lon": 113.1570852
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "神农滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1181974280,
+  "center": {
+    "lat": 29.4071257,
+    "lon": 121.2411782
+  },
+  "tags": {
+    "area": "yes",
+    "landuse": "winter_sports",
+    "name": "浙东第一尖滑雪场",
+    "seasonal": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1188616490,
+  "center": {
+    "lat": 34.4466393,
+    "lon": 131.6950840
+  },
+  "tags": {
+    "contact:website": "http://www.woodpark.jp/snow/index.html",
+    "landuse": "winter_sports",
+    "name": "十種ヶ峰スキー場",
+    "name:en": "Tokusagamine Ski Area"
+  }
+},
+{
+  "type": "way",
+  "id": 1188617893,
+  "center": {
+    "lat": 34.4968032,
+    "lon": 132.1348099
+  },
+  "tags": {
+    "contact:website": "http://www.megahira.co.jp/pc/ski.html",
+    "landuse": "winter_sports",
+    "name": "女鹿平温泉めがひらスキー場",
+    "name:en": "Megahiraonsen Megahira Ski Area",
+    "wikidata": "Q17218407",
+    "wikipedia": "ja:めがひらスキー場"
+  }
+},
+{
+  "type": "way",
+  "id": 1188622733,
+  "center": {
+    "lat": 34.5973134,
+    "lon": 132.1389361
+  },
+  "tags": {
+    "contact:website": "https://www.osorakan.co.jp/winter/",
+    "landuse": "winter_sports",
+    "name": "恐羅漢スノーパーク",
+    "name:en": "Osorakan Snow Park",
+    "wikidata": "Q11492197",
+    "wikipedia": "ja:恐羅漢スキー場"
+  }
+},
+{
+  "type": "way",
+  "id": 1188624622,
+  "center": {
+    "lat": 34.6943985,
+    "lon": 132.1554830
+  },
+  "tags": {
+    "contact:website": "https://yawata191.com/",
+    "landuse": "winter_sports",
+    "name": "やわたハイランド１９１リゾート",
+    "name:en": "Yawata Highland 191 Resort",
+    "wikidata": "Q11280604",
+    "wikipedia": "ja:やわたハイランド191リゾート"
+  }
+},
+{
+  "type": "way",
+  "id": 1188627524,
+  "center": {
+    "lat": 34.7463709,
+    "lon": 132.2122970
+  },
+  "tags": {
+    "contact:website": "https://osaski.co.jp/",
+    "landuse": "winter_sports",
+    "name": "芸北高原大佐スキー場",
+    "name:en": "Osa Ski Resort"
+  }
+},
+{
+  "type": "way",
+  "id": 1189121385,
+  "center": {
+    "lat": 34.7815643,
+    "lon": 132.3235409
+  },
+  "tags": {
+    "contact:website": "https://www.saioto.co.jp/",
+    "landuse": "winter_sports",
+    "name": "ユートピアサイオト",
+    "name:en": "Utopia Saioto",
+    "wikidata": "Q132154380",
+    "wikipedia": "ja:ユートピアサイオト"
+  }
+},
+{
+  "type": "way",
+  "id": 1190519573,
+  "center": {
+    "lat": 51.9256098,
+    "lon": 84.9867771
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Лесная сказка",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1194049375,
+  "center": {
+    "lat": 51.9517345,
+    "lon": 84.8975167
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Алтайские горы",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1194934649,
+  "center": {
+    "lat": 51.9462917,
+    "lon": 84.8916911
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Мишина гора",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1194968002,
+  "center": {
+    "lat": 51.9798185,
+    "lon": 84.9877595
+  },
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:street": "улица Угрюмова",
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Яковка",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1194968011,
+  "center": {
+    "lat": 51.9777036,
+    "lon": 84.9906147
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Яковка",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1195617729,
+  "center": {
+    "lat": 51.9240377,
+    "lon": 84.9833766
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Лесная сказка",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1195617730,
+  "center": {
+    "lat": 51.9262380,
+    "lon": 84.9860628
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Лесная сказка",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1201062712,
+  "center": {
+    "lat": 33.7200027,
+    "lon": 132.8770362
+  },
+  "tags": {
+    "contact:website": "https://kumax.co.jp/index.html",
+    "landuse": "winter_sports",
+    "name": "久万スキーランド",
+    "name:en": "Kuma Ski Land",
+    "wikidata": "Q11368854",
+    "wikipedia": "ja:久万スキーランド"
+  }
+},
+{
+  "type": "way",
+  "id": 1201617494,
+  "center": {
+    "lat": 33.9623442,
+    "lon": 133.8855739
+  },
+  "tags": {
+    "contact:website": "https://www.ikawaski.jp/",
+    "landuse": "winter_sports",
+    "name": "井川スキー場",
+    "name:en": "Ikawa Ski Resort",
+    "wikidata": "Q11373506",
+    "wikipedia": "ja:井川スキー場腕山"
+  }
+},
+{
+  "type": "way",
+  "id": 1201621425,
+  "center": {
+    "lat": 34.7082208,
+    "lon": 132.2256506
+  },
+  "tags": {
+    "contact:website": "https://www.facebook.com/geihokukokusai/",
+    "landuse": "winter_sports",
+    "name": "芸北国際スキー場",
+    "name:en": "Geihoku Kokusai",
+    "wikidata": "Q11615892",
+    "wikipedia": "ja:芸北国際スキー場"
+  }
+},
+{
+  "type": "way",
+  "id": 1201625902,
+  "center": {
+    "lat": 35.0519060,
+    "lon": 132.7715960
+  },
+  "tags": {
+    "contact:website": "http://ski.kotobiki.co.jp/",
+    "landuse": "winter_sports",
+    "name": "琴引フォレストパークスキー場",
+    "name:en": "Kotobiki Forest Park Ski Area"
+  }
+},
+{
+  "type": "way",
+  "id": 1201626670,
+  "center": {
+    "lat": 35.0373052,
+    "lon": 133.1997033
+  },
+  "tags": {
+    "contact:website": "http://nekoyama.net/win/",
+    "landuse": "winter_sports",
+    "name": "猫山スキー場",
+    "name:en": "Snow Resort Nekoyama",
+    "wikidata": "Q11312618",
+    "wikipedia": "ja:スノーリゾート猫山"
+  }
+},
+{
+  "type": "way",
+  "id": 1201627496,
+  "center": {
+    "lat": 35.0609084,
+    "lon": 133.2069669
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "道後山観光（株）",
+    "name:en": "Dogoyama-Kougen Ski Resort"
+  }
+},
+{
+  "type": "way",
+  "id": 1201629135,
+  "center": {
+    "lat": 35.3440787,
+    "lon": 133.5592415
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "奥大山スキー場",
+    "name:en": "OkuDaisen Ski resort"
+  }
+},
+{
+  "type": "way",
+  "id": 1201629598,
+  "center": {
+    "lat": 35.2567018,
+    "lon": 133.7973940
+  },
+  "tags": {
+    "contact:website": "https://www.tsuguro.jp/ski/",
+    "landuse": "winter_sports",
+    "name": "津黒高原スキー場",
+    "name:en": "Ski & Board Resort Tsuguro Kogen"
+  }
+},
+{
+  "type": "way",
+  "id": 1201632282,
+  "center": {
+    "lat": 35.2852581,
+    "lon": 134.5410806
+  },
+  "tags": {
+    "contact:website": "https://ooyaski.com/bantoku/",
+    "landuse": "winter_sports",
+    "name": "ばんしゅう戸倉スキー場",
+    "name:en": "Banshu Tokura Snow Park"
+  }
+},
+{
+  "type": "way",
+  "id": 1201888224,
+  "center": {
+    "lat": 40.0463591,
+    "lon": 119.6367643
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "燕塞山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1202227601,
+  "center": {
+    "lat": 40.0222531,
+    "lon": 119.5944723
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "紫云山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1208477331,
+  "center": {
+    "lat": 34.7978237,
+    "lon": 132.3911609
+  },
+  "tags": {
+    "contact:website": "https://www.mizuhohighland.com/",
+    "landuse": "winter_sports",
+    "name": "瑞穂ハイランド",
+    "name:en": "Mizuho Highland",
+    "wikidata": "Q82764063",
+    "wikipedia": "ja:瑞穂ハイランド"
+  }
+},
+{
+  "type": "way",
+  "id": 1220420792,
+  "center": {
+    "lat": 35.3640623,
+    "lon": 134.5284468
+  },
+  "tags": {
+    "contact:website": "https://www.hyounosen.jp/",
+    "landuse": "winter_sports",
+    "name": "氷ノ山国際スキー場",
+    "name:en": "Hyounosen Kokusai Ski Resort",
+    "wikidata": "Q11549543",
+    "wikipedia": "ja:氷ノ山国際スキー場"
+  }
+},
+{
+  "type": "way",
+  "id": 1220421289,
+  "center": {
+    "lat": 35.3844553,
+    "lon": 134.5313871
+  },
+  "tags": {
+    "contact:website": "https://www.hachi-hachikita.co.jp/",
+    "landuse": "winter_sports",
+    "name": "ハチ高原スキー場",
+    "name:en": "Hachikogen Ski Resort",
+    "wikidata": "Q11326405",
+    "wikipedia": "ja:ハチ高原スキー場"
+  }
+},
+{
+  "type": "way",
+  "id": 1220421900,
+  "center": {
+    "lat": 35.4095960,
+    "lon": 134.5310209
+  },
+  "tags": {
+    "contact:phone": "http://mikatasnowpark.jp/",
+    "landuse": "winter_sports",
+    "name": "ミカタスノーパーク",
+    "name:en": "Mikata Snow Park",
+    "wikidata": "Q22120428",
+    "wikipedia": "ja:ミカタスノーパーク"
+  }
+},
+{
+  "type": "way",
+  "id": 1220422088,
+  "center": {
+    "lat": 35.4599177,
+    "lon": 134.5188361
+  },
+  "tags": {
+    "contact:website": "https://www.ojiro.or.jp/",
+    "landuse": "winter_sports",
+    "name": "おじろスキー場",
+    "name:en": "Ojiro Ski Resort",
+    "wikidata": "Q18700915",
+    "wikipedia": "ja:おじろスキー場"
+  }
+},
+{
+  "type": "way",
+  "id": 1220422294,
+  "center": {
+    "lat": 35.5155307,
+    "lon": 134.4916340
+  },
+  "tags": {
+    "contact:website": "https://www.bokujyo.com/winter/information.html",
+    "landuse": "winter_sports",
+    "name": "但馬牧場公園スキー場",
+    "name:en": "Tajima Farm Park Ski Area"
+  }
+},
+{
+  "type": "way",
+  "id": 1232164322,
+  "center": {
+    "lat": 43.4125565,
+    "lon": 126.6178650
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "Beidahu Ski Resort",
+    "name:zh": "北大湖滑雪度假区"
+  }
+},
+{
+  "type": "way",
+  "id": 1233994797,
+  "center": {
+    "lat": 42.6371144,
+    "lon": 74.5190736
+  },
+  "tags": {
+    "description": "4 seat Dopelmayer chairlift, PistenBully 300W snowcat, Sufag snowmachine",
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "Горнолыжная база Кашкулак",
+    "name:en": "Kashkulak ski resort",
+    "start_date": "2023-12-23"
+  }
+},
+{
+  "type": "way",
+  "id": 1233994798,
+  "center": {
+    "lat": 42.6397959,
+    "lon": 74.5052384
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "Горнолыжная база Политех",
+    "name:en": "Polytech ski resort"
+  }
+},
+{
+  "type": "way",
+  "id": 1236753988,
+  "center": {
+    "lat": 43.6735403,
+    "lon": 126.6139369
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "松花湖滑雪场",
+    "name:en": "Songhua Lake Ski Resort"
+  }
+},
+{
+  "type": "way",
+  "id": 1243966309,
+  "center": {
+    "lat": 40.3461017,
+    "lon": 115.9520036
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "八达岭滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1248267165,
+  "center": {
+    "lat": 42.6349031,
+    "lon": 74.6176947
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "Сноутюбинг Супара",
+    "name:en": "Supara Snowtubing",
+    "name:ru": "Сноутюбинг Супара"
+  }
+},
+{
+  "type": "way",
+  "id": 1254871130,
+  "center": {
+    "lat": 43.1231570,
+    "lon": 77.0981541
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "Шымбұлақ",
+    "name:en": "Shymbulak",
+    "name:kk": "Шымбұлақ",
+    "name:ru": "Шымбулак",
+    "operator": "Chimbulak Development",
+    "website": "https://shymbulak.com/",
+    "wikidata": "Q2963663",
+    "wikimedia_commons": "Category:Shymbulak",
+    "wikipedia": "ru:Чимбулак"
+  }
+},
+{
+  "type": "way",
+  "id": 1261808783,
+  "center": {
+    "lat": 31.5436968,
+    "lon": 120.0249391
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "常州龙凤谷滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1266093626,
+  "center": {
+    "lat": 52.9514365,
+    "lon": 87.9150427
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "Шерегеш",
+    "name:en": "Sheregesh",
+    "name:ru": "Шерегеш",
+    "operator": "Турцентр Шерегеш",
+    "website": "https://www.sheregesh.su/"
+  }
+},
+{
+  "type": "way",
+  "id": 1266096853,
+  "center": {
+    "lat": 37.6418949,
+    "lon": 127.6873030
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "비발디파크",
+    "name:en": "Vivaldi Park Skiworld"
+  }
+},
+{
+  "type": "way",
+  "id": 1270050270,
+  "center": {
+    "lat": 29.5761981,
+    "lon": 115.9936520
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "庐山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1274350163,
+  "center": {
+    "lat": 26.6046644,
+    "lon": 104.7406004
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "六盘水梅花山国际滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1276289615,
+  "center": {
+    "lat": 26.2072876,
+    "lon": 103.2804912
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "大海草山国际滑雪场",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 1286132214,
+  "center": {
+    "lat": 34.2179437,
+    "lon": 109.0894210
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "白鹿原滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1290455091,
+  "center": {
+    "lat": 44.7519368,
+    "lon": 128.4360678
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "亚布力新体委滑雪场（仅限训练队）"
+  }
+},
+{
+  "type": "way",
+  "id": 1290860691,
+  "center": {
+    "lat": 47.1776577,
+    "lon": 90.0486375
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "Koktokay Ski Resort",
+    "name:zh": "可可托海滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1291648706,
+  "center": {
+    "lat": 43.8431870,
+    "lon": 126.3331735
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "吉雪滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1291648924,
+  "center": {
+    "lat": 43.8827062,
+    "lon": 126.6604716
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "铭山绿洲滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1291650369,
+  "center": {
+    "lat": 43.9548483,
+    "lon": 125.8847550
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "庙香山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1312747745,
+  "center": {
+    "lat": 31.5523795,
+    "lon": 110.3817778
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "神农架国际滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1312749200,
+  "center": {
+    "lat": 31.5208874,
+    "lon": 103.7375056
+  },
+  "tags": {
+    "area": "yes",
+    "landuse": "winter_sports",
+    "name": "九鼎山·太子岭滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1313133992,
+  "center": {
+    "lat": 40.9249685,
+    "lon": 115.4832265
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "雪如意滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1313911201,
+  "center": {
+    "lat": 44.5671767,
+    "lon": 81.4324358
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "赛里木湖滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1313927153,
+  "center": {
+    "lat": 43.8373893,
+    "lon": 126.5201388
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "吉林北山四季越野滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1333161786,
+  "center": {
+    "lat": 43.8585958,
+    "lon": 125.7313406
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "长春莲花山滑雪场",
+    "operator": "世贸集团"
+  }
+},
+{
+  "type": "way",
+  "id": 1333162917,
+  "center": {
+    "lat": 41.8359977,
+    "lon": 126.5558795
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "白山大镜沟滑雪场（规划）"
+  }
+},
+{
+  "type": "way",
+  "id": 1333162920,
+  "center": {
+    "lat": 41.6246410,
+    "lon": 125.4249918
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "龙岗山滑雪场（即将开业）"
+  }
+},
+{
+  "type": "way",
+  "id": 1333471951,
+  "center": {
+    "lat": 41.0497813,
+    "lon": 124.6206127
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "天桥沟滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1339439650,
+  "center": {
+    "lat": 31.8766969,
+    "lon": 102.7448747
+  },
+  "tags": {
+    "landuse": "winter_sports"
+  }
+},
+{
+  "type": "way",
+  "id": 1345023020,
+  "center": {
+    "lat": 41.0604646,
+    "lon": 124.1407646
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "云山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1345093861,
+  "center": {
+    "lat": 41.1298338,
+    "lon": 123.4170427
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "弓长岭滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1345096665,
+  "center": {
+    "lat": 41.9554112,
+    "lon": 125.2022065
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "聚隆滑雪度假区（未完工）"
+  }
+},
+{
+  "type": "way",
+  "id": 1345097736,
+  "center": {
+    "lat": 41.9355920,
+    "lon": 123.6890979
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "棋盘山冰雪大世界",
+    "name:en": "Qipanshan Ski Resort",
+    "name:zh": "棋盘山冰雪大世界"
+  }
+},
+{
+  "type": "way",
+  "id": 1345106617,
+  "center": {
+    "lat": 35.2595459,
+    "lon": 133.5978538
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "ひるぜんベアバレースキー場",
+    "name:en": "Hiruzen Bear Valley Ski Resort",
+    "website": "https://bear-ski.amebaownd.com/",
+    "wikidata": "Q11276694",
+    "wikipedia": "ja:ひるぜんベアバレースキー場"
+  }
+},
+{
+  "type": "way",
+  "id": 1346380124,
+  "center": {
+    "lat": 40.8721131,
+    "lon": 112.1076086
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "马鬃山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1346383172,
+  "center": {
+    "lat": 48.0479374,
+    "lon": 122.6262275
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "金龙山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1347762380,
+  "center": {
+    "lat": 39.3242423,
+    "lon": 114.6738653
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "涞源七山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1347997784,
+  "center": {
+    "lat": 41.6741469,
+    "lon": 118.2489445
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "美林谷滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1348663609,
+  "center": {
+    "lat": 41.0574542,
+    "lon": 123.1159900
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "千山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1348664235,
+  "center": {
+    "lat": 42.0617041,
+    "lon": 121.6050832
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "黄家沟滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1348704802,
+  "center": {
+    "lat": 47.9013950,
+    "lon": 88.1332593
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "西域滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1350546208,
+  "center": {
+    "lat": 43.2816658,
+    "lon": 84.0283616
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "那拉提哈茵赛滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1350547403,
+  "center": {
+    "lat": 43.4312959,
+    "lon": 87.4159672
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "丝绸之路滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1350577159,
+  "center": {
+    "lat": 44.7741219,
+    "lon": 128.4359920
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "亚布力阳光滑雪度假区",
+    "piste:difficulty": "advanced",
+    "piste:grooming": "classic"
+  }
+},
+{
+  "type": "way",
+  "id": 1350577160,
+  "center": {
+    "lat": 44.7641976,
+    "lon": 128.4504558
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "亚布力新体委滑雪场（对外营业）"
+  }
+},
+{
+  "type": "way",
+  "id": 1351118810,
+  "center": {
+    "lat": 48.1743614,
+    "lon": 88.3036190
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "野卡峡野雪滑雪区（暂无缆车）"
+  }
+},
+{
+  "type": "way",
+  "id": 1353603434,
+  "center": {
+    "lat": 43.0341347,
+    "lon": 129.5867336
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "梦都美滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1354178741,
+  "center": {
+    "lat": 39.1267206,
+    "lon": 115.2544252
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "狼牙山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1354178769,
+  "center": {
+    "lat": 43.4415137,
+    "lon": 87.4933280
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "白云滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1354178778,
+  "center": {
+    "lat": 30.7003329,
+    "lon": 103.1867504
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "西岭雪山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1354183444,
+  "center": {
+    "lat": 40.7878028,
+    "lon": 117.4941377
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "金山岭滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1354183475,
+  "center": {
+    "lat": 50.2930811,
+    "lon": 127.3285779
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "黑河红河河谷滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1354183490,
+  "center": {
+    "lat": 42.0387066,
+    "lon": 123.7207801
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "东北亚滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1354190073,
+  "center": {
+    "lat": 33.7384011,
+    "lon": 111.4758566
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "伏牛山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1354190074,
+  "center": {
+    "lat": 38.9445207,
+    "lon": 121.4256712
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "林海滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1354190096,
+  "center": {
+    "lat": 47.5400985,
+    "lon": 122.8507130
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "碾子山奥悦滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1355941468,
+  "center": {
+    "lat": 40.1989508,
+    "lon": 122.2331988
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "何家沟滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1355941481,
+  "center": {
+    "lat": 40.6569369,
+    "lon": 112.5465838
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "岱海滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1355941502,
+  "center": {
+    "lat": 43.8798151,
+    "lon": 125.5970704
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "天定山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1355944475,
+  "center": {
+    "lat": 46.3074011,
+    "lon": 131.9872011
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "圣洁摇篮山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1355944517,
+  "center": {
+    "lat": 30.8088175,
+    "lon": 110.2414715
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "绿葱坡滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1355950571,
+  "center": {
+    "lat": 40.0321945,
+    "lon": 116.1514073
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "西山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1355950585,
+  "center": {
+    "lat": 40.2506381,
+    "lon": 116.4288790
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "静之湖滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1355950600,
+  "center": {
+    "lat": 37.0288250,
+    "lon": 121.1200228
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "林山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1355956620,
+  "center": {
+    "lat": 41.9608403,
+    "lon": 127.5157810
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "长白山华美胜地滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1355956624,
+  "center": {
+    "lat": 42.2115103,
+    "lon": 128.1915696
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "红松王滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1355956626,
+  "center": {
+    "lat": 38.4835203,
+    "lon": 106.0322173
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "西夏风情园滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1355956627,
+  "center": {
+    "lat": 44.4607745,
+    "lon": 129.7431823
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "牡丹峰滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1355956643,
+  "center": {
+    "lat": 44.7724695,
+    "lon": 129.1182462
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "横道滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1355956646,
+  "center": {
+    "lat": 35.7992947,
+    "lon": 119.7806880
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "藏马山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1355956652,
+  "center": {
+    "lat": 28.8524105,
+    "lon": 114.9098733
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "靖安国际滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1356118490,
+  "center": {
+    "lat": 45.3073013,
+    "lon": 127.3579685
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "神鹿滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1356118491,
+  "center": {
+    "lat": 45.8024203,
+    "lon": 126.7909585
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "天恒山冰雪运动大世界"
+  }
+},
+{
+  "type": "way",
+  "id": 1356118521,
+  "center": {
+    "lat": 36.1292988,
+    "lon": 103.7208359
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "安宁滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1356118525,
+  "center": {
+    "lat": 34.0095113,
+    "lon": 109.2530569
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "竹林畔滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1356118528,
+  "center": {
+    "lat": 34.6089630,
+    "lon": 108.5219899
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "必捷滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1356118530,
+  "center": {
+    "lat": 35.3255561,
+    "lon": 108.9033587
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "玉华宫滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1356118534,
+  "center": {
+    "lat": 34.2308814,
+    "lon": 109.3221231
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "伏羲岭滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1356118537,
+  "center": {
+    "lat": 35.5215225,
+    "lon": 110.2590093
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "晋公山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1356118543,
+  "center": {
+    "lat": 34.5580202,
+    "lon": 110.1260987
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "华山国际滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358305206,
+  "center": {
+    "lat": 40.0627454,
+    "lon": 117.2849907
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "天津盘山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358322303,
+  "center": {
+    "lat": 41.7362447,
+    "lon": 124.1254043
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "紫花岭滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358324557,
+  "center": {
+    "lat": 39.4994905,
+    "lon": 121.7981997
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "铭湖滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358324785,
+  "center": {
+    "lat": 39.9111351,
+    "lon": 121.6787807
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "将军石滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358325456,
+  "center": {
+    "lat": 39.8112061,
+    "lon": 122.2787067
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "大连安波温泉滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358326145,
+  "center": {
+    "lat": 38.0699800,
+    "lon": 114.0141108
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "清凉山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358327582,
+  "center": {
+    "lat": 36.9335284,
+    "lon": 113.8696475
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "七步沟滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358328910,
+  "center": {
+    "lat": 40.9766091,
+    "lon": 117.8618083
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "承德元宝山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358330448,
+  "center": {
+    "lat": 38.5648883,
+    "lon": 116.9922569
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "沧州勇士滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358331058,
+  "center": {
+    "lat": 38.0287315,
+    "lon": 114.2919209
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "西部长青滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358331141,
+  "center": {
+    "lat": 36.5193268,
+    "lon": 113.6533118
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "太行五指山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358334353,
+  "center": {
+    "lat": 36.7230986,
+    "lon": 114.3616099
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "邯郸佛山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358334968,
+  "center": {
+    "lat": 36.4169651,
+    "lon": 117.1335953
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "济南九顶塔滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358335738,
+  "center": {
+    "lat": 37.5130791,
+    "lon": 121.3442316
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "烟台勃朗鲁东滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358336016,
+  "center": {
+    "lat": 36.6162787,
+    "lon": 120.7277500
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "青岛金山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358336455,
+  "center": {
+    "lat": 36.2127074,
+    "lon": 120.5055329
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "青岛北宅滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358344199,
+  "center": {
+    "lat": 35.5117202,
+    "lon": 119.4791781
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "日照沁园春滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358344696,
+  "center": {
+    "lat": 36.4409634,
+    "lon": 119.2431986
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "潍坊青云山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358345470,
+  "center": {
+    "lat": 36.8057340,
+    "lon": 118.1364417
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "淄博玉黛湖滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358347537,
+  "center": {
+    "lat": 35.7052672,
+    "lon": 119.3936279
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "日照五莲山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358348292,
+  "center": {
+    "lat": 33.6939181,
+    "lon": 112.2936679
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "南召猿人山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358348860,
+  "center": {
+    "lat": 34.2641566,
+    "lon": 112.9308861
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "汝州龙凤山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358363706,
+  "center": {
+    "lat": 34.4808698,
+    "lon": 113.0730334
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "嵩山少林滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358520412,
+  "center": {
+    "lat": 34.5331212,
+    "lon": 112.9993070
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "嵩顶滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358522784,
+  "center": {
+    "lat": 33.7479005,
+    "lon": 112.3063699
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "天龙池滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358524193,
+  "center": {
+    "lat": 33.6282361,
+    "lon": 111.6851702
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "老界岭滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358524197,
+  "center": {
+    "lat": 35.1597699,
+    "lon": 112.3121952
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "王屋山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358524911,
+  "center": {
+    "lat": 36.0243343,
+    "lon": 114.2527738
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "安阳土生园龙安滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358526600,
+  "center": {
+    "lat": 33.7741354,
+    "lon": 112.2400753
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "木札岭滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358527462,
+  "center": {
+    "lat": 45.8270647,
+    "lon": 121.2097952
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "突泉温泉滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358528280,
+  "center": {
+    "lat": 45.5878210,
+    "lon": 119.5664475
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "霍林河滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358528642,
+  "center": {
+    "lat": 41.1589342,
+    "lon": 113.1038846
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "集宁察汗营滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358530200,
+  "center": {
+    "lat": 40.8468765,
+    "lon": 111.5724880
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "北极光滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358530597,
+  "center": {
+    "lat": 39.5040913,
+    "lon": 109.7228088
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "万舟滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358531468,
+  "center": {
+    "lat": 40.6943999,
+    "lon": 107.4384761
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "多蓝湖滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358532035,
+  "center": {
+    "lat": 35.4364650,
+    "lon": 107.6346793
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "陇东滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358532886,
+  "center": {
+    "lat": 35.3270684,
+    "lon": 107.3151664
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "泾川天池滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358533471,
+  "center": {
+    "lat": 34.3522268,
+    "lon": 105.9845567
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "麦积山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358534867,
+  "center": {
+    "lat": 36.7895049,
+    "lon": 104.1102101
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "黄河石林滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358537125,
+  "center": {
+    "lat": 30.0262369,
+    "lon": 118.9909014
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "大明山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358546915,
+  "center": {
+    "lat": 29.9950675,
+    "lon": 119.2474242
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "桐庐生仙里滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358555616,
+  "center": {
+    "lat": 34.4647400,
+    "lon": 117.5575324
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "徐州督工山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1358556773,
+  "center": {
+    "lat": 27.5914877,
+    "lon": 114.2879220
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "明月山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359216187,
+  "center": {
+    "lat": 40.9775817,
+    "lon": 115.5173464
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "新雪国滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359270655,
+  "center": {
+    "lat": 34.9296051,
+    "lon": 118.8504973
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "妙木山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359291270,
+  "center": {
+    "lat": 30.9851466,
+    "lon": 116.4067970
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "岳西大别山滑雪乐园"
+  }
+},
+{
+  "type": "way",
+  "id": 1359291271,
+  "center": {
+    "lat": 33.7992013,
+    "lon": 115.7079842
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "华佗百草园滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359291272,
+  "center": {
+    "lat": 29.0193748,
+    "lon": 107.1776957
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "金佛山西坡滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359291273,
+  "center": {
+    "lat": 29.0251845,
+    "lon": 107.1873256
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "金佛山北坡滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359291274,
+  "center": {
+    "lat": 29.4739874,
+    "lon": 107.7190096
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "仙女山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359292064,
+  "center": {
+    "lat": 29.5883032,
+    "lon": 107.8145153
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "南天湖滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359292625,
+  "center": {
+    "lat": 30.1726075,
+    "lon": 108.5307677
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "石柱天山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359293503,
+  "center": {
+    "lat": 30.7227647,
+    "lon": 109.5821210
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "茅草坝滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359293649,
+  "center": {
+    "lat": 29.6886953,
+    "lon": 106.8279117
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "际华园室内滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359298848,
+  "center": {
+    "lat": 30.5988859,
+    "lon": 108.9223966
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "云阳龙缸滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359300436,
+  "center": {
+    "lat": 30.9659302,
+    "lon": 116.0538230
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "桃花冲滑雪世界"
+  }
+},
+{
+  "type": "way",
+  "id": 1359301138,
+  "center": {
+    "lat": 31.0948353,
+    "lon": 115.7909935
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "大别山南武当滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359301594,
+  "center": {
+    "lat": 32.3807977,
+    "lon": 110.6871095
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "武当国际滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359302099,
+  "center": {
+    "lat": 30.0145826,
+    "lon": 109.8288441
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "恩施硒都滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359304326,
+  "center": {
+    "lat": 31.9654834,
+    "lon": 111.2203395
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "梅花寨云海滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359304756,
+  "center": {
+    "lat": 31.0612707,
+    "lon": 115.7050144
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "红花尖滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359306581,
+  "center": {
+    "lat": 31.3232597,
+    "lon": 102.9540430
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "毕棚沟滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359329107,
+  "center": {
+    "lat": 32.6355043,
+    "lon": 106.1094358
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "曾家山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359331913,
+  "center": {
+    "lat": 32.9441446,
+    "lon": 103.5375449
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "奇峡沟滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359332323,
+  "center": {
+    "lat": 27.9255352,
+    "lon": 102.5420560
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "谷克德滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359335215,
+  "center": {
+    "lat": 31.6450679,
+    "lon": 108.4336047
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "巴山罗盘顶滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359434334,
+  "center": {
+    "lat": 29.4741255,
+    "lon": 102.2973178
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "王岗坪滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359435353,
+  "center": {
+    "lat": 37.4000111,
+    "lon": 121.9248349
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "威海恒山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359435354,
+  "center": {
+    "lat": 37.3836652,
+    "lon": 122.1101906
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "威海威虎山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359435673,
+  "center": {
+    "lat": 37.3574591,
+    "lon": 122.1438282
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "威海地中海滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359436361,
+  "center": {
+    "lat": 37.1043319,
+    "lon": 122.0417302
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "山泰生态园滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359436479,
+  "center": {
+    "lat": 36.7778001,
+    "lon": 118.3495381
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "蓝溪国际滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359532888,
+  "center": {
+    "lat": 37.0299853,
+    "lon": 101.8103282
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "金帝顺滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359535241,
+  "center": {
+    "lat": 37.0342515,
+    "lon": 101.8173323
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "鹞子沟康乐山庄滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359535247,
+  "center": {
+    "lat": 36.8344030,
+    "lon": 101.9301871
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "彩虹滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359554598,
+  "center": {
+    "lat": 36.2860377,
+    "lon": 102.2428596
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "瞿昙国际滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359554599,
+  "center": {
+    "lat": 36.8720115,
+    "lon": 101.0231377
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "金银滩冰上乐园滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359555023,
+  "center": {
+    "lat": 37.1017274,
+    "lon": 101.8558637
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "蓝雀山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359555507,
+  "center": {
+    "lat": 36.9380899,
+    "lon": 101.7044304
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "老爷山度假山庄滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359556060,
+  "center": {
+    "lat": 36.6049024,
+    "lon": 101.7713786
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "西宁南山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359557303,
+  "center": {
+    "lat": 36.5244872,
+    "lon": 101.6751445
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "奥斯陆滑雪场（鹿塬）"
+  }
+},
+{
+  "type": "way",
+  "id": 1359569904,
+  "center": {
+    "lat": 28.4228728,
+    "lon": 114.1236495
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "大围山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359644268,
+  "center": {
+    "lat": 28.3987877,
+    "lon": 113.4218598
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "赤马湖体育滑雪"
+  }
+},
+{
+  "type": "way",
+  "id": 1359649709,
+  "center": {
+    "lat": 29.2622697,
+    "lon": 110.7068426
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "张家界冰雪世界"
+  }
+},
+{
+  "type": "way",
+  "id": 1359649713,
+  "center": {
+    "lat": 28.7567391,
+    "lon": 119.8922831
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "武义千丈岩滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359649716,
+  "center": {
+    "lat": 27.8500046,
+    "lon": 119.8626838
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "文成绿水尖滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359649719,
+  "center": {
+    "lat": 28.6900717,
+    "lon": 119.0579259
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "北斗崖滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359795810,
+  "center": {
+    "lat": 28.9360623,
+    "lon": 120.6476631
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "磐安滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359796198,
+  "center": {
+    "lat": 27.8848486,
+    "lon": 119.8418522
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "文成月老山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359796499,
+  "center": {
+    "lat": 28.2646973,
+    "lon": 120.1289148
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "青田乐园室内滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359796587,
+  "center": {
+    "lat": 27.8649775,
+    "lon": 119.8321222
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "天鹅堡滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359798257,
+  "center": {
+    "lat": 34.1922051,
+    "lon": 117.0603605
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "纳帕溪谷滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359799397,
+  "center": {
+    "lat": 34.6692296,
+    "lon": 119.2855878
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "白龙潭生态园滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359799542,
+  "center": {
+    "lat": 43.7512419,
+    "lon": 126.7155085
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "五家山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359808021,
+  "center": {
+    "lat": 34.4461612,
+    "lon": 119.3372100
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "伊芦山霞波滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359809576,
+  "center": {
+    "lat": 31.3158924,
+    "lon": 119.7915669
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "梅园滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1359809682,
+  "center": {
+    "lat": 32.4988932,
+    "lon": 119.4786762
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "扬州邵伯湖滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1360481802,
+  "center": {
+    "lat": 32.7524871,
+    "lon": 106.9946823
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "汉中龙头山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1374661233,
+  "center": {
+    "lat": 34.9523994,
+    "lon": 113.4830911
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "桃花峪滑雪场",
+    "name:en": "Taohuayu Ski Resort"
+  }
+},
+{
+  "type": "way",
+  "id": 1389260953,
+  "center": {
+    "lat": 37.4852590,
+    "lon": 128.2467965
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "웰리힐리파크",
+    "name:en": "Welli Hilli Park"
+  }
+},
+{
+  "type": "way",
+  "id": 1415898504,
+  "center": {
+    "lat": 37.6415922,
+    "lon": 113.5545212
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "山西崇家岭牧云滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1422833871,
+  "center": {
+    "lat": 22.8530206,
+    "lon": 112.7584576
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_hall",
+    "name": "初级滑道",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1430504337,
+  "center": {
+    "lat": 22.7153325,
+    "lon": 113.7641354
+  },
+  "tags": {
+    "addr:full:zh": "广东省深圳市沙井街道沙井南环路555号",
+    "alt_name": "华发冰雪热雪奇迹",
+    "alt_name:en": "Huafa Snow Bonski",
+    "alt_name:zh": "华发冰雪热雪奇迹",
+    "building": "sports_centre",
+    "charge": "350-1000 CNY",
+    "contact:facebook": "https://www.facebook.com/people/%E8%8F%AF%E7%99%BC%E5%86%B0%E9%9B%AA%E7%86%B1%E9%9B%AA%E5%A5%87%E8%B9%9F/61579628896925",
+    "contact:instagram": "https://www.instagram.com/huafa_snow_bonski/?igsh=Z2xkbDU5c2VqbTFh#",
+    "description": "Largest indoor ski arena in the world.",
+    "fee": "yes",
+    "full_name": "深圳前海华发冰雪世界",
+    "full_name:en": "Shenzhen Qianhai Huafa Snow World",
+    "full_name:zh": "深圳前海华发冰雪世界",
+    "indoor": "yes",
+    "layer": "2",
+    "leisure": "sports_centre",
+    "name": "前海冰雪世界",
+    "name:en": "Qianhai Snow World",
+    "name:zh": "前海冰雪世界",
+    "operator": "Huafa",
+    "operator:type": "private",
+    "phone": "+852 5311 4690",
+    "roof:direction": "0",
+    "sport": "skiing",
+    "start_date": "2025-09-29",
+    "wikidata": "Q136406107"
+  }
+},
+{
+  "type": "way",
+  "id": 1444644800,
+  "center": {
+    "lat": 22.7165905,
+    "lon": 113.7641044
+  },
+  "tags": {
+    "building:colour": "#C0C0C0",
+    "height": "35",
+    "landuse": "winter_sports",
+    "name": "前海冰雪世界",
+    "name:en": "Qianhai Snow World",
+    "name:zh": "前海冰雪世界",
+    "name:zh-Hans": "前海冰雪世界",
+    "name:zh-Hant": "前海冰雪世界",
+    "operator": "Huafa"
+  }
+},
+{
+  "type": "way",
+  "id": 1446941776,
+  "center": {
+    "lat": 39.2743165,
+    "lon": 117.1561703
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "郊野公园津辰国际滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1458247001,
+  "center": {
+    "lat": 35.4043579,
+    "lon": 134.0648750
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "安蔵公園スキー場",
+    "name:en": "Azo Koen Ski Area"
+  }
+},
+{
+  "type": "way",
+  "id": 1458631222,
+  "center": {
+    "lat": 35.2174270,
+    "lon": 134.3862925
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "ちくさ高原スキー場",
+    "name:en": "Chikusa Highland Ski resort"
+  }
+},
+{
+  "type": "way",
+  "id": 1458697240,
+  "center": {
+    "lat": 35.3696145,
+    "lon": 133.5177255
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "大山ますみず高原スノーパーク",
+    "name:en": "Daisen Masumizu Kogen Snow Park"
+  }
+},
+{
+  "type": "way",
+  "id": 1458699771,
+  "center": {
+    "lat": 35.3974998,
+    "lon": 133.5394151
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "だいせんホワイトリゾート",
+    "name:en": "Daisen White Resort"
+  }
+},
+{
+  "type": "way",
+  "id": 1460781119,
+  "center": {
+    "lat": 42.6509473,
+    "lon": 74.5607854
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "name": "Горнолыжная база «Кызыл-Белес» (ГКНБ)",
+    "note": "https://www.instagram.com/p/DAU_LTJIAfO/ ; https://24.kg/vlast/355710_vchuyskoy_oblasti_otkryili_tsentr_otdyiha_gknb_kyizyil-beles/",
+    "operator": "ГКНБ",
+    "operator:type": "government",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1462858872,
+  "center": {
+    "lat": 36.6551757,
+    "lon": 109.4434643
+  },
+  "tags": {
+    "area": "yes",
+    "landuse": "winter_sports",
+    "leisure": "sports_centre",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1463891972,
+  "center": {
+    "lat": 32.5831410,
+    "lon": 131.1119190
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "五ヶ瀬ハイランドスキー場",
+    "name:en": "Gokase Highland Ski Area",
+    "wikidata": "Q11371973",
+    "wikipedia": "ja:五ヶ瀬ハイランドスキー場"
+  }
+},
+{
+  "type": "way",
+  "id": 1466018949,
+  "center": {
+    "lat": 35.1649879,
+    "lon": 133.4068106
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "いぶきの里スキー場",
+    "name:en": "Ibukinosato Ski Area"
+  }
+},
+{
+  "type": "way",
+  "id": 1467768348,
+  "center": {
+    "lat": 35.3456376,
+    "lon": 133.5936529
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "鏡ヶ成スキー場",
+    "name:en": "Kagamiganaru Ski Area"
+  }
+},
+{
+  "type": "way",
+  "id": 1469668996,
+  "center": {
+    "lat": 37.8174667,
+    "lon": 127.5878221
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "recreation_ground",
+    "name": "엘리시안 강촌",
+    "name:ko": "Elysian Gangchon Ski Resort",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1475183373,
+  "center": {
+    "lat": 34.0270558,
+    "lon": 74.3558054
+  },
+  "tags": {
+    "colour": "green",
+    "gladed": "no",
+    "landuse": "winter_sports",
+    "leisure": "resort",
+    "name": "Gulmarg Ski Resort area Phase 2",
+    "natural": "valley",
+    "piste:difficulty": "advanced",
+    "piste:type": "downhill",
+    "ski": "yes",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1475184740,
+  "center": {
+    "lat": 34.0211458,
+    "lon": 74.3536377
+  },
+  "tags": {
+    "gladed": "yes",
+    "landuse": "winter_sports",
+    "name": "Sheenmai Bowl",
+    "piste:difficulty": "extreme",
+    "piste:grooming": "backcountry",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1475189167,
+  "center": {
+    "lat": 34.0177859,
+    "lon": 74.3553561
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "Hapat Khud Bowl",
+    "piste:difficulty": "extreme",
+    "piste:grooming": "backcountry",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1475189168,
+  "center": {
+    "lat": 34.0189893,
+    "lon": 74.3533187
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "Shaggy's Face",
+    "piste:difficulty": "extreme",
+    "piste:grooming": "backcountry",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1475189169,
+  "center": {
+    "lat": 34.0167803,
+    "lon": 74.3602839
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "Trajan Bowl",
+    "piste:difficulty": "extreme",
+    "piste:grooming": "backcountry",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1475189170,
+  "center": {
+    "lat": 34.0148057,
+    "lon": 74.3776063
+  },
+  "tags": {
+    "area": "yes",
+    "landuse": "winter_sports",
+    "name": "Drung Bowls",
+    "piste:difficulty": "extreme",
+    "piste:grooming": "backcountry",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1475190645,
+  "center": {
+    "lat": 34.0238481,
+    "lon": 74.3446287
+  },
+  "tags": {
+    "area": "yes",
+    "landuse": "winter_sports",
+    "name": "Apharwat S Bowl",
+    "piste:difficulty": "advanced",
+    "piste:grooming": "backcountry",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1475190646,
+  "center": {
+    "lat": 34.0262116,
+    "lon": 74.3437548
+  },
+  "tags": {
+    "area": "yes",
+    "landuse": "winter_sports",
+    "name": "Apharwat N Bowl",
+    "piste:difficulty": "advanced",
+    "piste:grooming": "backcountry",
+    "piste:type": "downhill",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1475198222,
+  "center": {
+    "lat": 37.4722652,
+    "lon": 121.4553564
+  },
+  "tags": {
+    "landuse": "winter_sports"
+  }
+},
+{
+  "type": "way",
+  "id": 1479083550,
+  "center": {
+    "lat": 36.6084807,
+    "lon": 111.8989502
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "七里峪滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1481394568,
+  "center": {
+    "lat": 35.2724468,
+    "lon": 117.3012103
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "莲青山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1487716367,
+  "center": {
+    "lat": 31.4132399,
+    "lon": 120.8919602
+  },
+  "tags": {
+    "building": "yes",
+    "club": "sport",
+    "name": "雪遇城市滑雪俱乐部",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1491247841,
+  "center": {
+    "lat": 38.9953354,
+    "lon": 106.3913367
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "奇石山滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1515262074,
+  "center": {
+    "lat": 45.5410907,
+    "lon": 126.9487924
+  },
+  "tags": {
+    "landuse": "winter_sports"
+  }
+},
+{
+  "type": "way",
+  "id": 1524517512,
+  "center": {
+    "lat": 31.6848675,
+    "lon": 103.5017814
+  },
+  "tags": {
+    "area": "yes",
+    "landuse": "winter_sports",
+    "name": "羌人谷滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1526268711,
+  "center": {
+    "lat": 43.7181121,
+    "lon": 126.5350270
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1550194311,
+  "center": {
+    "lat": 26.1575494,
+    "lon": 104.6116849
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "乌蒙滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1561246879,
+  "center": {
+    "lat": 35.8113000,
+    "lon": 113.4095887
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "七彩太行云上滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1561488296,
+  "center": {
+    "lat": 45.2870272,
+    "lon": 130.9357638
+  },
+  "tags": {
+    "landuse": "winter_sports"
+  }
+},
+{
+  "type": "way",
+  "id": 1563679014,
+  "center": {
+    "lat": 32.6698872,
+    "lon": 106.9724827
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "光雾山大坝滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1567315973,
+  "center": {
+    "lat": 35.2818680,
+    "lon": 134.5892121
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "若杉高原おおやスキー場",
+    "name:en": "Wakasugi Kogen Oya Ski Area"
+  }
+},
+{
+  "type": "way",
+  "id": 1568214908,
+  "center": {
+    "lat": 35.0865326,
+    "lon": 133.1104486
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "三井野原スキー場",
+    "name:en": "Miinohara Ski Area"
+  }
+},
+{
+  "type": "way",
+  "id": 1568375884,
+  "center": {
+    "lat": 35.3146331,
+    "lon": 133.9845432
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "恩原高原スキー場",
+    "name:en": "Onbara Kogen Ski Area"
+  }
+},
+{
+  "type": "way",
+  "id": 1568406365,
+  "center": {
+    "lat": 35.0213670,
+    "lon": 132.8758463
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "りんご今日話国スキー場",
+    "name:en": "Ringo Kyowakoku Ski Area"
+  }
+},
+{
+  "type": "way",
+  "id": 1568666832,
+  "center": {
+    "lat": 35.4977061,
+    "lon": 134.6448042
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "奥神鍋スキー場",
+    "name:en": "Oku Kannabe Ski Area"
+  }
+},
+{
+  "type": "way",
+  "id": 1568670453,
+  "center": {
+    "lat": 35.1301630,
+    "lon": 134.6628900
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "峰山高原リゾート WHITE PEAKスキー場",
+    "name:en": "Mineyama Kogen Resort WHITE PEAK Ski Area"
+  }
+},
+{
+  "type": "way",
+  "id": 1568679748,
+  "center": {
+    "lat": 35.4923031,
+    "lon": 134.6539153
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "万場スキー場",
+    "name:en": "Manba Ski Area"
+  }
+},
+{
+  "type": "way",
+  "id": 1573918674,
+  "center": {
+    "lat": 43.4424443,
+    "lon": 87.4803242
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "银峰滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1573972850,
+  "center": {
+    "lat": 43.4454286,
+    "lon": 87.4853487
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "阳光滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1573990080,
+  "center": {
+    "lat": 43.4486510,
+    "lon": 87.4759415
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "度假南山大众滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1574111429,
+  "center": {
+    "lat": 49.1528607,
+    "lon": 120.9049721
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "凤冠滑雪场"
+  }
+},
+{
+  "type": "way",
+  "id": 1574128376,
+  "center": {
+    "lat": 44.7766661,
+    "lon": 128.4658149
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "雅旺斯雪场（亚布力国际滑雪中心）"
+  }
+},
+{
+  "type": "way",
+  "id": 1574164019,
+  "center": {
+    "lat": 22.7707924,
+    "lon": 108.4274779
+  },
+  "tags": {
+    "building": "yes",
+    "full_name": "南宁万达米伦滑雪场",
+    "leisure": "sports_hall",
+    "name": "米伦滑雪场",
+    "name:en": "Miiren Ski Resort",
+    "name:zh": "米伦滑雪场",
+    "sport": "skiing"
+  }
+},
+{
+  "type": "way",
+  "id": 1574171625,
+  "center": {
+    "lat": 47.9650956,
+    "lon": 88.3452794
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "乌希里克野雪公园（阿尔泰山野雪公园）"
+  }
+},
+{
+  "type": "way",
+  "id": 1574176864,
+  "center": {
+    "lat": 47.8572793,
+    "lon": 88.2085708
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "name": "萨尔阔布越野滑雪场"
+  }
+},
+{
+  "type": "relation",
+  "id": 3188171,
+  "center": {
+    "lat": 43.1213439,
+    "lon": 132.7926155
+  },
+  "tags": {
+    "fixme": "уточнить параметры трассы",
+    "leisure": "pitch",
+    "name": "Грибановка",
+    "piste:difficulty": "advanced",
+    "piste:type": "downhill",
+    "sport": "skiing",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 6958726,
+  "center": {
+    "lat": 37.6528171,
+    "lon": 128.6742847
+  },
+  "tags": {
+    "area": "yes",
+    "landuse": "winter_sports",
+    "name": "알펜시아 스키장",
+    "name:en": "Alpensia Ski Resort",
+    "name:ko": "알펜시아 스키장",
+    "sport": "skiing",
+    "type": "multipolygon",
+    "wikidata": "Q4734818"
+  }
+},
+{
+  "type": "relation",
+  "id": 7012180,
+  "center": {
+    "lat": 43.2065149,
+    "lon": 132.0765910
+  },
+  "tags": {
+    "leisure": "stadium",
+    "lit": "yes",
+    "name": "1-я трасса (детская)",
+    "sport": "skiing",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 7012181,
+  "center": {
+    "lat": 43.2058420,
+    "lon": 132.0754461
+  },
+  "tags": {
+    "leisure": "stadium",
+    "lit": "yes",
+    "name": "2-я трасса (взрослая)",
+    "sport": "skiing",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 8318709,
+  "center": {
+    "lat": 39.0517890,
+    "lon": 127.2519349
+  },
+  "tags": {
+    "alt_name": "Masikryong Ski Resort",
+    "alt_name:ru": "горнолыжный курорт Масикрён",
+    "leisure": "resort",
+    "name": "마식령스키장",
+    "name:en": "Masik Pass Ski Resort",
+    "name:fa": "پیست اسکی ماشینگنیونگ",
+    "name:ko": "마식령스키장",
+    "name:ko-Hani": "馬息嶺스키場",
+    "name:ru": "горнолыжный курорт Масиннён",
+    "resort": "ski",
+    "sport": "skiing",
+    "type": "multipolygon",
+    "wikidata": "Q16602030",
+    "wikipedia": "ko:마식령 스키장"
+  }
+},
+{
+  "type": "relation",
+  "id": 9672436,
+  "center": {
+    "lat": 35.2618930,
+    "lon": 103.4021739
+  },
+  "tags": {
+    "leisure": "pitch",
+    "piste:type": "downhill",
+    "sport": "skiing",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 11612375,
+  "center": {
+    "lat": 23.4294246,
+    "lon": 113.2262516
+  },
+  "tags": {
+    "building:part": "yes",
+    "landuse": "winter_sports",
+    "name": "热雪奇迹",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 13743015,
+  "center": {
+    "lat": 35.4460921,
+    "lon": 106.3265473
+  },
+  "tags": {
+    "leisure": "pitch",
+    "sport": "skiing",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 13797872,
+  "center": {
+    "lat": 40.0721032,
+    "lon": 117.1412577
+  },
+  "tags": {
+    "description": "http://www.yuyangski.com.cn/",
+    "landuse": "winter_sports",
+    "lit": "yes",
+    "name": "北京渔阳国际滑雪场",
+    "name:en": "Beijing Yuyang International Ski Resort",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 16275599,
+  "center": {
+    "lat": 23.4294246,
+    "lon": 113.2262516
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "level": "2",
+    "name": "热雪奇迹(融创雪世界) Sunac Snow Park",
+    "name:en": "Sunac Snow Park",
+    "name:yue": "熱雪奇蹟",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 17544481,
+  "center": {
+    "lat": 53.7037449,
+    "lon": 87.0179815
+  },
+  "tags": {
+    "landuse": "winter_sports",
+    "leisure": "resort",
+    "name": "Лесная республика",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 21222849,
+  "center": {
+    "lat": 51.9777729,
+    "lon": 84.9431017
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Благодать",
+    "sport": "skiing",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

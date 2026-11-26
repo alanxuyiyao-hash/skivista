@@ -1,0 +1,58 @@
+{
+  "generated": "2026-11-17",
+  "totals": {
+    "resorts": 457,
+    "trails": 492,
+    "lifts": 122
+  },
+  "summary": {
+    "ERROR": 0,
+    "WARN": 7,
+    "INFO": 0
+  },
+  "issues": [
+    {
+      "severity": "WARN",
+      "type": "difficulty_grade",
+      "id": "vanke-songhuahu--a9",
+      "msg": "初级道平均坡度 26.4% 偏陡",
+      "grade": 26.4
+    },
+    {
+      "severity": "WARN",
+      "type": "count_mismatch",
+      "id": "silk-road",
+      "msg": "雪道表 9 条 vs 雪场官方 23 条"
+    },
+    {
+      "severity": "WARN",
+      "type": "count_mismatch",
+      "id": "jiangjunshan",
+      "msg": "雪道表 36 条 vs 雪场官方 72 条"
+    },
+    {
+      "severity": "WARN",
+      "type": "count_mismatch",
+      "id": "beidahu",
+      "msg": "雪道表 51 条 vs 雪场官方 74 条"
+    },
+    {
+      "severity": "WARN",
+      "type": "resort_vertical_mismatch",
+      "id": "beidahu",
+      "msg": "雪道最大落差 708m vs 雪场标称 870m"
+    },
+    {
+      "severity": "WARN",
+      "type": "count_mismatch",
+      "id": "vanke-songhuahu",
+      "msg": "雪道表 34 条 vs 雪场官方 50 条"
+    },
+    {
+      "severity": "WARN",
+      "type": "count_mismatch",
+      "id": "wanda-changbaishan",
+      "msg": "雪道表 25 条 vs 雪场官方 43 条"
+    }
+  ]
+}

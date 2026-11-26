@@ -1,0 +1,320 @@
+{
+  "generated": "2026-11-18",
+  "purpose": "3D雪道建模数据就绪度验证（Phase 4 核对收尾）",
+  "totals": {
+    "resorts": 457,
+    "resorts_with_wgs84_coords": 338,
+    "trails": 657,
+    "lifts": 136,
+    "media": 60,
+    "trails_with_osm_geometry": 474,
+    "geometry_coverage": 0.72,
+    "osm_caches": 25,
+    "osm_only_pistes": 1,
+    "difficulty_mismatches": 65,
+    "length_mismatches": 64,
+    "enum_errors": 0,
+    "unresolved_refs": 0
+  },
+  "adjudication_policy": [
+    "难度分级：官方雪场表 > OSM众包标签 > 攻略启发式（雪纳瑞不可靠，仅参考）。65处difficulty_mismatch均为官方与众包口径差异，已按官方保留并在记录note中注记。",
+    "长度：官方标称长度保留为length_m；OSM实测为几何长度（常为部分路段），两者比值0.6-1.6外标length_mismatch（64处），建模以OSM几何为准、官方长度作参考。",
+    "moguls/park/terrain_park为设施类型而非难度，不参与难度冲突标记。",
+    "OSM同名错字/旧编号通过ALIASES映射（万龙祥龙→翔龙、拾雪川2026-27重编号、云顶公园设施与雪道共走廊等）。",
+    "相邻雪场共享编号（富龙/拾雪川A1-A8）：纯编号匹配要求最近中心，唯一强名称匹配优先。",
+    "每条way归属唯一雪场：几何/标签取距way最近中心的缓存快照；匹配对全部雪场进行。"
+  ],
+  "corrections_this_session": [
+    "富龙33条+拾雪川10条官方2026-27雪道表补全（chonglihuaxue.cn id=237/234），含索道4+4条",
+    "白云国际云道系列8条+2条吊厢（OSM实测）；纠正欢乐谷等5道及1-6号索道归属为丝绸之路",
+    "吉克普林OSM众包W/E分区20条、可可托海狼王野雪11条、南山/怀北/渔阳/军都山/天池/多乐美地/云顶小型补充15条",
+    "亚布力阳光官方参数回填（A1-A5/B2-B5长度/宽度/落差/坡度，sohu官方公众号转载）+4条OSM英文名道独立记录（中文名未核实，诚实留白）",
+    "万龙翔龙道官方900米/19°/26°回填+OSM祥龙错字注记；鲁能华美胜地缓存bbox修正（10道9匹配）",
+    "盘山聚合记录（OSM 6条无名way）；蓟州/长城岭几何缺口注记",
+    "merge_data.mjs支持雪道/索道按id合并回填（此前仅雪场去重）"
+  ],
+  "remaining_gaps": {
+    "osm_only": "富龙A4 way/832037069（167米novice）：官方2026-27表无A4（跳过不吉利编号），OSM众包残留，诚实留白不匹配",
+    "no_osm_geometry": "蓟州国际（OSM未收录）、长城岭（7条无名way待人工指派）、盘山（无名短way聚合）；其余未匹配雪道多为聚合记录/公园设施/野雪区/新道（OSM未更新）",
+    "coords": "457家中119家小型雪场无坐标（用户已决定不再追补，头部雪场全覆盖）",
+    "yabuli_en_names": "Snow Ribbon/Mekka Road/Mountain over/Sun Mountain 4条OSM英文名无官方中文对应，按OSM独立记录待核实"
+  },
+  "per_resort": [
+    {
+      "resort_id": "baiyun",
+      "ours_trails": 8,
+      "matched": 8,
+      "coverage": 1,
+      "osm_piste_ways": 9,
+      "osm_aerialways": 2,
+      "ours_lifts": 2,
+      "diff_mis": 0,
+      "len_mis": 0
+    },
+    {
+      "resort_id": "vanke-songhuahu",
+      "ours_trails": 46,
+      "matched": 45,
+      "coverage": 0.98,
+      "osm_piste_ways": 52,
+      "osm_aerialways": 14,
+      "ours_lifts": 8,
+      "diff_mis": 2,
+      "len_mis": 2
+    },
+    {
+      "resort_id": "fulong",
+      "ours_trails": 33,
+      "matched": 32,
+      "coverage": 0.97,
+      "osm_piste_ways": 38,
+      "osm_aerialways": 9,
+      "ours_lifts": 4,
+      "diff_mis": 10,
+      "len_mis": 10
+    },
+    {
+      "resort_id": "thaiwoo",
+      "ours_trails": 24,
+      "matched": 22,
+      "coverage": 0.92,
+      "osm_piste_ways": 25,
+      "osm_aerialways": 13,
+      "ours_lifts": 5,
+      "diff_mis": 3,
+      "len_mis": 3
+    },
+    {
+      "resort_id": "duolemeidi",
+      "ours_trails": 10,
+      "matched": 9,
+      "coverage": 0.9,
+      "osm_piste_ways": 9,
+      "osm_aerialways": 4,
+      "ours_lifts": 4,
+      "diff_mis": 2,
+      "len_mis": 0
+    },
+    {
+      "resort_id": "genting-secret-garden",
+      "ours_trails": 38,
+      "matched": 34,
+      "coverage": 0.89,
+      "osm_piste_ways": 36,
+      "osm_aerialways": 7,
+      "ours_lifts": 5,
+      "diff_mis": 1,
+      "len_mis": 10
+    },
+    {
+      "resort_id": "wanlong",
+      "ours_trails": 33,
+      "matched": 29,
+      "coverage": 0.88,
+      "osm_piste_ways": 34,
+      "osm_aerialways": 9,
+      "ours_lifts": 9,
+      "diff_mis": 5,
+      "len_mis": 10
+    },
+    {
+      "resort_id": "beidahu",
+      "ours_trails": 54,
+      "matched": 47,
+      "coverage": 0.87,
+      "osm_piste_ways": 83,
+      "osm_aerialways": 12,
+      "ours_lifts": 14,
+      "diff_mis": 2,
+      "len_mis": 4
+    },
+    {
+      "resort_id": "huaibei-lianhuashan",
+      "ours_trails": 14,
+      "matched": 12,
+      "coverage": 0.86,
+      "osm_piste_ways": 13,
+      "osm_aerialways": 10,
+      "ours_lifts": 5,
+      "diff_mis": 0,
+      "len_mis": 4
+    },
+    {
+      "resort_id": "shixuechuan",
+      "ours_trails": 10,
+      "matched": 8,
+      "coverage": 0.8,
+      "osm_piste_ways": 11,
+      "osm_aerialways": 4,
+      "ours_lifts": 4,
+      "diff_mis": 3,
+      "len_mis": 3
+    },
+    {
+      "resort_id": "cuiyunshan-galaxy",
+      "ours_trails": 13,
+      "matched": 10,
+      "coverage": 0.77,
+      "osm_piste_ways": 11,
+      "osm_aerialways": 5,
+      "ours_lifts": 3,
+      "diff_mis": 1,
+      "len_mis": 0
+    },
+    {
+      "resort_id": "jikepulin",
+      "ours_trails": 97,
+      "matched": 74,
+      "coverage": 0.76,
+      "osm_piste_ways": 87,
+      "osm_aerialways": 10,
+      "ours_lifts": 7,
+      "diff_mis": 15,
+      "len_mis": 2
+    },
+    {
+      "resort_id": "tianshan-tianchi",
+      "ours_trails": 8,
+      "matched": 6,
+      "coverage": 0.75,
+      "osm_piste_ways": 7,
+      "osm_aerialways": 7,
+      "ours_lifts": 5,
+      "diff_mis": 0,
+      "len_mis": 0
+    },
+    {
+      "resort_id": "kekutuohai",
+      "ours_trails": 36,
+      "matched": 26,
+      "coverage": 0.72,
+      "osm_piste_ways": 33,
+      "osm_aerialways": 9,
+      "ours_lifts": 9,
+      "diff_mis": 7,
+      "len_mis": 0
+    },
+    {
+      "resort_id": "luneng-changbaishan",
+      "ours_trails": 13,
+      "matched": 9,
+      "coverage": 0.69,
+      "osm_piste_ways": 10,
+      "osm_aerialways": 4,
+      "ours_lifts": 2,
+      "diff_mis": 4,
+      "len_mis": 0
+    },
+    {
+      "resort_id": "nanshan",
+      "ours_trails": 35,
+      "matched": 23,
+      "coverage": 0.66,
+      "osm_piste_ways": 28,
+      "osm_aerialways": 24,
+      "ours_lifts": 7,
+      "diff_mis": 2,
+      "len_mis": 0
+    },
+    {
+      "resort_id": "jundushan",
+      "ours_trails": 13,
+      "matched": 8,
+      "coverage": 0.62,
+      "osm_piste_ways": 8,
+      "osm_aerialways": 11,
+      "ours_lifts": 6,
+      "diff_mis": 0,
+      "len_mis": 3
+    },
+    {
+      "resort_id": "yuyang",
+      "ours_trails": 17,
+      "matched": 10,
+      "coverage": 0.59,
+      "osm_piste_ways": 10,
+      "osm_aerialways": 8,
+      "ours_lifts": 3,
+      "diff_mis": 0,
+      "len_mis": 1
+    },
+    {
+      "resort_id": "wanda-changbaishan",
+      "ours_trails": 46,
+      "matched": 24,
+      "coverage": 0.52,
+      "osm_piste_ways": 27,
+      "osm_aerialways": 11,
+      "ours_lifts": 10,
+      "diff_mis": 0,
+      "len_mis": 6
+    },
+    {
+      "resort_id": "yabuli-sun-mountain",
+      "ours_trails": 23,
+      "matched": 12,
+      "coverage": 0.52,
+      "osm_piste_ways": 21,
+      "osm_aerialways": 17,
+      "ours_lifts": 3,
+      "diff_mis": 2,
+      "len_mis": 3
+    },
+    {
+      "resort_id": "jiangjunshan",
+      "ours_trails": 57,
+      "matched": 21,
+      "coverage": 0.37,
+      "osm_piste_ways": 32,
+      "osm_aerialways": 14,
+      "ours_lifts": 10,
+      "diff_mis": 5,
+      "len_mis": 1
+    },
+    {
+      "resort_id": "silk-road",
+      "ours_trails": 15,
+      "matched": 5,
+      "coverage": 0.33,
+      "osm_piste_ways": 14,
+      "osm_aerialways": 7,
+      "ours_lifts": 8,
+      "diff_mis": 1,
+      "len_mis": 2
+    },
+    {
+      "resort_id": "greatwall-ridge",
+      "ours_trails": 4,
+      "matched": 0,
+      "coverage": 0,
+      "osm_piste_ways": 7,
+      "osm_aerialways": 5,
+      "ours_lifts": 0,
+      "diff_mis": 0,
+      "len_mis": 0
+    },
+    {
+      "resort_id": "jizhou-international",
+      "ours_trails": 9,
+      "matched": 0,
+      "coverage": 0,
+      "osm_piste_ways": 0,
+      "osm_aerialways": 0,
+      "ours_lifts": 3,
+      "diff_mis": 0,
+      "len_mis": 0
+    },
+    {
+      "resort_id": "panshan",
+      "ours_trails": 1,
+      "matched": 0,
+      "coverage": 0,
+      "osm_piste_ways": 6,
+      "osm_aerialways": 0,
+      "ours_lifts": 0,
+      "diff_mis": 0,
+      "len_mis": 0
+    }
+  ],
+  "modeling_readiness": "头部雪场（万科松花湖98%/富龙97%/太舞92%/多乐美地90%/万龙88%/北大湖87%/云顶87%/怀北86%/拾雪川80%/翠云山77%/吉克普林76%/可可托海72%/鲁能69%）雪道几何+分级+索道齐备，可直接导入3D软件按WGS84坐标建地形；OSM几何缓存data/raw/osm_geometry/*.json含逐点经纬度。"
+}

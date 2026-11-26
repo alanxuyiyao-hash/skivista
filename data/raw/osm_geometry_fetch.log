@@ -1,0 +1,94 @@
+fetch wanlong bbox=40.8725,115.3000,41.0525,115.4800
+  https://overpass-api.de/api/interpreter -> # 502 Gateway Timeout  This Overpass API server is currently
+  https://overpass.kumi.systems/api/interpreter -> This operation was aborted
+  https://overpass.private.coffee/api/interpreter -> This operation was aborted
+  https://overpass.osm.jp/api/interpreter -> fetch failed
+  round 1 failed, backoff 15s
+  OK: 195 pistes, 80 aerialways
+fetch thaiwoo bbox=40.7933,115.3461,40.9733,115.5261
+  OK: 159 pistes, 61 aerialways
+fetch genting-secret-garden bbox=40.8579,115.3291,41.0379,115.5091
+  https://overpass-api.de/api/interpreter -> # 502 Gateway Timeout  This Overpass API server is currently
+  https://overpass.kumi.systems/api/interpreter -> This operation was aborted
+  https://overpass.private.coffee/api/interpreter -> This operation was aborted
+  https://overpass.osm.jp/api/interpreter -> fetch failed
+  round 1 failed, backoff 15s
+  OK: 157 pistes, 62 aerialways
+fetch cuiyunshan-galaxy bbox=40.9087,115.2155,41.0887,115.3955
+  OK: 87 pistes, 40 aerialways
+fetch duolemeidi bbox=40.7437,115.2825,40.9237,115.4625
+  OK: 34 pistes, 23 aerialways
+fetch greatwall-ridge bbox=40.9157,115.3634,41.0957,115.5434
+  OK: 106 pistes, 41 aerialways
+fetch yabuli-sun-mountain bbox=44.6847,128.3457,44.8647,128.5257
+  https://overpass-api.de/api/interpreter -> <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC
+  https://overpass.kumi.systems/api/interpreter -> This operation was aborted
+  https://overpass.private.coffee/api/interpreter -> This operation was aborted
+  https://overpass.osm.jp/api/interpreter -> fetch failed
+  round 1 failed, backoff 15s
+  OK: 32 pistes, 17 aerialways
+fetch silk-road bbox=43.3444,87.3218,43.5244,87.5018
+  https://overpass-api.de/api/interpreter -> # 502 Gateway Timeout  This Overpass API server is currently
+  https://overpass.kumi.systems/api/interpreter -> This operation was aborted
+  https://overpass.private.coffee/api/interpreter -> This operation was aborted
+  https://overpass.osm.jp/api/interpreter -> fetch failed
+  round 1 failed, backoff 15s
+  https://overpass-api.de/api/interpreter -> # 502 Gateway Timeout  This Overpass API server is currently
+  https://overpass.kumi.systems/api/interpreter -> This operation was aborted
+  https://overpass.private.coffee/api/interpreter -> This operation was aborted
+  https://overpass.osm.jp/api/interpreter -> fetch failed
+  round 2 failed, backoff 30s
+  OK: 25 pistes, 10 aerialways
+fetch jiangjunshan bbox=47.7406,88.0647,47.9206,88.2447
+  https://overpass-api.de/api/interpreter -> # 502 Gateway Timeout  This Overpass API server is currently
+  https://overpass.kumi.systems/api/interpreter -> This operation was aborted
+  https://overpass.private.coffee/api/interpreter -> This operation was aborted
+  https://overpass.osm.jp/api/interpreter -> fetch failed
+  round 1 failed, backoff 15s
+  OK: 36 pistes, 15 aerialways
+fetch kekutuohai bbox=47.0912,89.9734,47.2712,90.1534
+  OK: 33 pistes, 9 aerialways
+fetch tianshan-tianchi bbox=43.8759,87.9746,44.0559,88.1546
+  OK: 7 pistes, 7 aerialways
+fetch jikepulin bbox=48.5196,87.4648,48.6996,87.6448
+  OK: 87 pistes, 10 aerialways
+fetch beidahu bbox=43.3749,126.3944,43.5549,126.5744
+  OK: 0 pistes, 0 aerialways
+fetch vanke-songhuahu bbox=43.5925,126.5312,43.7725,126.7112
+  OK: 53 pistes, 15 aerialways
+fetch wanda-changbaishan bbox=42.0138,127.4069,42.1938,127.5869
+  OK: 27 pistes, 22 aerialways
+fetch luneng-changbaishan bbox=41.8712,127.4255,42.0512,127.6055
+  https://overpass-api.de/api/interpreter -> # 502 Gateway Timeout  This Overpass API server is currently
+  OK: 0 pistes, 1 aerialways
+fetch nanshan bbox=40.2400,116.7658,40.4200,116.9458
+  https://overpass-api.de/api/interpreter -> # 502 Gateway Timeout  This Overpass API server is currently
+  https://overpass.kumi.systems/api/interpreter -> This operation was aborted
+  https://overpass.private.coffee/api/interpreter -> This operation was aborted
+  https://overpass.osm.jp/api/interpreter -> fetch failed
+  round 1 failed, backoff 15s
+  OK: 37 pistes, 31 aerialways
+fetch jundushan bbox=40.1481,116.2345,40.3281,116.4145
+  OK: 8 pistes, 11 aerialways
+fetch yuyang bbox=39.9883,117.0509,40.1683,117.2309
+  OK: 10 pistes, 14 aerialways
+fetch huaibei-lianhuashan bbox=40.3567,116.5582,40.5367,116.7382
+  OK: 13 pistes, 11 aerialways
+fetch jizhou-international bbox=39.9037,117.2726,40.0837,117.4526
+  https://overpass-api.de/api/interpreter -> # 502 Gateway Timeout  This Overpass API server is currently
+  https://overpass.kumi.systems/api/interpreter -> This operation was aborted
+  https://overpass.private.coffee/api/interpreter -> This operation was aborted
+  https://overpass.osm.jp/api/interpreter -> fetch failed
+  round 1 failed, backoff 15s
+  https://overpass-api.de/api/interpreter -> # 502 Gateway Timeout  This Overpass API server is currently
+  https://overpass.kumi.systems/api/interpreter -> This operation was aborted
+  https://overpass.private.coffee/api/interpreter -> This operation was aborted
+  https://overpass.osm.jp/api/interpreter -> fetch failed
+  round 2 failed, backoff 30s
+  https://overpass-api.de/api/interpreter -> # 502 Gateway Timeout  This Overpass API server is currently
+  https://overpass.kumi.systems/api/interpreter -> This operation was aborted
+  https://overpass.private.coffee/api/interpreter -> This operation was aborted
+  https://overpass.osm.jp/api/interpreter -> fetch failed
+  round 3 failed, backoff 45s
+  FAILED jizhou-international
+DONE ok:20 fail:1

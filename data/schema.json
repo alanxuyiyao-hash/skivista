@@ -1,0 +1,106 @@
+{
+  "$comment": "3D滑雪项目核心资料表 schema。三张表：resorts(全国雪场)、trails+lifts(雪道与索道)、media(图片与参考资料)。所有记录用 id 关联；查不到的字段填 null，禁止编造。",
+  "id_rules": {
+    "resort_id": "小写拼音slug，如 wanlong / beidahu / vanke-songhuahu；同名雪场加城市后缀",
+    "trail_id": "<resort_id>--<雪道拼音或编号>，如 wanlong--jinlong",
+    "lift_id": "<resort_id>--lift-<编号或拼音>，如 wanlong--lift-1",
+    "media_id": "<resort_id>--media-<序号>，如 wanlong--media-001"
+  },
+  "resort": {
+    "id": "string, 必填",
+    "name_official": "string, 正式名称, 必填",
+    "aliases": "string[], 别名/曾用名/俗称",
+    "province": "string, 省级行政区, 必填",
+    "city": "string, 地级市/州/盟",
+    "district": "string|null, 区县",
+    "location": {
+      "lat": "number|null, 纬度",
+      "lng": "number|null, 经度",
+      "system": "WGS84 | GCJ02 | BD09 | unknown（高德/腾讯POI为GCJ02，百度为BD09，GPS/维基/OSM为WGS84）",
+      "source": "string|null, 坐标出处URL或来源名"
+    },
+    "type": "outdoor | indoor | indoor_outdoor",
+    "status": "operating | closed_permanently | under_construction | intermittent | unknown",
+    "status_note": "string|null, 如'2023年起停业'、'仅冬季运营'",
+    "website": "string|null, 官网URL",
+    "official_accounts": {
+      "wechat": "string|null, 微信公众号名",
+      "weibo": "string|null",
+      "douyin": "string|null",
+      "other": "string|null"
+    },
+    "scale": {
+      "trails_count": "number|null",
+      "total_length_km": "number|null",
+      "vertical_m": "number|null, 最大落差",
+      "lifts_count": "number|null",
+      "area_hectares": "number|null, 造雪/雪道面积",
+      "summit_elev_m": "number|null",
+      "base_elev_m": "number|null"
+    },
+    "opened_year": "number|null",
+    "notes": "string|null",
+    "sources": "string[], 信息来源URL列表, 必填至少1条",
+    "data_quality": "verified | partial | stub（stub=仅名称和省市，其余待补充）"
+  },
+  "trail": {
+    "id": "string, 必填",
+    "resort_id": "string, 必填",
+    "name": "string, 雪道名称, 必填",
+    "number": "string|null, 官方编号如'A1'、'1号道'",
+    "difficulty_official": "beginner | intermediate | advanced | expert | park | terrain_park | moguls | unknown（以雪场官方标称为准：初级/中级/高级/专家/公园）",
+    "difficulty_note": "string|null, 官方原文如'高级道（黑道）'",
+    "start_point": "string|null, 起点描述如'山顶索道站'",
+    "end_point": "string|null, 终点描述",
+    "start_elev_m": "number|null",
+    "end_elev_m": "number|null",
+    "length_m": "number|null",
+    "vertical_m": "number|null",
+    "avg_slope_pct": "number|null",
+    "max_slope_pct": "number|null",
+    "width_m": "number|null",
+    "connections": "string[], 相连/可滑入的其他雪道id或名称",
+    "forks": "string|null, 分叉描述",
+    "lift_ids": "string[], 对应缆车id",
+    "lighting": "boolean|null, 夜场灯光",
+    "snowmaking": "boolean|null, 造雪覆盖",
+    "sources": "string[], 必填至少1条",
+    "data_quality": "verified | partial | stub"
+  },
+  "lift": {
+    "id": "string, 必填",
+    "resort_id": "string, 必填",
+    "name": "string, 必填",
+    "type": "gondola | detachable_chair | fixed_chair | magic_carpet | t_bar | platter | tram | funitel | unknown",
+    "length_m": "number|null",
+    "vertical_m": "number|null",
+    "capacity_per_hour": "number|null",
+    "served_trails": "string[], 服务的雪道id或名称",
+    "manufacturer": "string|null, 如Doppelmayr/Leitner/Poma/国产",
+    "year_built": "number|null",
+    "sources": "string[], 必填至少1条",
+    "data_quality": "verified | partial | stub"
+  },
+  "media": {
+    "id": "string, 必填",
+    "resort_id": "string, 必填",
+    "trail_ids": "string[], 对应雪道id，可为空数组",
+    "type": "official_trail_map | aerial_photo | aerial_video | summit_photo | junction_photo | slope_photo | satellite_image | dem_data | osm_data | official_video | other",
+    "title": "string, 必填",
+    "url": "string|null, 在线地址",
+    "local_path": "string|null, 已下载到本地的相对路径",
+    "captured_at": "string|null, 拍摄/发布时间，尽量YYYY-MM或YYYY",
+    "source_name": "string, 出处名称, 必填",
+    "source_url": "string|null, 出处页面",
+    "usage_rights": "official_public | copyrighted_reference_only | cc_by | cc_by_sa | public_domain | unknown（默认copyrighted_reference_only：仅作建模参考，不可直接商用分发）",
+    "rights_note": "string|null, 权限说明",
+    "modeling_use": "string|null, 对3D建模的用途，如'雪道走向与分叉拓扑'、'坡面纹理参考'",
+    "notes": "string|null"
+  },
+  "canonical_major_resort_ids": [
+    "wanlong", "thaiwoo", "genting-secret-garden", "duolemeidi", "cuiyunshan-galaxy",
+    "beidahu", "vanke-songhuahu", "wanda-changbaishan", "luneng-changbaishan",
+    "yabuli-sun-mountain", "silk-road", "jiangjunshan", "kekutuohai", "tianshan-tianchi",
+    "nanshan", "jundushan", "yuyang", "huaibei-lianhuashan", "jizhou-international"
+  ]
+}

@@ -1,0 +1,2656 @@
+{
+  "trails": [
+    {
+      "id": "nanshan--chujizhidao",
+      "resort_id": "nanshan",
+      "name": "初级直道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级直道，配2条大拖牵（马蜂窝攻略）。2019-20雪季地图夜场名单中的'1号道初级滑雪道'疑指此道，但另有攻略称1号道为连接道，编号存疑",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "nanshan--lift-4"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.mafengwo.cn/gonglve/ziyouxing/15072.html",
+        "https://zhidao.baidu.com/question/273816973749766805.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--chuji-xiao-s",
+      "resort_id": "nanshan",
+      "name": "初级小S道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "点评雪道图解析：长900米、坡度9°（换算约15.8%）。2019-20地图称其为3号道并开放夜场；另一篇点评称3号道为后山S道，编号存在年份差异",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 900,
+      "vertical_m": null,
+      "avg_slope_pct": 15.8,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/142497607",
+        "https://zhidao.baidu.com/question/273816973749766805.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--chuji-da-s",
+      "resort_id": "nanshan",
+      "name": "初级大S道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "点评雪道图解析：长1000米、坡度9°（换算约15.8%）。官方视频：最西侧四人吊椅缆车通达西区初级大S道",
+      "start_point": "西区四人吊椅上站",
+      "end_point": "西区山脚",
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1000,
+      "vertical_m": null,
+      "avg_slope_pct": 15.8,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "nanshan--lift-3"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/142497607",
+        "https://www.bilibili.com/video/BV1fN4y1s7Ec"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--houshan-s",
+      "resort_id": "nanshan",
+      "name": "后山S道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "点评攻略：3号后山S道位于4号老中级道背面，最大坡度9°（换算约15.8%）。与2019-20地图'3号=初级小S道'编号冲突，以名称为准",
+      "start_point": "后山（老中级道背面）",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 15.8,
+      "width_m": null,
+      "connections": [
+        "nanshan--lao-zhongji"
+      ],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/206758948"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--houshan-chuzhongji",
+      "resort_id": "nanshan",
+      "name": "后山初中级道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方称'初中级道'。官方视频：从西区向东经豁口可达后山初中级道；点评：后山宽大短初中级道坐魔毯上行",
+      "start_point": "后山魔毯上站",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "nanshan--xiqu-pinghua"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "nanshan--lift-7"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.bilibili.com/video/BV1fN4y1s7Ec",
+        "https://m.dianping.com/ugcdetail/309415547"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--xiqu-pinghua",
+      "resort_id": "nanshan",
+      "name": "西区初级道（南山平花大道）",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "点评攻略：西区下半段初级道被称为'南山平花大道'，有小雪包，适合平花练习；西区与后山初级道之间有连接道",
+      "start_point": "西区半山腰",
+      "end_point": "西区山脚",
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "nanshan--lianjie",
+        "nanshan--houshan-chuzhongji"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "nanshan--lift-3"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/309415547"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--gongyuan-chuji",
+      "resort_id": "nanshan",
+      "name": "公园初级练习区",
+      "number": "2号道",
+      "difficulty_official": "beginner",
+      "difficulty_note": "2019-20地图夜场名单：2号道公园初级练习区。点评称2号道宽阔、适合练习换刃",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://zhidao.baidu.com/question/273816973749766805.html",
+        "https://m.dianping.com/ugcdetail/206758948"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--lianjie",
+      "resort_id": "nanshan",
+      "name": "连接道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "点评攻略：1号道为连接道，所有上缆车者均经过；西区与后山初级道之间有连接道。2019-20地图夜场名单中1号道标注为'初级滑雪道'，编号含义随年份变化",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "nanshan--xiqu-pinghua",
+        "nanshan--houshan-chuzhongji"
+      ],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/206758948",
+        "https://m.dianping.com/ugcdetail/309415547"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "nanshan--lao-zhongji",
+      "resort_id": "nanshan",
+      "name": "老中级道",
+      "number": "4号道",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "点评雪道图解析：长500米、坡度18°（换算约32.5%）。马蜂窝：2001年开放，中级道坡度17-18°。点评：位于前山麦罗公园左侧，坡形'陡-平-陡'。夜场开放（2019-20地图）",
+      "start_point": "前山中线缆车上站（大食堂下方缆车）",
+      "end_point": "前山山脚",
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 500,
+      "vertical_m": null,
+      "avg_slope_pct": 32.5,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "nanshan--mellow-park",
+        "nanshan--houshan-s"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "nanshan--lift-2"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/142497607",
+        "https://m.mafengwo.cn/gonglve/ziyouxing/15072.html",
+        "https://m.dianping.com/ugcdetail/309415547",
+        "https://zhidao.baidu.com/question/273816973749766805.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--xin-zhongji",
+      "resort_id": "nanshan",
+      "name": "新中级道",
+      "number": "6号道",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "点评雪道图解析：长700米、坡度15°（换算约26.8%）。马蜂窝：2003年开放。官方视频：新中级道坡度舒缓、老中级道略带起伏。点评：位于麦罗公园右侧，开头小陡坡后均匀。中级猫跳道位于新中级道上端。夜场开放",
+      "start_point": "前山中线缆车上站",
+      "end_point": "前山山脚",
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 700,
+      "vertical_m": null,
+      "avg_slope_pct": 26.8,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "nanshan--mellow-park",
+        "nanshan--moguls-zhongji"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "nanshan--lift-2"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/142497607",
+        "https://m.mafengwo.cn/gonglve/ziyouxing/15072.html",
+        "https://www.bilibili.com/video/BV1fN4y1s7Ec",
+        "https://m.dianping.com/ugcdetail/309415547",
+        "https://zhidao.baidu.com/question/273816973749766805.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--xi-zhongji",
+      "resort_id": "nanshan",
+      "name": "西中级道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "马蜂窝：2007年开放，中级道坡度17-18°（18°换算约32.5%）。点评：开头有一段短而陡的大坡。位于西区",
+      "start_point": "西区半山腰",
+      "end_point": "西区山脚",
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 32.5,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.mafengwo.cn/gonglve/ziyouxing/15072.html",
+        "https://m.dianping.com/ugcdetail/309415547"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--gaoji-zhonglou",
+      "resort_id": "nanshan",
+      "name": "高级道（钟楼线）",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "马蜂窝：中线四人吊椅到终点南山钟楼，坡度32°（换算约62.5%），高级道设循环站。官方视频提及高级道与极限雪沟",
+      "start_point": "中线四人吊椅上站",
+      "end_point": "南山钟楼",
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 62.5,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "nanshan--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.mafengwo.cn/gonglve/ziyouxing/15072.html",
+        "https://www.bilibili.com/video/BV1fN4y1s7Ec"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--houshan-gaoji-1",
+      "resort_id": "nanshan",
+      "name": "后山高级道1",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "点评攻略：后山有两条高级道，1号缆车（东侧）半山腰停靠后通后山山顶。具体名称/长度/坡度未见官方公布",
+      "start_point": "后山山顶（1号缆车）",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "nanshan--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/309415547"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "nanshan--houshan-gaoji-2",
+      "resort_id": "nanshan",
+      "name": "后山高级道2",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "点评攻略：后山有两条高级道。8264资料：后山高级道南侧有道外线路X-chute（最大陡度35°）。具体名称/长度未见官方公布",
+      "start_point": "后山山顶（1号缆车）",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "nanshan--jixian-xuegou"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "nanshan--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/309415547",
+        "https://www.8264.com/xuechang-1573335-4"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "nanshan--jixian-xuegou",
+      "resort_id": "nanshan",
+      "name": "极限雪沟（X-chute）",
+      "number": null,
+      "difficulty_official": "expert",
+      "difficulty_note": "游侠客：极限雪沟为双黑道，最大坡度约38°（换算约78.1%）。8264：X-chute最大陡度35°（换算约70%），为后山高级道南侧道外线路，两者应为同一地形。官方视频确认设极限雪沟",
+      "start_point": "后山高级道南侧",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 78.1,
+      "width_m": null,
+      "connections": [
+        "nanshan--houshan-gaoji-2"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "nanshan--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://bbs.youxiake.com/index.php/mdd/20004.html",
+        "https://www.8264.com/xuechang-1573335-4",
+        "https://www.bilibili.com/video/BV1fN4y1s7Ec"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--moguls-chuji",
+      "resort_id": "nanshan",
+      "name": "初级猫跳道",
+      "number": null,
+      "difficulty_official": "moguls",
+      "difficulty_note": "南山设初→中→高级猫跳（Mogul）进阶体系（马蜂窝），官方视频确认'各级猫跳道'，顾问为李楠（本地宝）。初级猫跳道参数未公布",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.mafengwo.cn/gonglve/ziyouxing/15072.html",
+        "https://www.bilibili.com/video/BV1fN4y1s7Ec",
+        "https://m.bj.bendibao.com/tour/354522.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "nanshan--moguls-zhongji",
+      "resort_id": "nanshan",
+      "name": "中级猫跳道",
+      "number": null,
+      "difficulty_official": "moguls",
+      "difficulty_note": "马蜂窝：中级猫跳MOGUL位于新中级道上端，长160米、坡度18°（换算约32.5%），配专属大拖牵",
+      "start_point": "新中级道上端",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 160,
+      "vertical_m": null,
+      "avg_slope_pct": 32.5,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "nanshan--xin-zhongji"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "nanshan--lift-5"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.mafengwo.cn/gonglve/ziyouxing/15072.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--moguls-gaoji",
+      "resort_id": "nanshan",
+      "name": "高级猫跳道",
+      "number": null,
+      "difficulty_official": "moguls",
+      "difficulty_note": "游侠客：猫跳高级道为黑道，最大坡度约33°（换算约64.9%）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 64.9,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://bbs.youxiake.com/index.php/mdd/20004.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--moguls-24",
+      "resort_id": "nanshan",
+      "name": "青少年猫跳训练道",
+      "number": "24号道",
+      "difficulty_official": "moguls",
+      "difficulty_note": "本地宝2025-26雪季：后山24号道为青少年猫跳训练道",
+      "start_point": "后山",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.bj.bendibao.com/tour/354522.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--u-xing",
+      "resort_id": "nanshan",
+      "name": "U型道",
+      "number": "7号道",
+      "difficulty_official": "park",
+      "difficulty_note": "U型场地（halfpipe），官方视频确认。2019-20地图夜场名单：7号道U型道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://www.bilibili.com/video/BV1fN4y1s7Ec",
+        "https://zhidao.baidu.com/question/273816973749766805.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--bolang",
+      "resort_id": "nanshan",
+      "name": "波浪道练习道",
+      "number": "9号道",
+      "difficulty_official": "beginner",
+      "difficulty_note": "波浪地形练习道（游侠客/官方视频）。点评：波浪道位于后山。2019-20地图夜场名单：9号道波浪道练习道",
+      "start_point": "后山",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "nanshan--lift-1"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://bbs.youxiake.com/index.php/mdd/20004.html",
+        "https://m.dianping.com/ugcdetail/309415547",
+        "https://zhidao.baidu.com/question/273816973749766805.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--mellow-park",
+      "resort_id": "nanshan",
+      "name": "麦罗公园（NANSHAN MELLOW PARK）",
+      "number": null,
+      "difficulty_official": "terrain_park",
+      "difficulty_note": "与奥地利MELLOW合作的中国第一个单板公园（央广网2004）。位于前山中央，左为老中级道、右为新中级道（点评）。分初级/中级/高级线路，中级线路开放夜场（2019-20地图）；2025-26夜场含麦罗公园初中级线路（本地宝）",
+      "start_point": "前山中线缆车上站",
+      "end_point": "前山山脚",
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "nanshan--lao-zhongji",
+        "nanshan--xin-zhongji"
+      ],
+      "forks": "分初级线路、中级线路、高级线路",
+      "lift_ids": [
+        "nanshan--lift-2"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "http://travel.cnr.cn/jckd/200412/t20041206_504030843.html",
+        "https://m.dianping.com/ugcdetail/309415547",
+        "https://zhidao.baidu.com/question/273816973749766805.html",
+        "https://m.bj.bendibao.com/tour/354522.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--yexue-park",
+      "resort_id": "nanshan",
+      "name": "野雪公园",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "2019-20地图26条构成中含1个野雪公园；游侠客亦列出野雪公园。难度标称与参数未查到",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://zhidao.baidu.com/question/273816973749766805.html",
+        "https://bbs.youxiake.com/index.php/mdd/20004.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "nanshan--danban-jiaoxue-1",
+      "resort_id": "nanshan",
+      "name": "单板初学者教学1区",
+      "number": "10号道",
+      "difficulty_official": "beginner",
+      "difficulty_note": "马蜂窝：单板教学区两区坡度分别为8°和5°（8°换算约14.1%），各配魔毯。官方视频：单板初级教学区位于夏莱广场下方。点评：10号道练推坡。夜场开放",
+      "start_point": "夏莱广场下方",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": 14.1,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "nanshan--lift-7"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://m.mafengwo.cn/gonglve/ziyouxing/15072.html",
+        "https://www.bilibili.com/video/BV1fN4y1s7Ec",
+        "https://m.dianping.com/ugcdetail/206758948",
+        "https://zhidao.baidu.com/question/273816973749766805.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--danban-jiaoxue-2",
+      "resort_id": "nanshan",
+      "name": "单板初学者教学2区",
+      "number": "21号道",
+      "difficulty_official": "beginner",
+      "difficulty_note": "马蜂窝：单板教学区两区坡度8°和5°（5°换算约8.7%），各配魔毯。点评：21号道练落叶飘。夜场开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": 8.7,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "nanshan--lift-7"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://m.mafengwo.cn/gonglve/ziyouxing/15072.html",
+        "https://m.dianping.com/ugcdetail/206758948",
+        "https://zhidao.baidu.com/question/273816973749766805.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--shuangban-jiaoxue",
+      "resort_id": "nanshan",
+      "name": "双板初级教学区",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "官方视频：双板初级教学区位于双板雪具大厅东侧。2019-20地图构成中含2条双板教学区，此处合并为一条记录；点评称双板初级道在进门最左",
+      "start_point": "双板雪具大厅东侧",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.bilibili.com/video/BV1fN4y1s7Ec",
+        "https://zhidao.baidu.com/question/273816973749766805.html",
+        "https://m.dianping.com/ugcdetail/142497607"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--ertong-danban",
+      "resort_id": "nanshan",
+      "name": "儿童单板教学区",
+      "number": "18号道",
+      "difficulty_official": "beginner",
+      "difficulty_note": "点评攻略：18号道为儿童单板教学区。2025-26夜场开放单双板成人/儿童教学道（本地宝）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/206758948",
+        "https://m.bj.bendibao.com/tour/354522.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--ertong-shuangban",
+      "resort_id": "nanshan",
+      "name": "儿童双板专用教学道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "2019-20地图26条构成中含2条儿童双板专用教学道，此处合并记录。2025-26夜场开放儿童教学道（本地宝）。参数未公布",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://zhidao.baidu.com/question/273816973749766805.html",
+        "https://m.bj.bendibao.com/tour/354522.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "nanshan--youer-jiaoxue",
+      "resort_id": "nanshan",
+      "name": "幼儿滑雪教学道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "2019-20地图26条构成中含1条幼儿滑雪教学道。参数未公布",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://zhidao.baidu.com/question/273816973749766805.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "nanshan--ertong-motuo",
+      "resort_id": "nanshan",
+      "name": "儿童雪地摩托专用道",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "游侠客列出儿童雪地摩托专用道，属娱雪项目。参数未公布",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://bbs.youxiake.com/index.php/mdd/20004.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "jundushan--1",
+      "resort_id": "jundushan",
+      "name": "1号雪道",
+      "number": "1号道",
+      "difficulty_official": "beginner",
+      "difficulty_note": "官网：初级道，长380米、宽50米、平均坡度10%，配魔毯4条",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 380,
+      "vertical_m": null,
+      "avg_slope_pct": 10,
+      "max_slope_pct": null,
+      "width_m": 50,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "jundushan--lift-3"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jundushan--2",
+      "resort_id": "jundushan",
+      "name": "2号雪道",
+      "number": "2号道",
+      "difficulty_official": "beginner",
+      "difficulty_note": "官网：初级道，长380米、宽45米、平均坡度12%，配魔毯4条",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 380,
+      "vertical_m": null,
+      "avg_slope_pct": 12,
+      "max_slope_pct": null,
+      "width_m": 45,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "jundushan--lift-3"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jundushan--3",
+      "resort_id": "jundushan",
+      "name": "3号雪道",
+      "number": "3号道",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官网：中级道，长530米、宽35米、平均坡度18%，乘缆车A索上行",
+      "start_point": "A索上站",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 530,
+      "vertical_m": null,
+      "avg_slope_pct": 18,
+      "max_slope_pct": null,
+      "width_m": 35,
+      "connections": [
+        "jundushan--4lian3"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "jundushan--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jundushan--4",
+      "resort_id": "jundushan",
+      "name": "4号雪道",
+      "number": "4号道",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官网：中级道，长380米、宽40米、平均坡度16%，配大拖牵1条及B索缆车；设自由式跳台与安全着陆气囊",
+      "start_point": "B索上站",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 380,
+      "vertical_m": null,
+      "avg_slope_pct": 16,
+      "max_slope_pct": null,
+      "width_m": 40,
+      "connections": [
+        "jundushan--4lian3"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "jundushan--lift-2",
+        "jundushan--lift-5"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jundushan--4lian3",
+      "resort_id": "jundushan",
+      "name": "中级滑雪技术训练道（4连3）",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官网：中级滑雪技术训练道，连接4号道与3号道，长88米、宽30米、平均坡度25%",
+      "start_point": "4号道",
+      "end_point": "3号道",
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 88,
+      "vertical_m": null,
+      "avg_slope_pct": 25,
+      "max_slope_pct": null,
+      "width_m": 30,
+      "connections": [
+        "jundushan--4",
+        "jundushan--3"
+      ],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jundushan--6",
+      "resort_id": "jundushan",
+      "name": "6号初级技术训练道",
+      "number": "6号道",
+      "difficulty_official": "beginner",
+      "difficulty_note": "官网：初级技术训练道，长160米、宽50米、平均坡度11%，配魔毯4条",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 160,
+      "vertical_m": null,
+      "avg_slope_pct": 11,
+      "max_slope_pct": null,
+      "width_m": 50,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "jundushan--lift-3"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jundushan--7",
+      "resort_id": "jundushan",
+      "name": "7号雪道",
+      "number": "7号道",
+      "difficulty_official": "advanced",
+      "difficulty_note": "官网：高级道，长1200米、宽30米、平均坡度35%，乘A索上行。百度百科补充：最大坡度40%、相对落差247米。官网夜场页：超大功率专业照明系统，高级道练习区夜场同步开放（夜场17:00-22:00）",
+      "start_point": "A索上站",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1200,
+      "vertical_m": 247,
+      "avg_slope_pct": 35,
+      "max_slope_pct": 40,
+      "width_m": 30,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "jundushan--lift-1"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41",
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=43",
+        "https://bkso.baidu.com/item/%E5%86%9B%E9%83%BD%E5%B1%B1%E6%BB%91%E9%9B%AA%E5%9C%BA/2647323"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jundushan--jiaoxue-xipo",
+      "resort_id": "jundushan",
+      "name": "教学区西坡",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "官网：教学区总面积30000平方米，西坡长75米、平均坡度13%，配魔毯1条",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 75,
+      "vertical_m": null,
+      "avg_slope_pct": 13,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "jundushan--lift-4"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jundushan--jiaoxue-beipo",
+      "resort_id": "jundushan",
+      "name": "教学区北坡",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "官网：教学区北坡长64米、平均坡度22%，配魔毯1条",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 64,
+      "vertical_m": null,
+      "avg_slope_pct": 22,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "jundushan--lift-4"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jundushan--jiaoxue-dongpo",
+      "resort_id": "jundushan",
+      "name": "教学区东坡",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "官网：教学区东坡长58米、平均坡度18%，配魔毯1条",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 58,
+      "vertical_m": null,
+      "avg_slope_pct": 18,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "jundushan--lift-4"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jundushan--mini-park",
+      "resort_id": "jundushan",
+      "name": "趣味滑雪公园（Mini ski park）",
+      "number": null,
+      "difficulty_official": "terrain_park",
+      "difficulty_note": "官网：趣味滑雪公园占地6000平方米，设跳台、彩虹桥、趣味滑行台、单双板分开训练区及儿童乐园。2025-26雪季新增初级公园'mini park'（1月1日开放）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": "单板训练区与双板训练区分开",
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jundushan--xuequan",
+      "resort_id": "jundushan",
+      "name": "雪圈道",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "百度百科：雪圈道长180米、宽10米，配小拖牵1条。属娱雪道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 180,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 10,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "jundushan--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E5%86%9B%E9%83%BD%E5%B1%B1%E6%BB%91%E9%9B%AA%E5%9C%BA/2647323"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--jiaoxue",
+      "resort_id": "yuyang",
+      "name": "教学道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "去哪儿官方票务雪道表：教学道长250米、宽40米、坡度0-5°（最大换算约8.7%）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 250,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 8.7,
+      "width_m": 40,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=1137860185"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--chuji-1",
+      "resort_id": "yuyang",
+      "name": "初级一道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "去哪儿官方票务雪道表：长550米、宽40米、坡度5-10°（最大换算约17.6%）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 550,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 17.6,
+      "width_m": 40,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=1137860185"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--chuji-2",
+      "resort_id": "yuyang",
+      "name": "初级二道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "去哪儿官方票务雪道表：长550米、宽40米、坡度5-10°（最大换算约17.6%）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 550,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 17.6,
+      "width_m": 40,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=1137860185"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--chuji-3",
+      "resort_id": "yuyang",
+      "name": "初级三道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "去哪儿官方票务雪道表：长550米、宽40米、坡度5-10°（最大换算约17.6%）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 550,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 17.6,
+      "width_m": 40,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=1137860185"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--zhongji-1",
+      "resort_id": "yuyang",
+      "name": "中级一道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "去哪儿官方票务雪道表：长550米、宽130米、坡度5-18°（最大换算约32.5%）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 550,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 32.5,
+      "width_m": 130,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=1137860185"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--zhongji-2",
+      "resort_id": "yuyang",
+      "name": "中级二道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "去哪儿官方票务雪道表：长550米、宽50米、坡度7-15°（最大换算约26.8%）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 550,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 26.8,
+      "width_m": 50,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=1137860185"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--zhongji-3",
+      "resort_id": "yuyang",
+      "name": "中级三道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "去哪儿官方票务雪道表：长250米、宽130米、坡度5-25°（最大换算约46.6%）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 250,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 46.6,
+      "width_m": 130,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=1137860185"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--zhonggaoji-1",
+      "resort_id": "yuyang",
+      "name": "中高级一道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "官方标称'中高级'。去哪儿官方票务雪道表：长780米、宽130米、坡度20-38°（最大换算约78.1%）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 780,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 78.1,
+      "width_m": 130,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=1137860185"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--zhonggaoji-2",
+      "resort_id": "yuyang",
+      "name": "中高级二道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "官方标称'中高级'。去哪儿官方票务雪道表：长780米、宽50米、坡度20-38°（最大换算约78.1%）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 780,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 78.1,
+      "width_m": 50,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=1137860185"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--gaoji-1",
+      "resort_id": "yuyang",
+      "name": "高级一道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "去哪儿官方票务雪道表：长1600米、宽130米、宣称坡度20-38°；百度百科：最长高级道1600米、落差255米。几何核算平均坡度=255/1600≈15.9%（约9°），与cnpp\"平均坡度25°\"及去哪儿20-38°区间矛盾，宣称值疑为营销口径或仅指局部陡段，avg/max坡度置null待实测。高级道上设计有波浪道和猫跳道（百科07-08雪季资料）",
+      "start_point": "青龙山山顶",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1600,
+      "vertical_m": 255,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 130,
+      "connections": [
+        "yuyang--moguls"
+      ],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=1137860185",
+        "https://bkso.baidu.com/item/%E5%8C%97%E4%BA%AC%E6%B8%94%E9%98%B3%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/739728",
+        "https://m.cnpp100.com/shop/17445.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--gaoji-2",
+      "resort_id": "yuyang",
+      "name": "高级二道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "去哪儿官方票务雪道表：长1600米、宽50米、坡度20-38°（最大换算约78.1%）。cnpp：官方宣称平均坡度25°（换算约46.6%）。高级道上设计有波浪道和猫跳道（百科）",
+      "start_point": "青龙山山顶",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1600,
+      "vertical_m": null,
+      "avg_slope_pct": 46.6,
+      "max_slope_pct": 78.1,
+      "width_m": 50,
+      "connections": [
+        "yuyang--moguls"
+      ],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=1137860185",
+        "https://bkso.baidu.com/item/%E5%8C%97%E4%BA%AC%E6%B8%94%E9%98%B3%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/739728",
+        "https://m.cnpp100.com/shop/17445.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--terrain-park",
+      "resort_id": "yuyang",
+      "name": "地形公园",
+      "number": null,
+      "difficulty_official": "terrain_park",
+      "difficulty_note": "去哪儿官方票务雪道表：地形公园长780米、宽130米、坡度20-38°（最大换算约78.1%）。百度百科另载600米滑雪公园及4人追逐赛道；点评称公园有道具地形",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 780,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 78.1,
+      "width_m": 130,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=1137860185",
+        "https://bkso.baidu.com/item/%E5%8C%97%E4%BA%AC%E6%B8%94%E9%98%B3%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/739728",
+        "https://m.dianping.com/ugcdetail/217892647"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--moguls",
+      "resort_id": "yuyang",
+      "name": "波浪道·猫跳道（高级道段）",
+      "number": null,
+      "difficulty_official": "moguls",
+      "difficulty_note": "百度百科：07-08雪季资料称高级道上设计有波浪道和猫跳道。独立长度/坡度未公布",
+      "start_point": "高级道上段",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "yuyang--gaoji-1",
+        "yuyang--gaoji-2"
+      ],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E5%8C%97%E4%BA%AC%E6%B8%94%E9%98%B3%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/739728"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "yuyang--xuequan",
+      "resort_id": "yuyang",
+      "name": "雪圈道",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "百度百科：雪圈道2条、长150米。属娱雪道，此处合并记录",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 150,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E5%8C%97%E4%BA%AC%E6%B8%94%E9%98%B3%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/739728"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--motuo",
+      "resort_id": "yuyang",
+      "name": "雪地摩托车道",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "百度百科：摩托车道1条、长500米。属娱雪道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 500,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E5%8C%97%E4%BA%AC%E6%B8%94%E9%98%B3%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/739728"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--chuji-2",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "初级直道2号",
+      "number": "2号道",
+      "difficulty_official": "beginner",
+      "difficulty_note": "百度百科雪道表：初级直道2号（蓝道），长200米、宽70米、坡度6°（换算约10.5%）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 200,
+      "vertical_m": null,
+      "avg_slope_pct": 10.5,
+      "max_slope_pct": null,
+      "width_m": 70,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "huaibei-lianhuashan--lift-4"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E6%80%80%E5%8C%97%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/1821043"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--chuji-3",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "初级直道3号",
+      "number": "3号道",
+      "difficulty_official": "beginner",
+      "difficulty_note": "百度百科雪道表：初级直道3号（蓝道），长550米、宽40米、坡度9°（换算约15.8%）。百科：A索（670米双人座椅）通达3/4号道",
+      "start_point": "A索上站",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 550,
+      "vertical_m": null,
+      "avg_slope_pct": 15.8,
+      "max_slope_pct": null,
+      "width_m": 40,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "huaibei-lianhuashan--lift-3"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E6%80%80%E5%8C%97%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/1821043"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--chuji-4",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "初级直道4号",
+      "number": "4号道",
+      "difficulty_official": "beginner",
+      "difficulty_note": "百度百科雪道表：初级直道4号（蓝道），长320米、宽40米、坡度11°（换算约19.4%）。百科：A索通达3/4号道",
+      "start_point": "A索上站",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 320,
+      "vertical_m": null,
+      "avg_slope_pct": 19.4,
+      "max_slope_pct": null,
+      "width_m": 40,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "huaibei-lianhuashan--lift-3"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E6%80%80%E5%8C%97%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/1821043"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--zhongji-1",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "中级1号",
+      "number": "1号道",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "百度百科雪道表：中级1号（粉道），长270米、宽40米、坡度15°（换算约26.8%）。最新点评：1号中级在最边上，由1条拖牵服务，常不开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 270,
+      "vertical_m": null,
+      "avg_slope_pct": 26.8,
+      "max_slope_pct": null,
+      "width_m": 40,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "huaibei-lianhuashan--lift-5"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E6%80%80%E5%8C%97%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/1821043",
+        "https://m.dianping.com/ugcdetail/155865035"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--zhongji-5",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "中级5号",
+      "number": "5号道",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "百度百科雪道表：中级5号（粉道），长720米、宽20米、坡度18°（换算约32.5%）。最新点评：5号中级坐魔毯上行",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 720,
+      "vertical_m": null,
+      "avg_slope_pct": 32.5,
+      "max_slope_pct": null,
+      "width_m": 20,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "huaibei-lianhuashan--lift-4"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E6%80%80%E5%8C%97%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/1821043",
+        "https://m.dianping.com/ugcdetail/155865035"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--gaoji-6",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "高级6号",
+      "number": "6号道",
+      "difficulty_official": "advanced",
+      "difficulty_note": "百度百科雪道表：高级6号（黑道），长850米、宽20米、坡度26°（换算约48.8%；cityhui另记平均43.8%，以百科为准）。最新点评：6号一月才开，难度介于中高级之间，朝向长城风景最美",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 850,
+      "vertical_m": null,
+      "avg_slope_pct": 48.8,
+      "max_slope_pct": null,
+      "width_m": 20,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "huaibei-lianhuashan--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E6%80%80%E5%8C%97%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/1821043",
+        "https://m.cityhui.com/shop/17444.html",
+        "https://m.dianping.com/ugcdetail/155865035"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--zhonggaoji-7",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "中高级7号",
+      "number": "7号道",
+      "difficulty_official": "advanced",
+      "difficulty_note": "百度百科雪道表：中高级7号，长820米、宽40米、坡度22°（换算约40.4%）；百科C索（800米）通达7号道。最新点评称7号为高级道（较短）。官方标称'中高级'，归入advanced",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 820,
+      "vertical_m": null,
+      "avg_slope_pct": 40.4,
+      "max_slope_pct": null,
+      "width_m": 40,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "huaibei-lianhuashan--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E6%80%80%E5%8C%97%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/1821043",
+        "https://m.dianping.com/ugcdetail/155865035"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--jiaoxue",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "初学者教学道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "百度百科雪道表：初学者教学道（蓝道），长150米、宽60米、坡度5°（换算约8.7%）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 150,
+      "vertical_m": null,
+      "avg_slope_pct": 8.7,
+      "max_slope_pct": null,
+      "width_m": 60,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "huaibei-lianhuashan--lift-4"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E6%80%80%E5%8C%97%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/1821043"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--zhongji-8",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "中级8号",
+      "number": "8号道",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "最新点评攻略：8/9/10号中级道长900多米、坡度均匀、道宽（未给精确值，长度不录）。雪场现共11条雪道，2条四人缆车达中高级区。夜场开放2条中级道（具体道号未确认）",
+      "start_point": "四人缆车上站（中高级区）",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "huaibei-lianhuashan--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/155865035"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--zhongji-9",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "中级9号",
+      "number": "9号道",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "最新点评攻略：8/9/10号中级道长900多米、坡度均匀、道宽（未给精确值，长度不录）",
+      "start_point": "四人缆车上站（中高级区）",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "huaibei-lianhuashan--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/155865035"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--zhongji-10",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "中级10号",
+      "number": "10号道",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "最新点评攻略：8/9/10号中级道长900多米、坡度均匀、道宽（未给精确值，长度不录）",
+      "start_point": "四人缆车上站（中高级区）",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "huaibei-lianhuashan--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/155865035"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jizhou-international--gaoshan-s",
+      "resort_id": "jizhou-international",
+      "name": "高山S型道",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "maigoo/百度知道：高山S型道（高山弯型道）长1080米、宽40米、坡度0-30°（最大换算约57.7%），乘高空吊椅索道。8264记1200米（2010年新开），以较新的1080米为准。官方难度标称未查到",
+      "start_point": "高空吊椅索道上站",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1080,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 57.7,
+      "width_m": 40,
+      "connections": [],
+      "forks": "S型弯道",
+      "lift_ids": [
+        "jizhou-international--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.maigoo.com/citiao/199611.html",
+        "https://zhidao.baidu.com/question/1316908779464305419.html",
+        "https://www.8264.com/xuechang-1575601"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jizhou-international--gaoji",
+      "resort_id": "jizhou-international",
+      "name": "高级道（高级速滑道）",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "maigoo/百度知道：高级道长800米、宽40米、坡度0-30°（最大换算约57.7%），乘吊椅索道。8264记1000米，以较新的800米为准。搜狗百科（旧）记最大坡度30°。夜场仅周六及节假日开放（搜狗百科），具体开放道号未确认",
+      "start_point": "高空吊椅索道上站",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 800,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 57.7,
+      "width_m": 40,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "jizhou-international--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.maigoo.com/citiao/199611.html",
+        "https://zhidao.baidu.com/question/1316908779464305419.html",
+        "https://www.8264.com/xuechang-1575601",
+        "https://baike.sogou.com/v60977982.htm"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jizhou-international--zhongji",
+      "resort_id": "jizhou-international",
+      "name": "中级道（中级速滑道）",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "maigoo/百度知道：中级道长400米、宽55米、坡度0-10°（最大换算约17.6%），乘魔毯",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 400,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 17.6,
+      "width_m": 55,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "jizhou-international--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.maigoo.com/citiao/199611.html",
+        "https://zhidao.baidu.com/question/1316908779464305419.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jizhou-international--zhongji-s",
+      "resort_id": "jizhou-international",
+      "name": "中级S型雪道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "maigoo/百度知道：中级S型雪道（中级弯型道）长500米、宽55米、坡度0-15°（最大换算约26.8%），配2段魔毯",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 500,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 26.8,
+      "width_m": 55,
+      "connections": [],
+      "forks": "S型弯道",
+      "lift_ids": [
+        "jizhou-international--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.maigoo.com/citiao/199611.html",
+        "https://zhidao.baidu.com/question/1316908779464305419.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jizhou-international--chuji",
+      "resort_id": "jizhou-international",
+      "name": "初级道（初级速滑道）",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "maigoo/百度知道：初级道长260米、宽35米、坡度0-8°（最大换算约14.1%），乘魔毯",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 260,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 14.1,
+      "width_m": 35,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "jizhou-international--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.maigoo.com/citiao/199611.html",
+        "https://zhidao.baidu.com/question/1316908779464305419.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jizhou-international--ertong",
+      "resort_id": "jizhou-international",
+      "name": "儿童初级道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "maigoo/百度知道：儿童初级道长180米、宽25米、坡度0-5°（最大换算约8.7%），乘魔毯。同程：另有冬令营儿童专用道1条",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 180,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 8.7,
+      "width_m": 25,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "jizhou-international--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.maigoo.com/citiao/199611.html",
+        "https://zhidao.baidu.com/question/1316908779464305419.html",
+        "https://m.ly.com/scenery/scenerydetail_28766.html?refid=18024458"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jizhou-international--feidie",
+      "resort_id": "jizhou-international",
+      "name": "雪上飞碟道",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "maigoo/百度知道：雪上飞碟道长100米、宽25米、坡度0-6°（最大换算约10.5%），乘魔毯。属娱雪道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 100,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 10.5,
+      "width_m": 25,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "jizhou-international--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.maigoo.com/citiao/199611.html",
+        "https://zhidao.baidu.com/question/1316908779464305419.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jizhou-international--danban-park",
+      "resort_id": "jizhou-international",
+      "name": "单板公园道",
+      "number": null,
+      "difficulty_official": "terrain_park",
+      "difficulty_note": "maigoo：7条雪道体系中含单板公园道。长度/坡度未公布",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://m.maigoo.com/citiao/199611.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "jizhou-international--huanxing",
+      "resort_id": "jizhou-international",
+      "name": "经典环形道",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "搜狗百科（旧资料）：经典环形道长600米、宽35米、最大坡度12°（换算约21.3%）。较新的maigoo/同程雪道表中未见此道，可能已改建，现状待核实",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 600,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 21.3,
+      "width_m": 35,
+      "connections": [],
+      "forks": "环形道",
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://baike.sogou.com/v7876337.htm"
+      ],
+      "data_quality": "stub"
+    }
+  ],
+  "lifts": [
+    {
+      "id": "nanshan--lift-1",
+      "resort_id": "nanshan",
+      "name": "四人吊椅缆车1（后山线，东侧）",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "nanshan--houshan-gaoji-1",
+        "nanshan--houshan-gaoji-2",
+        "nanshan--jixian-xuegou",
+        "nanshan--bolang"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/309415547",
+        "https://m.bj.bendibao.com/tour/354522.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--lift-2",
+      "resort_id": "nanshan",
+      "name": "四人吊椅缆车2（中线/前山钟楼线）",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "nanshan--gaoji-zhonglou",
+        "nanshan--lao-zhongji",
+        "nanshan--xin-zhongji",
+        "nanshan--mellow-park"
+      ],
+      "manufacturer": null,
+      "year_built": 2014,
+      "sources": [
+        "https://m.mafengwo.cn/gonglve/ziyouxing/15072.html",
+        "https://m.dianping.com/ugcdetail/309415547",
+        "https://bbs.youxiake.com/index.php/mdd/20004.html",
+        "https://www.bilibili.com/video/BV1fN4y1s7Ec"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--lift-3",
+      "resort_id": "nanshan",
+      "name": "四人吊椅缆车3（西区线，最西侧）",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "nanshan--chuji-da-s",
+        "nanshan--xiqu-pinghua"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.bilibili.com/video/BV1fN4y1s7Ec",
+        "https://m.dianping.com/ugcdetail/309415547"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--lift-4",
+      "resort_id": "nanshan",
+      "name": "初级直道大拖牵（2条）",
+      "type": "t_bar",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "nanshan--chujizhidao"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.mafengwo.cn/gonglve/ziyouxing/15072.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--lift-5",
+      "resort_id": "nanshan",
+      "name": "中级猫跳道专属大拖牵",
+      "type": "t_bar",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "nanshan--moguls-zhongji"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.mafengwo.cn/gonglve/ziyouxing/15072.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--lift-6",
+      "resort_id": "nanshan",
+      "name": "地面大小拖牵（共9条，含上述专属拖牵）",
+      "type": "t_bar",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.bj.bendibao.com/tour/354522.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "nanshan--lift-7",
+      "resort_id": "nanshan",
+      "name": "魔毯（共13条）",
+      "type": "magic_carpet",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "nanshan--danban-jiaoxue-1",
+        "nanshan--danban-jiaoxue-2",
+        "nanshan--houshan-chuzhongji"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.bj.bendibao.com/tour/354522.html",
+        "https://m.mafengwo.cn/gonglve/ziyouxing/15072.html",
+        "https://m.dianping.com/ugcdetail/309415547"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jundushan--lift-1",
+      "resort_id": "jundushan",
+      "name": "A索（双人吊椅索道）",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "jundushan--3",
+        "jundushan--7"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41",
+        "https://bkso.baidu.com/item/%E5%86%9B%E9%83%BD%E5%B1%B1%E6%BB%91%E9%9B%AA%E5%9C%BA/2647323"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jundushan--lift-2",
+      "resort_id": "jundushan",
+      "name": "B索（双人吊椅索道）",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "jundushan--4"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41",
+        "https://bkso.baidu.com/item/%E5%86%9B%E9%83%BD%E5%B1%B1%E6%BB%91%E9%9B%AA%E5%9C%BA/2647323"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jundushan--lift-3",
+      "resort_id": "jundushan",
+      "name": "初级区魔毯（4条）",
+      "type": "magic_carpet",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "jundushan--1",
+        "jundushan--2",
+        "jundushan--6"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jundushan--lift-4",
+      "resort_id": "jundushan",
+      "name": "教学区魔毯（1条）",
+      "type": "magic_carpet",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "jundushan--jiaoxue-xipo",
+        "jundushan--jiaoxue-beipo",
+        "jundushan--jiaoxue-dongpo"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jundushan--lift-5",
+      "resort_id": "jundushan",
+      "name": "4号道大拖牵（1条）",
+      "type": "t_bar",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "jundushan--4"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.bjski.com.cn/index.php?a=index&c=Lists&m=home&tid=41"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "jundushan--lift-6",
+      "resort_id": "jundushan",
+      "name": "雪圈道小拖牵（1条）",
+      "type": "t_bar",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "jundushan--xuequan"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E5%86%9B%E9%83%BD%E5%B1%B1%E6%BB%91%E9%9B%AA%E5%9C%BA/2647323"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--lift-1",
+      "resort_id": "yuyang",
+      "name": "四人吊椅缆车（1200米观光缆车）",
+      "type": "fixed_chair",
+      "length_m": 1200,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E5%8C%97%E4%BA%AC%E6%B8%94%E9%98%B3%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/739728",
+        "https://m.dianping.com/ugcdetail/217892647"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--lift-2",
+      "resort_id": "yuyang",
+      "name": "双人吊椅缆车",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E5%8C%97%E4%BA%AC%E6%B8%94%E9%98%B3%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/739728",
+        "https://m.dianping.com/ugcdetail/217892647"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuyang--lift-3",
+      "resort_id": "yuyang",
+      "name": "魔毯（共9条）",
+      "type": "magic_carpet",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E5%8C%97%E4%BA%AC%E6%B8%94%E9%98%B3%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/739728"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--lift-1",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "四人吊椅缆车1（中高级区）",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "huaibei-lianhuashan--zhongji-8",
+        "huaibei-lianhuashan--zhongji-9",
+        "huaibei-lianhuashan--zhongji-10"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/155865035"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--lift-2",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "四人吊椅缆车2（中高级区）",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "huaibei-lianhuashan--gaoji-6",
+        "huaibei-lianhuashan--zhonggaoji-7"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/155865035",
+        "https://bkso.baidu.com/item/%E6%80%80%E5%8C%97%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/1821043"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--lift-3",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "双人吊椅缆车（A索，初级区，兼摆渡）",
+      "type": "fixed_chair",
+      "length_m": 670,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "huaibei-lianhuashan--chuji-3",
+        "huaibei-lianhuashan--chuji-4"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://bkso.baidu.com/item/%E6%80%80%E5%8C%97%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/1821043",
+        "https://m.dianping.com/ugcdetail/155865035"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--lift-4",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "魔毯（共5条）",
+      "type": "magic_carpet",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "huaibei-lianhuashan--chuji-2",
+        "huaibei-lianhuashan--jiaoxue",
+        "huaibei-lianhuashan--zhongji-5"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/155865035"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "huaibei-lianhuashan--lift-5",
+      "resort_id": "huaibei-lianhuashan",
+      "name": "拖牵（1条，1号中级道）",
+      "type": "t_bar",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "huaibei-lianhuashan--zhongji-1"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.dianping.com/ugcdetail/155865035"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jizhou-international--lift-1",
+      "resort_id": "jizhou-international",
+      "name": "高山双人吊椅索道",
+      "type": "fixed_chair",
+      "length_m": 600,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "jizhou-international--gaoshan-s",
+        "jizhou-international--gaoji"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.maigoo.com/citiao/199611.html",
+        "https://baike.sogou.com/v7876337.htm"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jizhou-international--lift-2",
+      "resort_id": "jizhou-international",
+      "name": "魔毯（共7条，含中级S型道2段魔毯）",
+      "type": "magic_carpet",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "jizhou-international--zhongji",
+        "jizhou-international--zhongji-s",
+        "jizhou-international--chuji",
+        "jizhou-international--ertong",
+        "jizhou-international--feidie"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.ly.com/scenery/scenerydetail_28766.html?refid=18024458",
+        "https://m.maigoo.com/citiao/199611.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jizhou-international--lift-3",
+      "resort_id": "jizhou-international",
+      "name": "大小拖牵（150米/100米各1条，旧资料）",
+      "type": "t_bar",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://baike.sogou.com/v7876337.htm"
+      ],
+      "data_quality": "stub"
+    }
+  ]
+}

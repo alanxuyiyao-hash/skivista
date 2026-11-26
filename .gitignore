@@ -1,0 +1,19 @@
+# 依赖与构建产物
+node_modules/
+dist/
+
+# 本机开发证书（私钥绝不能上传）
+.cert/*.pem
+.cert/*.key
+
+# 本地归档：旧版代码、旧模型、UI 草稿等，不进仓库
+_archive/
+
+# docs 下的截图、录屏和大批量交接资料只留在本地，仓库只收文字说明
+docs/*/
+
+# 系统与编辑器
+.DS_Store
+.claude/.cc-writes/
+*.log
+!data/raw/*.log

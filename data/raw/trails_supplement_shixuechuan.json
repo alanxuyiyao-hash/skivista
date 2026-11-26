@@ -1,0 +1,399 @@
+{
+  "trails": [
+    {
+      "id": "shixuechuan--a1",
+      "resort_id": "shixuechuan",
+      "name": "A1-晴空",
+      "number": "A1",
+      "difficulty_official": "beginner",
+      "difficulty_note": "【2026-11核对】官方2026-27参数表初级道1200m/均坡6.6°/最大8°；OSM way/863135788 easy 1179m吻合（均坡6.6°/最大8°）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1200,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "shixuechuan--lift-1",
+        "shixuechuan--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.cn/info.asp?id=234",
+        "https://www.openstreetmap.org/way/863135788"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "shixuechuan--a2",
+      "resort_id": "shixuechuan",
+      "name": "A2-沐风",
+      "number": "A2",
+      "difficulty_official": "beginner",
+      "difficulty_note": "【2026-11核对】官方2026-27参数表初级道230m/均坡8°/最大9.6°；OSM暂无同名way(教学区附近未命名way待核实)（均坡8°/最大9.6°）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 230,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "shixuechuan--lift-1",
+        "shixuechuan--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.cn/info.asp?id=234"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "shixuechuan--a3",
+      "resort_id": "shixuechuan",
+      "name": "A3-星穹",
+      "number": "A3",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "【2026-11核对】官方2026-27参数表中级道270m/均坡10.8°/最大15.6°；2026-27新增名称，OSM暂无同名way（均坡10.8°/最大15.6°）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 270,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "shixuechuan--lift-1",
+        "shixuechuan--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.cn/info.asp?id=234"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "shixuechuan--a4",
+      "resort_id": "shixuechuan",
+      "name": "A4-青川",
+      "number": "A4",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "【2026-11核对】官方2026-27参数表中级道560m/均坡9.6°；OSM旧编号way/863135789名'A2 青川' intermediate 1028m，2026-27官方重新编号为A4，长度以官方为准（均坡9.6°/最大11.3°）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 560,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "shixuechuan--lift-1",
+        "shixuechuan--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.cn/info.asp?id=234",
+        "https://www.openstreetmap.org/way/863135789"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "shixuechuan--a5",
+      "resort_id": "shixuechuan",
+      "name": "A5-流光",
+      "number": "A5",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "【2026-11核对】官方2026-27参数表中级道500m/均坡15.1°/最大16.7°；OSM way/1355950611标advanced(250m)为众包偏高标注，以官方中级为准（均坡15.1°/最大16.7°）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 500,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "shixuechuan--lift-1",
+        "shixuechuan--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.cn/info.asp?id=234",
+        "https://www.openstreetmap.org/way/1355950611"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "shixuechuan--a6",
+      "resort_id": "shixuechuan",
+      "name": "A6-风谷",
+      "number": "A6",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "【2026-11核对】官方2026-27参数表中级道700m/均坡12.4°；OSM旧编号way/1355950610名'A4 风谷'标advanced(351m)，2026-27官方重新编号为A6中级（均坡12.4°/最大15.6°）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 700,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "shixuechuan--lift-1",
+        "shixuechuan--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.cn/info.asp?id=234",
+        "https://www.openstreetmap.org/way/1355950610"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "shixuechuan--a7",
+      "resort_id": "shixuechuan",
+      "name": "A7-飞鸟",
+      "number": "A7",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "【2026-11核对】官方2026-27参数表中级道830m/均坡9.6°；OSM旧编号way/863135790名'A3 飞鸟'标advanced(547m)，2026-27官方重新编号为A7中级（均坡9.6°/最大13.5°）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 830,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "shixuechuan--lift-1",
+        "shixuechuan--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.cn/info.asp?id=234",
+        "https://www.openstreetmap.org/way/863135790"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "shixuechuan--a8",
+      "resort_id": "shixuechuan",
+      "name": "A8-月弦",
+      "number": "A8",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "【2026-11核对】官方2026-27参数表中级道800m/均坡9.6°；OSM way/1355950609名'A6 月弦' intermediate 848m基本吻合(旧编号A6)（均坡9.6°/最大12.4°）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 800,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "shixuechuan--lift-1",
+        "shixuechuan--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.cn/info.asp?id=234",
+        "https://www.openstreetmap.org/way/1355950609"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "shixuechuan--jiaoxue",
+      "resort_id": "shixuechuan",
+      "name": "教学道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "【2026-11核对】OSM way/1355950615 easy 129m，基地教学区，不在官方8条雪道参数表内",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 129,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "shixuechuan--lift-m1",
+        "shixuechuan--lift-m2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.cn/info.asp?id=234",
+        "https://www.openstreetmap.org/way/1355950615"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "shixuechuan--lianxi",
+      "resort_id": "shixuechuan",
+      "name": "练习道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "【2026-11核对】OSM way/1355950614(116m)+way/1566345084(146m) easy，基地练习区，不在官方8条雪道参数表内",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 262,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "shixuechuan--lift-m1",
+        "shixuechuan--lift-m2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.cn/info.asp?id=234",
+        "https://www.openstreetmap.org/way/1355950614",
+        "https://www.openstreetmap.org/way/1566345084"
+      ],
+      "data_quality": "verified"
+    }
+  ],
+  "lifts": [
+    {
+      "id": "shixuechuan--lift-1",
+      "resort_id": "shixuechuan",
+      "name": "1索（吊椅）",
+      "type": "chair_lift",
+      "length_m": 876,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "shixuechuan--a1",
+        "shixuechuan--a4",
+        "shixuechuan--a5",
+        "shixuechuan--a6",
+        "shixuechuan--a7",
+        "shixuechuan--a8"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "difficulty_note": "【2026-11核对】OSM way/863134935 chair_lift 876m，拾雪川主索",
+      "sources": [
+        "https://www.chonglihuaxue.cn/info.asp?id=234",
+        "https://www.openstreetmap.org/way/863134935"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "shixuechuan--lift-2",
+      "resort_id": "shixuechuan",
+      "name": "2索（吊椅）",
+      "type": "chair_lift",
+      "length_m": 980,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "shixuechuan--a1",
+        "shixuechuan--a2",
+        "shixuechuan--a3",
+        "shixuechuan--a4",
+        "shixuechuan--a5",
+        "shixuechuan--a6",
+        "shixuechuan--a7",
+        "shixuechuan--a8"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "difficulty_note": "【2026-11核对】OSM way/1299906244 chair_lift，两缓存快照长度不一(478m/980m)，取980m待核实",
+      "sources": [
+        "https://www.chonglihuaxue.cn/info.asp?id=234",
+        "https://www.openstreetmap.org/way/1299906244"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "shixuechuan--lift-m1",
+      "resort_id": "shixuechuan",
+      "name": "M1魔毯",
+      "type": "magic_carpet",
+      "length_m": 118,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "shixuechuan--jiaoxue",
+        "shixuechuan--lianxi"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "difficulty_note": "【2026-11核对】OSM way/1566344602 magic_carpet 118m，教学区",
+      "sources": [
+        "https://www.chonglihuaxue.cn/info.asp?id=234",
+        "https://www.openstreetmap.org/way/1566344602"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "shixuechuan--lift-m2",
+      "resort_id": "shixuechuan",
+      "name": "M2魔毯",
+      "type": "magic_carpet",
+      "length_m": 125,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "shixuechuan--jiaoxue",
+        "shixuechuan--lianxi"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "difficulty_note": "【2026-11核对】OSM way/1355950612 magic_carpet 125m，教学区",
+      "sources": [
+        "https://www.chonglihuaxue.cn/info.asp?id=234",
+        "https://www.openstreetmap.org/way/1355950612"
+      ],
+      "data_quality": "partial"
+    }
+  ]
+}

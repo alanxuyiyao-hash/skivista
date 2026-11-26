@@ -1,0 +1,1197 @@
+{
+  "count": 119,
+  "generated": "2026-11-18",
+  "note": "OSM(Nominatim/Photon/Overpass)四轮查询未收录，需高德POI或人工补充",
+  "resorts": [
+    {
+      "id": "sijiliuyuan",
+      "name": "淮北四季榴园滑雪场",
+      "province": "安徽省",
+      "city": "淮北市",
+      "district": "烈山区",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "beijing-qiaobo",
+      "name": "北京乔波冰雪世界",
+      "province": "北京市",
+      "city": "北京市",
+      "district": "顺义区",
+      "type": "indoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "huabin",
+      "name": "华彬生态园滑雪场",
+      "province": "北京市",
+      "city": "北京市",
+      "district": "昌平区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong-bayi",
+      "name": "万龙八易滑雪场",
+      "province": "北京市",
+      "city": "北京市",
+      "district": "丰台区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "xuedu",
+      "name": "雪都滑雪场",
+      "province": "北京市",
+      "city": "北京市",
+      "district": "大兴区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "dafengbao",
+      "name": "大风堡滑雪场",
+      "province": "重庆市",
+      "city": "重庆市",
+      "district": "石柱土家族自治县",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "fuzhou-zuohai-guangnian",
+      "name": "左海·光年PARK室内真雪滑雪场（福州）",
+      "province": "福建省",
+      "city": "福州市",
+      "district": "台江区",
+      "type": "indoor",
+      "status": "under_construction",
+      "data_quality": "stub"
+    },
+    {
+      "id": "xiamen-maluanwan",
+      "name": "厦门集美马銮湾室内滑雪场（规划）",
+      "province": "福建省",
+      "city": "厦门市",
+      "district": "集美区",
+      "type": "indoor",
+      "status": "under_construction",
+      "data_quality": "stub"
+    },
+    {
+      "id": "xiamen-snowone",
+      "name": "厦门海上世界·雪亦世界",
+      "province": "福建省",
+      "city": "厦门市",
+      "district": "湖里区",
+      "type": "indoor",
+      "status": "operating",
+      "data_quality": "verified"
+    },
+    {
+      "id": "baiyin-base",
+      "name": "白银国家雪上项目训练基地",
+      "province": "甘肃省",
+      "city": "白银市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "baolongshan-fenghuangling",
+      "name": "抱龙山凤凰岭滑雪场",
+      "province": "甘肃省",
+      "city": "临夏回族自治州",
+      "district": "永靖县",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "qingjuanshan",
+      "name": "天水青鹃山滑雪场",
+      "province": "甘肃省",
+      "city": "天水市",
+      "district": null,
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "wenshushan",
+      "name": "张掖文殊山滑雪场",
+      "province": "甘肃省",
+      "city": "张掖市",
+      "district": "肃南裕固族自治县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "lianzhou",
+      "name": "连州户外高山滑雪场（规划名）",
+      "province": "广东省",
+      "city": "清远市",
+      "district": "连州市",
+      "type": "outdoor",
+      "status": "under_construction",
+      "data_quality": "partial"
+    },
+    {
+      "id": "shenzhen-jinxiu-zhonghua",
+      "name": "锦绣中华室内滑雪场",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "南山区",
+      "type": "indoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "shenzhen-karoo",
+      "name": "卡鲁冰雪世界",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "龙华区",
+      "type": "indoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "liuzhou-sunac",
+      "name": "柳州融创雪世界（规划）",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "district": null,
+      "type": "indoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "qiyuling",
+      "name": "关岭奇遇岭滑雪场",
+      "province": "贵州省",
+      "city": "安顺市",
+      "district": "关岭布依族苗族自治县",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "taiyangping",
+      "name": "太阳坪滑雪场",
+      "province": "贵州省",
+      "city": "遵义市",
+      "district": "播州区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "yunding",
+      "name": "贵阳云顶滑雪场",
+      "province": "贵州省",
+      "city": "贵阳市",
+      "district": "花溪区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "liuliu-tianyuan",
+      "name": "刘伶田园小镇滑雪场",
+      "province": "河北省",
+      "city": "保定市",
+      "district": "徐水区",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "nangaoji",
+      "name": "南高基滑雪场",
+      "province": "河北省",
+      "city": "石家庄市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "qianxi-fenghuangshan",
+      "name": "迁西凤凰山滑雪场",
+      "province": "河北省",
+      "city": "唐山市",
+      "district": "迁西县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "qinhuang-gudao",
+      "name": "秦皇古道滑雪场",
+      "province": "河北省",
+      "city": "石家庄市",
+      "district": "井陉县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "shuangyanshan",
+      "name": "双龑山滑雪场",
+      "province": "河北省",
+      "city": "保定市",
+      "district": "阜平县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "tiannv-xiaozhen",
+      "name": "天女小镇冰雪运动山谷",
+      "province": "河北省",
+      "city": "秦皇岛市",
+      "district": "海港区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "dahongzhai",
+      "name": "许昌大鸿寨滑雪场",
+      "province": "河南省",
+      "city": "许昌市",
+      "district": "禹州市",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "dangyangyu",
+      "name": "焦作当阳峪滑雪场",
+      "province": "河南省",
+      "city": "焦作市",
+      "district": "修武县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "linkou-feiyan",
+      "name": "林口飞燕山庄滑雪场",
+      "province": "黑龙江省",
+      "city": "牡丹江市",
+      "district": "林口县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "mingren",
+      "name": "伊春名人滑雪场",
+      "province": "黑龙江省",
+      "city": "伊春市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "shihoushan",
+      "name": "石猴山滑雪场",
+      "province": "黑龙江省",
+      "city": "伊春市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "touyizhuang",
+      "name": "头一庄滑雪场",
+      "province": "黑龙江省",
+      "city": "哈尔滨市",
+      "district": "延寿县",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "wangyunfeng",
+      "name": "鹤岗望云峰滑雪场",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "wofoshan",
+      "name": "佳木斯市卧佛山滑雪场",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "xinhongji",
+      "name": "鑫红骥滑雪场",
+      "province": "黑龙江省",
+      "city": "大庆市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "xuanyangling",
+      "name": "悬羊岭滑雪场",
+      "province": "黑龙江省",
+      "city": "哈尔滨市",
+      "district": "通河县",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "yabuli-xuedu",
+      "name": "亚布力雪都滑雪场",
+      "province": "黑龙江省",
+      "city": "哈尔滨市",
+      "district": "尚志市",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "yilan-danqinghu",
+      "name": "依兰丹青湖综合冰雪乐园",
+      "province": "黑龙江省",
+      "city": "哈尔滨市",
+      "district": "依兰县",
+      "type": "outdoor",
+      "status": "under_construction",
+      "data_quality": "stub"
+    },
+    {
+      "id": "yingshanhong",
+      "name": "大兴安岭映山红滑雪场",
+      "province": "黑龙江省",
+      "city": "大兴安岭地区",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "yinhushan",
+      "name": "大庆银湖山滑雪场",
+      "province": "黑龙江省",
+      "city": "大庆市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "yuquan-dongao",
+      "name": "哈尔滨市阿城区玉泉东澳滑雪场",
+      "province": "黑龙江省",
+      "city": "哈尔滨市",
+      "district": "阿城区",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "yuquan-luminggu",
+      "name": "玉泉国际狩猎场鹿鸣谷滑雪场",
+      "province": "黑龙江省",
+      "city": "哈尔滨市",
+      "district": "阿城区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "yuquan-shuangxue",
+      "name": "玉泉霜雪滑雪场",
+      "province": "黑龙江省",
+      "city": "哈尔滨市",
+      "district": "阿城区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "yuquan-xingwang",
+      "name": "玉泉兴旺滑雪场",
+      "province": "黑龙江省",
+      "city": "哈尔滨市",
+      "district": "阿城区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "yuquan-yufeng",
+      "name": "哈尔滨玉泉玉峰滑雪场",
+      "province": "黑龙江省",
+      "city": "哈尔滨市",
+      "district": "阿城区",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "sanjiaoshan",
+      "name": "浠水三角山滑雪场",
+      "province": "湖北省",
+      "city": "黄冈市",
+      "district": "浠水县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "shennongjia-longjiangping",
+      "name": "神农架龙降坪国际滑雪场",
+      "province": "湖北省",
+      "city": "神农架林区市",
+      "district": null,
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "xianning-jihua",
+      "name": "际华冰雪·香城滑雪馆",
+      "province": "湖北省",
+      "city": "咸宁市",
+      "district": "咸安区",
+      "type": "indoor",
+      "status": "operating",
+      "data_quality": "verified"
+    },
+    {
+      "id": "liuyang-ruixiang",
+      "name": "浏阳瑞翔冰雪世界",
+      "province": "湖南省",
+      "city": "长沙市",
+      "district": "浏阳市",
+      "type": "indoor",
+      "status": "operating",
+      "data_quality": "verified"
+    },
+    {
+      "id": "qixingshan",
+      "name": "张家界七星山滑雪场",
+      "province": "湖南省",
+      "city": "张家界市",
+      "district": "永定区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "ziquejie",
+      "name": "紫鹊界野外滑雪场",
+      "province": "湖南省",
+      "city": "娄底市",
+      "district": "新化县",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "lujiaocun",
+      "name": "鹿角村滑雪场",
+      "province": "吉林省",
+      "city": "延边朝鲜族自治州",
+      "district": "安图县",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "mantianxing",
+      "name": "延边满天星滑雪场",
+      "province": "吉林省",
+      "city": "延边朝鲜族自治州",
+      "district": "汪清县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "qilinshan",
+      "name": "麒麟山滑雪场",
+      "province": "吉林省",
+      "city": "吉林市",
+      "district": "永吉县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "partial"
+    },
+    {
+      "id": "xianfeng",
+      "name": "仙峰滑雪场",
+      "province": "吉林省",
+      "city": "延边朝鲜族自治州",
+      "district": "和龙市",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "xuexiang-yanbian",
+      "name": "雪乡滑雪场",
+      "province": "吉林省",
+      "city": "延边朝鲜族自治州",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "dajingshan",
+      "name": "徐州大景山滑雪场",
+      "province": "江苏省",
+      "city": "徐州",
+      "district": "贾汪区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "dugongshan",
+      "name": "徐州督公山滑雪乐园",
+      "province": "江苏省",
+      "city": "徐州",
+      "district": "贾汪区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "huxi-donghai",
+      "name": "东海湖西温泉滑雪场",
+      "province": "江苏省",
+      "city": "连云港市",
+      "district": "东海县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "shuimo-danian",
+      "name": "南京水墨大埝滑雪场",
+      "province": "江苏省",
+      "city": "南京市",
+      "district": "浦口区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "ganzhou-taidi",
+      "name": "赣州泰迪寰球冰雪世界",
+      "province": "江西省",
+      "city": "赣州市",
+      "district": null,
+      "type": "indoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "qixingling",
+      "name": "铜鼓七星岭国际滑雪场",
+      "province": "江西省",
+      "city": "宜春市",
+      "district": "铜鼓县",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "dalian-xuesiji",
+      "name": "大连雪四季滑雪训练场",
+      "province": "辽宁省",
+      "city": "大连市",
+      "district": null,
+      "type": "indoor",
+      "status": "closed_permanently",
+      "data_quality": "partial"
+    },
+    {
+      "id": "hongxigu",
+      "name": "营口盖州思拉堡虹溪谷滑雪场",
+      "province": "辽宁省",
+      "city": "营口市",
+      "district": "盖州市",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "lvyuan-xiaomaju",
+      "name": "铁岭绿园小马驹滑雪场",
+      "province": "辽宁省",
+      "city": "铁岭市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "shenyang-longzhimeng",
+      "name": "沈阳龙之梦冰雪世界",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "district": "大东区",
+      "type": "indoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "dahewan",
+      "name": "日光草原大河湾滑雪场",
+      "province": "内蒙古自治区",
+      "city": "乌兰察布市",
+      "district": "集宁区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "hailar-dongshan",
+      "name": "海拉尔东山滑雪场",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "district": "海拉尔区",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "jiuchenggong",
+      "name": "九城宫滑雪场",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "district": "东胜区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "kunlun",
+      "name": "包头昆仑国际滑雪场",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "district": "昆都仑区",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "partial"
+    },
+    {
+      "id": "ouxiang-jiujiu",
+      "name": "通辽欧翔玖玖滑雪场",
+      "province": "内蒙古自治区",
+      "city": "通辽市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "helanshan-yanhua",
+      "name": "贺兰山岩画滑雪场",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": null,
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "mingcuihu",
+      "name": "银川鸣翠湖四季滑雪场",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "district": "兴庆区",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "yahao",
+      "name": "娅豪国际滑雪场",
+      "province": "宁夏回族自治区",
+      "city": "固原市",
+      "district": "泾源县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "qili-huahai",
+      "name": "民和七里花海滑雪场",
+      "province": "青海省",
+      "city": "海东市",
+      "district": "民和回族土族自治县",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "zhaobishan",
+      "name": "门源照壁山滑雪场",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "district": "门源回族自治县",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "dixia-hualang",
+      "name": "沂水地下画廊滑雪场",
+      "province": "山东省",
+      "city": "临沂市",
+      "district": "沂水县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "fulaiqing",
+      "name": "浮来青四季滑雪场",
+      "province": "山东省",
+      "city": "日照市",
+      "district": "莒县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "jinan-zhangqiu",
+      "name": "济南章丘室内滑雪场（规划）",
+      "province": "山东省",
+      "city": "济南市",
+      "district": "章丘区",
+      "type": "indoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "tiantai-jimo",
+      "name": "即墨天泰假日温泉滑雪场",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "即墨区",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "yuejishan",
+      "name": "月季山滑雪场",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "黄岛区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "baimasi",
+      "name": "新世纪白马寺滑雪场",
+      "province": "山西省",
+      "city": "晋城市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "caiwei",
+      "name": "采薇庄园四季滑雪场",
+      "province": "山西省",
+      "city": "太原市",
+      "district": "杏花岭区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "caoxihe",
+      "name": "曹溪河滑雪场",
+      "province": "山西省",
+      "city": "吕梁市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "delan",
+      "name": "德兰滑雪场",
+      "province": "山西省",
+      "city": "运城市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "dongyishan",
+      "name": "东壹山亚布洛尼滑雪场",
+      "province": "山西省",
+      "city": "长治市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "fengqi",
+      "name": "凤麒滑雪场",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "榆次区",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "hongyaxia",
+      "name": "红崖峡谷滑雪场",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "灵石县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "jiurun",
+      "name": "九润滑雪场",
+      "province": "山西省",
+      "city": "太原市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "wolongshan-datong",
+      "name": "大同卧龙山滑雪场",
+      "province": "山西省",
+      "city": "大同市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "wulong",
+      "name": "五龙滑雪场",
+      "province": "山西省",
+      "city": "晋中市",
+      "district": "榆次区",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "xiaoshizi",
+      "name": "小石子景区滑雪场",
+      "province": "山西省",
+      "city": "大同市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "longquan",
+      "name": "龙泉国际滑雪场",
+      "province": "陕西省",
+      "city": "咸阳市",
+      "district": null,
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "qinling-siji",
+      "name": "秦岭四季滑雪场",
+      "province": "陕西省",
+      "city": "安康市",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "xian-jihua",
+      "name": "际华冰雪·西安冰雪中心",
+      "province": "陕西省",
+      "city": "西安市",
+      "district": "西咸新区秦汉新城",
+      "type": "indoor",
+      "status": "operating",
+      "data_quality": "verified"
+    },
+    {
+      "id": "ziboshan",
+      "name": "紫柏山国际滑雪场",
+      "province": "陕西省",
+      "city": "汉中市",
+      "district": "留坝县",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "shanghai-yinqixing",
+      "name": "银七星室内滑雪场",
+      "province": "上海市",
+      "city": "上海市",
+      "district": "闵行区",
+      "type": "indoor",
+      "status": "closed_permanently",
+      "data_quality": "verified"
+    },
+    {
+      "id": "qiongqia",
+      "name": "穹恰冰雪大世界",
+      "province": "四川省",
+      "city": "阿坝藏族羌族自治州",
+      "district": "九寨沟县",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "shenmulei",
+      "name": "神木垒滑雪场",
+      "province": "四川省",
+      "city": "雅安市",
+      "district": "宝兴县",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "yueba",
+      "name": "月坝滑雪场",
+      "province": "四川省",
+      "city": "广元市",
+      "district": "利州区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "riduo",
+      "name": "日多滑雪场",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "district": "墨竹工卡县",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "dushanzi-bingfeng",
+      "name": "独山子冰峰滑雪场",
+      "province": "新疆维吾尔自治区",
+      "city": "克拉玛依市",
+      "district": "独山子区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "fuhai-mogui",
+      "name": "福海海上魔鬼城滑雪场",
+      "province": "新疆维吾尔自治区",
+      "city": "阿勒泰地区",
+      "district": "福海县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "hongshulin",
+      "name": "新疆红树林国际滑雪度假区",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "huocheng-fushoushan",
+      "name": "霍城福寿山滑雪场",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "霍城县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "kalajun",
+      "name": "喀拉峻滑雪场",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": "特克斯县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "karamay-longshan",
+      "name": "克拉玛依龙山滑雪场",
+      "province": "新疆维吾尔自治区",
+      "city": "克拉玛依市",
+      "district": "克拉玛依区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "sayram-lake",
+      "name": "赛里木湖国际滑雪度假区",
+      "province": "新疆维吾尔自治区",
+      "city": "博尔塔拉蒙古自治州",
+      "district": "博乐市",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "weisite",
+      "name": "维斯特滑雪场",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "district": "水磨沟区",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "wenquan-cross",
+      "name": "温泉越野滑雪场",
+      "province": "新疆维吾尔自治区",
+      "city": "博尔塔拉蒙古自治州",
+      "district": "温泉县",
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "wuqia-yunfeng",
+      "name": "乌恰县云峰滑雪场",
+      "province": "新疆维吾尔自治区",
+      "city": "克孜勒苏柯尔克孜自治州",
+      "district": "乌恰县",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "stub"
+    },
+    {
+      "id": "yiligedai",
+      "name": "伊力格代滑雪场",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "district": null,
+      "type": "outdoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "qixingxue",
+      "name": "香格里拉七星雪滑雪场",
+      "province": "云南省",
+      "city": "迪庆藏族自治州",
+      "district": "香格里拉市",
+      "type": "outdoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "hangzhou-xuejixing",
+      "name": "雪极星城市滑雪中心",
+      "province": "浙江省",
+      "city": "杭州市",
+      "district": "临平区",
+      "type": "indoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "huzhou-longzhimeng",
+      "name": "太湖龙之梦冰雪世界",
+      "province": "浙江省",
+      "city": "湖州市",
+      "district": "长兴县",
+      "type": "indoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "lishui-nanminghu",
+      "name": "丽水莲都南明湖冰雪大世界",
+      "province": "浙江省",
+      "city": "丽水市",
+      "district": "莲都区",
+      "type": "indoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "taizhou-tiantaishan",
+      "name": "绿城天台山雪乐园",
+      "province": "浙江省",
+      "city": "台州市",
+      "district": "天台县",
+      "type": "indoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    },
+    {
+      "id": "wenzhou-qite",
+      "name": "温州鹿城奇特冰雪乐园",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": "鹿城区",
+      "type": "indoor",
+      "status": "operating",
+      "data_quality": "partial"
+    },
+    {
+      "id": "wenzhou-zhongti",
+      "name": "温州中体冰雪城",
+      "province": "浙江省",
+      "city": "温州市",
+      "district": null,
+      "type": "indoor",
+      "status": "unknown",
+      "data_quality": "stub"
+    }
+  ]
+}

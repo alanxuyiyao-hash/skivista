@@ -1,0 +1,2866 @@
+{
+  "resorts": [
+    {
+      "id": "dabieshan",
+      "location": {
+        "lat": 30.985793,
+        "lng": 116.406654,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/9408983732, query=\"安徽大别山滑雪乐园\")"
+      }
+    },
+    {
+      "id": "tianzhushan",
+      "location": {
+        "lat": 30.776502,
+        "lng": 116.429011,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1150933778, query=\"天柱山滑雪胜地\")"
+      }
+    },
+    {
+      "id": "jinfoshan",
+      "location": {
+        "lat": 29.034432,
+        "lng": 107.192686,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/3929901978, query=\"重庆市 金佛山\")"
+      }
+    },
+    {
+      "id": "maocaoba",
+      "location": {
+        "lat": 30.723011,
+        "lng": 109.58266,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359293503, query=\"茅草坝滑雪场\")"
+      }
+    },
+    {
+      "id": "nantianhu",
+      "location": {
+        "lat": 29.700592,
+        "lng": 107.920456,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/21534567, query=\"重庆市 南天湖\")"
+      }
+    },
+    {
+      "id": "xiannvshan",
+      "location": {
+        "lat": 29.474048,
+        "lng": 107.718765,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359291274, query=\"仙女山滑雪场\")"
+      }
+    },
+    {
+      "id": "yunyang-longgang",
+      "location": {
+        "lat": 30.598482,
+        "lng": 108.921641,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359298848, query=\"云阳龙缸滑雪场\")"
+      }
+    },
+    {
+      "id": "daqingshan",
+      "location": {
+        "lat": 36.123871,
+        "lng": 103.722289,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/6530455537, query=\"兰州市 兰州安宁大青山\")"
+      }
+    },
+    {
+      "id": "qilianshan",
+      "location": {
+        "lat": 38.361997,
+        "lng": 99.869165,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/2036588867, query=\"张掖市 张掖祁连山\")"
+      }
+    },
+    {
+      "id": "songmingyan",
+      "location": {
+        "lat": 35.261985,
+        "lng": 103.402399,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/695951178, query=\"松鸣岩国际滑雪场\")"
+      }
+    },
+    {
+      "id": "wushaoling",
+      "location": {
+        "lat": 37.173733,
+        "lng": 102.851158,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/6926956938, query=\"天祝乌鞘岭国际滑雪场\")"
+      }
+    },
+    {
+      "id": "xinglongshan",
+      "location": {
+        "lat": 35.815836,
+        "lng": 104.079544,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/407720449, query=\"兰州兴隆山滑雪场\")"
+      }
+    },
+    {
+      "id": "guangzhou-hotsnow",
+      "location": {
+        "lat": 23.429757,
+        "lng": 113.226376,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/11612375, query=\"广州热雪奇迹\")"
+      }
+    },
+    {
+      "id": "shenzhen-alps",
+      "location": {
+        "lat": 22.537365,
+        "lng": 113.967812,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/264350257, query=\"深圳市 阿尔卑斯冰雪世界\")"
+      }
+    },
+    {
+      "id": "shenzhen-qianhai-huafa",
+      "location": {
+        "lat": 22.715773,
+        "lng": 113.766717,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/669623937, query=\"深圳前海华发冰雪世界\")"
+      }
+    },
+    {
+      "id": "nanning-wanda-milun",
+      "location": {
+        "lat": 22.770908,
+        "lng": 108.427476,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1574164019, query=\"南宁万达米伦滑雪场\")"
+      }
+    },
+    {
+      "id": "tianhu",
+      "location": {
+        "lat": 26.142556,
+        "lng": 110.900742,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/9409016224, query=\"桂林全州天湖滑雪场\")"
+      }
+    },
+    {
+      "id": "wuzhou-xuelifang",
+      "location": {
+        "lat": 23.393369,
+        "lng": 111.24106,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1307038265, query=\"梧州市 梧州雪立方\")"
+      }
+    },
+    {
+      "id": "daloushan",
+      "location": {
+        "lat": 27.999044,
+        "lng": 106.796517,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/11252336194, query=\"遵义市 大娄山\")"
+      }
+    },
+    {
+      "id": "wumeng",
+      "location": {
+        "lat": 26.157507,
+        "lng": 104.611373,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1550194311, query=\"乌蒙滑雪场\")"
+      }
+    },
+    {
+      "id": "foshan-yongnian",
+      "location": {
+        "lat": 36.72332,
+        "lng": 114.361767,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358334353, query=\"邯郸市 永年佛山滑雪场\")"
+      }
+    },
+    {
+      "id": "jinshanling",
+      "location": {
+        "lat": 40.684739,
+        "lng": 117.236751,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/380495799, query=\"承德市 金山岭\")"
+      }
+    },
+    {
+      "id": "langyashan",
+      "location": {
+        "lat": 39.126991,
+        "lng": 115.25455,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1354178741, query=\"狼牙山滑雪场\")"
+      }
+    },
+    {
+      "id": "qingliangshan-jingxing",
+      "location": {
+        "lat": 38.069744,
+        "lng": 114.014283,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358326145, query=\"清凉山滑雪场\")"
+      }
+    },
+    {
+      "id": "qishan",
+      "location": {
+        "lat": 39.323881,
+        "lng": 114.675873,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1347762380, query=\"保定市 涞源七山滑雪场\")"
+      }
+    },
+    {
+      "id": "saibei",
+      "location": {
+        "lat": 40.84107,
+        "lng": 115.362551,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/533580381, query=\"塞北滑雪场\")"
+      }
+    },
+    {
+      "id": "taipinghe",
+      "location": {
+        "lat": 38.087984,
+        "lng": 114.35153,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/261718622, query=\"石家庄市 太平河\")"
+      }
+    },
+    {
+      "id": "wandashan",
+      "location": {
+        "lat": 39.669124,
+        "lng": 118.205163,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/5059428939, query=\"唐山市 弯道山\")"
+      }
+    },
+    {
+      "id": "xibu-changqing",
+      "location": {
+        "lat": 38.028664,
+        "lng": 114.29153,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358331058, query=\"西部长青滑雪场\")"
+      }
+    },
+    {
+      "id": "yanshan",
+      "location": {
+        "lat": 39.701462,
+        "lng": 118.759943,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/525487847, query=\"唐山市 滦州研山\")"
+      }
+    },
+    {
+      "id": "yuanbaoshan",
+      "location": {
+        "lat": 40.977077,
+        "lng": 117.862321,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358328910, query=\"承德元宝山滑雪场\")"
+      }
+    },
+    {
+      "id": "ziyunshan",
+      "location": {
+        "lat": 40.022527,
+        "lng": 119.594733,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1202227601, query=\"紫云山滑雪场\")"
+      }
+    },
+    {
+      "id": "baiyunshan-songxian",
+      "location": {
+        "lat": 33.683709,
+        "lng": 111.82986,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/11350793660, query=\"洛阳市 洛阳白云山\")"
+      }
+    },
+    {
+      "id": "funiushan",
+      "location": {
+        "lat": 33.738584,
+        "lng": 111.474825,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1354190073, query=\"洛阳市 伏牛山滑雪场\")"
+      }
+    },
+    {
+      "id": "ganshan",
+      "location": {
+        "lat": 34.765867,
+        "lng": 111.147605,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/481492340, query=\"三门峡市 三门峡甘山\")"
+      }
+    },
+    {
+      "id": "laojieling",
+      "location": {
+        "lat": 33.626976,
+        "lng": 111.682871,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358524193, query=\"南阳老界岭滑雪场\")"
+      }
+    },
+    {
+      "id": "qifengshan",
+      "location": {
+        "lat": 33.397804,
+        "lng": 112.976949,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/6774584852, query=\"南阳市 七峰山\")"
+      }
+    },
+    {
+      "id": "taihangshan-linzhou",
+      "location": {
+        "lat": 36.272138,
+        "lng": 113.732314,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/258566245, query=\"安阳市 林州太行山\")"
+      }
+    },
+    {
+      "id": "taohuayu",
+      "location": {
+        "lat": 34.95251,
+        "lng": 113.482812,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1374661233, query=\"郑州桃花峪滑雪场\")"
+      }
+    },
+    {
+      "id": "tianlongchi",
+      "location": {
+        "lat": 33.74752,
+        "lng": 112.306761,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358522784, query=\"平顶山市 天龙池滑雪场\")"
+      }
+    },
+    {
+      "id": "wangwushan",
+      "location": {
+        "lat": 35.160362,
+        "lng": 112.311733,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358524197, query=\"济源王屋山滑雪场\")"
+      }
+    },
+    {
+      "id": "wanxianshan",
+      "location": {
+        "lat": 35.729475,
+        "lng": 113.724191,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/3807158211, query=\"新乡市 新乡万仙山\")"
+      }
+    },
+    {
+      "id": "yuanrenshan",
+      "location": {
+        "lat": 33.693864,
+        "lng": 112.296586,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358348292, query=\"南阳市 猿人山\")"
+      }
+    },
+    {
+      "id": "aoqiwan",
+      "location": {
+        "lat": 46.751936,
+        "lng": 130.121433,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1309021724, query=\"佳木斯市 敖其湾\")"
+      }
+    },
+    {
+      "id": "bingxue-dashijie",
+      "location": {
+        "lat": 45.775338,
+        "lng": 126.556423,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/350536247, query=\"哈尔滨市 哈尔滨冰雪大世界\")"
+      }
+    },
+    {
+      "id": "guangdian",
+      "location": {
+        "lat": 45.697967,
+        "lng": 126.588547,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1204720733, query=\"哈尔滨市 广电\")"
+      }
+    },
+    {
+      "id": "honghegu",
+      "location": {
+        "lat": 50.292208,
+        "lng": 127.329228,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/13323622901, query=\"黑河市 红河谷\")"
+      }
+    },
+    {
+      "id": "huaguoshan",
+      "location": {
+        "lat": 45.390431,
+        "lng": 127.120364,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/5848992471, query=\"哈尔滨市 花果山\")"
+      }
+    },
+    {
+      "id": "jihua-changshoushan",
+      "location": {
+        "lat": 45.617544,
+        "lng": 127.248625,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1007213246, query=\"吉华长寿山滑雪场\")"
+      }
+    },
+    {
+      "id": "jixi-dongzhiwuyuan",
+      "location": {
+        "lat": 45.301204,
+        "lng": 130.893091,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/551168940, query=\"鸡西市 鸡西动植物园\")"
+      }
+    },
+    {
+      "id": "linkou",
+      "location": {
+        "lat": 45.442777,
+        "lng": 130.090471,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/2756893, query=\"牡丹江市 牡丹江林口\")"
+      }
+    },
+    {
+      "id": "maoershan",
+      "location": {
+        "lat": 45.250346,
+        "lng": 127.447039,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1007205572, query=\"帽儿山滑雪场\")"
+      }
+    },
+    {
+      "id": "meihuashan",
+      "location": {
+        "lat": 47.695974,
+        "lng": 128.877834,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/6389108771, query=\"伊春市 伊春梅花山\")"
+      }
+    },
+    {
+      "id": "mingdu",
+      "location": {
+        "lat": 45.832069,
+        "lng": 126.613435,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/221584066, query=\"哈尔滨市 哈尔滨名都\")"
+      }
+    },
+    {
+      "id": "mudanfeng",
+      "location": {
+        "lat": 44.46051,
+        "lng": 129.741645,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1355956627, query=\"牡丹江牡丹峰滑雪场\")"
+      }
+    },
+    {
+      "id": "pingshan-shenlu",
+      "location": {
+        "lat": 45.307096,
+        "lng": 127.361493,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1356118490, query=\"平山神鹿滑雪场\")"
+      }
+    },
+    {
+      "id": "shangjing-guoji",
+      "location": {
+        "lat": 45.422776,
+        "lng": 127.076135,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/12274411228, query=\"上京国际滑雪场\")"
+      }
+    },
+    {
+      "id": "shengjie-yaolanshan",
+      "location": {
+        "lat": 46.309099,
+        "lng": 132.00462,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/13372378601, query=\"圣洁摇篮山滑雪旅游度假地\")"
+      }
+    },
+    {
+      "id": "shoushan",
+      "location": {
+        "lat": 46.70152,
+        "lng": 124.44432,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/6176274682, query=\"大庆市 大庆寿山\")"
+      }
+    },
+    {
+      "id": "suifenhe-senlin",
+      "location": {
+        "lat": 44.373754,
+        "lng": 130.975459,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/11448692370, query=\"牡丹江市 绥芬河森林公园滑雪场\")"
+      }
+    },
+    {
+      "id": "sunwu-yilong",
+      "location": {
+        "lat": 49.411227,
+        "lng": 127.334476,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/13535647101, query=\"黑河市 孙吴亿龙\")"
+      }
+    },
+    {
+      "id": "taoshan",
+      "location": {
+        "lat": 46.922814,
+        "lng": 128.173505,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/9137876527, query=\"伊春市 伊春铁力桃山\")"
+      }
+    },
+    {
+      "id": "tianhengshan",
+      "location": {
+        "lat": 45.791237,
+        "lng": 126.789988,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/11245570675, query=\"哈尔滨市 天恒山\")"
+      }
+    },
+    {
+      "id": "weihushan-hengdao",
+      "location": {
+        "lat": 44.769979,
+        "lng": 129.117405,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1355956643, query=\"牡丹江市 横道滑雪场\")"
+      }
+    },
+    {
+      "id": "woniuhu",
+      "location": {
+        "lat": 50.311726,
+        "lng": 127.326647,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/12981834701, query=\"黑河市 黑河卧牛湖\")"
+      }
+    },
+    {
+      "id": "xianglushan",
+      "location": {
+        "lat": 45.562771,
+        "lng": 127.538015,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/6722866613, query=\"哈尔滨市 香炉山\")"
+      }
+    },
+    {
+      "id": "xin-yabuli",
+      "location": {
+        "lat": 44.918621,
+        "lng": 128.566694,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/2897094264, query=\"哈尔滨市 黑龙江新亚布力\")"
+      }
+    },
+    {
+      "id": "xudong",
+      "location": {
+        "lat": 45.702804,
+        "lng": 126.658184,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/568726427, query=\"哈尔滨市 旭东\")"
+      }
+    },
+    {
+      "id": "yabuli-xintiwei",
+      "location": {
+        "lat": 44.769447,
+        "lng": 128.453063,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/12247706926, query=\"亚布力新体委滑雪场\")"
+      }
+    },
+    {
+      "id": "yabuli-yawangsi",
+      "location": {
+        "lat": 44.775708,
+        "lng": 128.465665,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1574128376, query=\"哈尔滨市 亚布力雅旺斯\")"
+      }
+    },
+    {
+      "id": "yueliangwan",
+      "location": {
+        "lat": 45.768313,
+        "lng": 126.546336,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/515024853, query=\"哈尔滨市 哈尔滨月亮湾\")"
+      }
+    },
+    {
+      "id": "zhongguo-xuegu",
+      "location": {
+        "lat": 44.384838,
+        "lng": 128.137377,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1034208497, query=\"中国雪谷\")"
+      }
+    },
+    {
+      "id": "bailihuang",
+      "location": {
+        "lat": 30.950801,
+        "lng": 111.51334,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1533348512, query=\"宜昌市 宜昌百里荒\")"
+      }
+    },
+    {
+      "id": "chunmuying",
+      "location": {
+        "lat": 30.056064,
+        "lng": 109.824183,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/3879301590, query=\"恩施州 恩施椿木营\")"
+      }
+    },
+    {
+      "id": "honghuajian",
+      "location": {
+        "lat": 31.061398,
+        "lng": 115.705111,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359304756, query=\"罗田红花尖滑雪场\")"
+      }
+    },
+    {
+      "id": "jiugongshan",
+      "location": {
+        "lat": 29.396248,
+        "lng": 114.659302,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1156579688, query=\"咸宁市 九宫山滑雪场\")"
+      }
+    },
+    {
+      "id": "lvcongp",
+      "location": {
+        "lat": 30.808898,
+        "lng": 110.24135,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1355944517, query=\"恩施绿葱坡滑雪场\")"
+      }
+    },
+    {
+      "id": "meihuazhai",
+      "location": {
+        "lat": 31.965528,
+        "lng": 111.220334,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359304326, query=\"襄阳梅花寨云海滑雪场\")"
+      }
+    },
+    {
+      "id": "nanwudang",
+      "location": {
+        "lat": 31.094879,
+        "lng": 115.79088,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359301138, query=\"大别山南武当滑雪场\")"
+      }
+    },
+    {
+      "id": "shennongjia-international",
+      "location": {
+        "lat": 31.552517,
+        "lng": 110.381454,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1312747745, query=\"神农架国际滑雪场\")"
+      }
+    },
+    {
+      "id": "taohuachong",
+      "location": {
+        "lat": 30.965821,
+        "lng": 116.053916,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359300436, query=\"英山桃花冲滑雪世界\")"
+      }
+    },
+    {
+      "id": "wudang-international",
+      "location": {
+        "lat": 32.380702,
+        "lng": 110.686422,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359301594, query=\"武当国际滑雪场\")"
+      }
+    },
+    {
+      "id": "wufeng-international",
+      "location": {
+        "lat": 30.135969,
+        "lng": 110.499257,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1118191446, query=\"五峰国际滑雪场\")"
+      }
+    },
+    {
+      "id": "wuhan-chengjian-hotsnow",
+      "location": {
+        "lat": 30.888139,
+        "lng": 114.397112,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1535144657, query=\"武汉市 甘露山国际滑雪场\")"
+      }
+    },
+    {
+      "id": "changsha-sanzhixiong",
+      "location": {
+        "lat": 28.045083,
+        "lng": 113.000104,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/688494413, query=\"三只熊冰雪王国\")"
+      }
+    },
+    {
+      "id": "changsha-xiangjiang",
+      "location": {
+        "lat": 28.090278,
+        "lng": 112.912292,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1032008675, query=\"长沙市 欢乐雪域\")"
+      }
+    },
+    {
+      "id": "daweishan",
+      "location": {
+        "lat": 28.422359,
+        "lng": 114.124359,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359569904, query=\"浏阳大围山滑雪场\")"
+      }
+    },
+    {
+      "id": "beidahu",
+      "location": {
+        "lat": 43.410618,
+        "lng": 126.602243,
+        "system": "WGS84",
+        "source": "OpenStreetMap piste geometry centroid (data/raw/osm_geometry/beidahu.json, 2026-11 refetch); 原nominatim relation/17015916误匹配北大湖镇行政中心，偏差约12km，已修正"
+      }
+    },
+    {
+      "id": "beishan-siji",
+      "location": {
+        "lat": 43.836962,
+        "lng": 126.519919,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1313927153, query=\"吉林市 北山四季越野\")"
+      }
+    },
+    {
+      "id": "changbaishan-heping",
+      "location": {
+        "lat": 42.285948,
+        "lng": 128.189025,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1065847592, query=\"长白山和平滑雪场\")"
+      }
+    },
+    {
+      "id": "changbaishan-hongsongwang",
+      "location": {
+        "lat": 42.211584,
+        "lng": 128.19176,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1355956624, query=\"长白山红松王滑雪场\")"
+      }
+    },
+    {
+      "id": "jingyuetan",
+      "location": {
+        "lat": 43.792511,
+        "lng": 125.449667,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/1574898, query=\"长春市 净月潭\")"
+      }
+    },
+    {
+      "id": "jixue",
+      "location": {
+        "lat": 43.843866,
+        "lng": 126.333148,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1291648706, query=\"吉雪滑雪场\")"
+      }
+    },
+    {
+      "id": "lianhuashan-changchun",
+      "location": {
+        "lat": 43.85785,
+        "lng": 125.731209,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1333161786, query=\"长春莲花山滑雪场\")"
+      }
+    },
+    {
+      "id": "manjiang",
+      "location": {
+        "lat": 41.947674,
+        "lng": 127.591101,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/16107168, query=\"白山市 漫江\")"
+      }
+    },
+    {
+      "id": "mengdumei",
+      "location": {
+        "lat": 43.034229,
+        "lng": 129.582471,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1353603434, query=\"梦都美滑雪场\")"
+      }
+    },
+    {
+      "id": "miaoxiangshan",
+      "location": {
+        "lat": 43.956075,
+        "lng": 125.88531,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1291650369, query=\"长春庙香山滑雪场\")"
+      }
+    },
+    {
+      "id": "mingshan-lvzhou",
+      "location": {
+        "lat": 43.882478,
+        "lng": 126.660257,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1291648924, query=\"鸣山绿洲滑雪场\")"
+      }
+    },
+    {
+      "id": "panshi-lianhuashan",
+      "location": {
+        "lat": 43.85785,
+        "lng": 125.731209,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1333161786, query=\"四平市 莲花山滑雪场\")"
+      }
+    },
+    {
+      "id": "tiandingshan",
+      "location": {
+        "lat": 43.879184,
+        "lng": 125.596399,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1355941502, query=\"长春天定山滑雪场\")"
+      }
+    },
+    {
+      "id": "wanfeng-tonghua",
+      "location": {
+        "lat": 41.648043,
+        "lng": 125.95389,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1097096892, query=\"万峰通化滑雪度假区\")"
+      }
+    },
+    {
+      "id": "wujiashan",
+      "location": {
+        "lat": 43.751445,
+        "lng": 126.715722,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359799542, query=\"五家山滑雪场\")"
+      }
+    },
+    {
+      "id": "zhuqueshan",
+      "location": {
+        "lat": 43.778075,
+        "lng": 126.68056,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/3967380240, query=\"朱雀山滑雪场\")"
+      }
+    },
+    {
+      "id": "bailongtan",
+      "location": {
+        "lat": 34.668971,
+        "lng": 119.285502,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359799397, query=\"连云港市 连云港白龙潭\")"
+      }
+    },
+    {
+      "id": "diyishan-xuyi",
+      "location": {
+        "lat": 33.018395,
+        "lng": 118.492838,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/436515247, query=\"淮安市 盱眙第一山\")"
+      }
+    },
+    {
+      "id": "jiagushan",
+      "location": {
+        "lat": 34.926193,
+        "lng": 118.855333,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/7659737642, query=\"连云港市 连云港夹谷山\")"
+      }
+    },
+    {
+      "id": "jinshahu",
+      "location": {
+        "lat": 33.722809,
+        "lng": 119.79527,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/17794681, query=\"盐城市 阜宁金沙湖\")"
+      }
+    },
+    {
+      "id": "quanshan-xuzhou",
+      "location": {
+        "lat": 34.208679,
+        "lng": 117.15633,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1496183551, query=\"徐州 徐州泉山森林公园\")"
+      }
+    },
+    {
+      "id": "taicang-alps",
+      "location": {
+        "lat": 31.407293,
+        "lng": 121.144377,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/13723554426, query=\"太仓阿尔卑斯雪世界\")"
+      }
+    },
+    {
+      "id": "tieshansi",
+      "location": {
+        "lat": 32.819511,
+        "lng": 118.734593,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/1997428046, query=\"淮安市 盱眙铁山寺\")"
+      }
+    },
+    {
+      "id": "yilushan-xiabo",
+      "location": {
+        "lat": 34.446315,
+        "lng": 119.337168,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359808021, query=\"连云港伊芦山霞波滑雪场\")"
+      }
+    },
+    {
+      "id": "zhuyushan",
+      "location": {
+        "lat": 34.449955,
+        "lng": 117.505873,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/20751159, query=\"徐州 茱萸山\")"
+      }
+    },
+    {
+      "id": "jingan-international",
+      "location": {
+        "lat": 28.852451,
+        "lng": 114.908458,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1355956652, query=\"靖安国际滑雪场\")"
+      }
+    },
+    {
+      "id": "lushan",
+      "location": {
+        "lat": 29.576331,
+        "lng": 115.993446,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1270050270, query=\"庐山滑雪场\")"
+      }
+    },
+    {
+      "id": "mingyueshan",
+      "location": {
+        "lat": 27.591507,
+        "lng": 114.287845,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358556773, query=\"宜春市 明月山滑雪场\")"
+      }
+    },
+    {
+      "id": "anbo",
+      "location": {
+        "lat": 39.81122,
+        "lng": 122.278867,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358325456, query=\"大连安波温泉滑雪场\")"
+      }
+    },
+    {
+      "id": "baiqingzhai",
+      "location": {
+        "lat": 41.576777,
+        "lng": 123.682746,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/4353512443, query=\"沈阳市 沈阳白清寨\")"
+      }
+    },
+    {
+      "id": "dongbeiya",
+      "location": {
+        "lat": 42.038439,
+        "lng": 123.720366,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1354183490, query=\"沈阳东北亚滑雪场\")"
+      }
+    },
+    {
+      "id": "dongfenghu",
+      "location": {
+        "lat": 41.325013,
+        "lng": 123.689902,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/679729566, query=\"本溪市 本溪东风湖\")"
+      }
+    },
+    {
+      "id": "fushun-guanxiang",
+      "location": {
+        "lat": 41.8733,
+        "lng": 123.74235,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/10970905976, query=\"辽宁冠翔冰雪大世界\")"
+      }
+    },
+    {
+      "id": "gongchangling",
+      "location": {
+        "lat": 41.129897,
+        "lng": 123.41701,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1345093861, query=\"辽阳市 弓长岭滑雪场\")"
+      }
+    },
+    {
+      "id": "guaipo",
+      "location": {
+        "lat": 42.065202,
+        "lng": 123.633594,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/297043222, query=\"沈阳市 沈阳怪坡\")"
+      }
+    },
+    {
+      "id": "hejiagou",
+      "location": {
+        "lat": 40.198828,
+        "lng": 122.23313,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1355941468, query=\"营口何家沟滑雪场\")"
+      }
+    },
+    {
+      "id": "huangjiagou",
+      "location": {
+        "lat": 42.061969,
+        "lng": 121.605715,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1348664235, query=\"阜新黄家沟滑雪场\")"
+      }
+    },
+    {
+      "id": "huanle-xueshijie",
+      "location": {
+        "lat": 38.938831,
+        "lng": 121.518693,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/890903267, query=\"大连欢乐雪世界滑雪场\")"
+      }
+    },
+    {
+      "id": "jiangjunshi",
+      "location": {
+        "lat": 39.910889,
+        "lng": 121.678809,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358324785, query=\"大连市 将军石滑雪场\")"
+      }
+    },
+    {
+      "id": "linhai",
+      "location": {
+        "lat": 38.946085,
+        "lng": 121.42559,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1354190074, query=\"大连林海滑雪场\")"
+      }
+    },
+    {
+      "id": "longgangshan",
+      "location": {
+        "lat": 41.625596,
+        "lng": 125.424637,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1333162920, query=\"抚顺市 龙岗山\")"
+      }
+    },
+    {
+      "id": "longwan-haibin",
+      "location": {
+        "lat": 40.680345,
+        "lng": 120.831484,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/6513351165, query=\"葫芦岛市 葫芦岛龙湾海滨\")"
+      }
+    },
+    {
+      "id": "minghu",
+      "location": {
+        "lat": 39.499141,
+        "lng": 121.798401,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358324557, query=\"大连市 大连铭湖滑雪场\")"
+      }
+    },
+    {
+      "id": "qianshan",
+      "location": {
+        "lat": 41.057476,
+        "lng": 123.116084,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1348663609, query=\"鞍山千山滑雪场\")"
+      }
+    },
+    {
+      "id": "qipanshan",
+      "location": {
+        "lat": 41.935302,
+        "lng": 123.689761,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1345097736, query=\"沈阳市 沈阳棋盘山\")"
+      }
+    },
+    {
+      "id": "tianqiaogou",
+      "location": {
+        "lat": 41.049703,
+        "lng": 124.624996,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1333471951, query=\"丹东天桥沟滑雪场\")"
+      }
+    },
+    {
+      "id": "yunshan",
+      "location": {
+        "lat": 41.060233,
+        "lng": 124.140451,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1345023020, query=\"本溪云山滑雪场\")"
+      }
+    },
+    {
+      "id": "zihualing",
+      "location": {
+        "lat": 41.736063,
+        "lng": 124.125025,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358322303, query=\"紫花岭滑雪场\")"
+      }
+    },
+    {
+      "id": "liupanshan",
+      "location": {
+        "lat": 35.706967,
+        "lng": 106.288009,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/1783909024, query=\"固原市 六盘山\")"
+      }
+    },
+    {
+      "id": "shahu",
+      "location": {
+        "lat": 38.808112,
+        "lng": 106.352572,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/16906759, query=\"石嘴山市 沙湖\")"
+      }
+    },
+    {
+      "id": "xixia-fengqing",
+      "location": {
+        "lat": 38.483538,
+        "lng": 106.032196,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1355956626, query=\"宁夏西夏风情园滑雪场\")"
+      }
+    },
+    {
+      "id": "yuehai",
+      "location": {
+        "lat": 38.542025,
+        "lng": 106.197695,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/8736854, query=\"银川市 宁夏阅海\")"
+      }
+    },
+    {
+      "id": "aositai",
+      "location": {
+        "lat": 36.778981,
+        "lng": 101.769072,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/9411669688, query=\"西宁市 西宁奥斯陆\")"
+      }
+    },
+    {
+      "id": "jindishun",
+      "location": {
+        "lat": 37.029868,
+        "lng": 101.810424,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359532888, query=\"大通金帝顺滑雪场\")"
+      }
+    },
+    {
+      "id": "kangle",
+      "location": {
+        "lat": 37.034226,
+        "lng": 101.817603,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359535241, query=\"大通康乐滑雪场\")"
+      }
+    },
+    {
+      "id": "laoyeshan",
+      "location": {
+        "lat": 36.93273,
+        "lng": 101.698953,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/20142409, query=\"西宁市 大通老爷山\")"
+      }
+    },
+    {
+      "id": "qutan",
+      "location": {
+        "lat": 36.285862,
+        "lng": 102.242753,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359554598, query=\"乐都瞿昙国际滑雪场\")"
+      }
+    },
+    {
+      "id": "bolang-yantai",
+      "location": {
+        "lat": 37.512769,
+        "lng": 121.343912,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358335738, query=\"烟台市 烟台勃朗\")"
+      }
+    },
+    {
+      "id": "jinshan-qingdao",
+      "location": {
+        "lat": 36.616052,
+        "lng": 120.727999,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358336016, query=\"青岛金山滑雪场\")"
+      }
+    },
+    {
+      "id": "jinxiangshan",
+      "location": {
+        "lat": 36.473384,
+        "lng": 117.109371,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/546824548, query=\"济南金象山滑雪场\")"
+      }
+    },
+    {
+      "id": "jiudingta",
+      "location": {
+        "lat": 36.421388,
+        "lng": 117.12684,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/9302134341, query=\"济南市 九顶塔\")"
+      }
+    },
+    {
+      "id": "laoshan-beizhai",
+      "location": {
+        "lat": 36.212104,
+        "lng": 120.504953,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358336455, query=\"崂山北宅滑雪场\")"
+      }
+    },
+    {
+      "id": "lianqingshan",
+      "location": {
+        "lat": 35.27185,
+        "lng": 117.300947,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1481394568, query=\"莲青山滑雪场\")"
+      }
+    },
+    {
+      "id": "linshan-haiyang",
+      "location": {
+        "lat": 37.030254,
+        "lng": 121.120023,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1355950600, query=\"海阳市林山滑雪场\")"
+      }
+    },
+    {
+      "id": "nanshan-longkou",
+      "location": {
+        "lat": 38.301202,
+        "lng": 120.8291,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/3829470958, query=\"烟台市 山东南山\")"
+      }
+    },
+    {
+      "id": "panlongshan-jinan",
+      "location": {
+        "lat": 36.217369,
+        "lng": 117.754303,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/9660542395, query=\"济南市 蟠龙山\")"
+      }
+    },
+    {
+      "id": "shimenshan-qufu",
+      "location": {
+        "lat": 35.710559,
+        "lng": 117.065497,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/13304693, query=\"济宁市 曲阜石门山\")"
+      }
+    },
+    {
+      "id": "tashan-yantai",
+      "location": {
+        "lat": 37.51063,
+        "lng": 121.395588,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1116025091, query=\"烟台塔山滑雪场\")"
+      }
+    },
+    {
+      "id": "tuoshan",
+      "location": {
+        "lat": 36.667923,
+        "lng": 118.439258,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/805223246, query=\"青州驼山滑雪场\")"
+      }
+    },
+    {
+      "id": "wohushan",
+      "location": {
+        "lat": 36.446778,
+        "lng": 117.012377,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/693565110, query=\"济南卧虎山滑雪场\")"
+      }
+    },
+    {
+      "id": "wulianshan",
+      "location": {
+        "lat": 35.705219,
+        "lng": 119.393557,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358347537, query=\"五莲山滑雪场\")"
+      }
+    },
+    {
+      "id": "xueye",
+      "location": {
+        "lat": 36.454999,
+        "lng": 117.526544,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/2123078452, query=\"济南市 莱芜雪野\")"
+      }
+    },
+    {
+      "id": "zangmashan",
+      "location": {
+        "lat": 35.799279,
+        "lng": 119.780146,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1355956646, query=\"青岛市 青岛藏马山滑雪场\")"
+      }
+    },
+    {
+      "id": "changping",
+      "location": {
+        "lat": 36.09347,
+        "lng": 113.198478,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1031911703, query=\"长治市 常平\")"
+      }
+    },
+    {
+      "id": "dongling",
+      "location": {
+        "lat": 36.464126,
+        "lng": 111.398424,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/12455586471, query=\"临汾市 东岭\")"
+      }
+    },
+    {
+      "id": "fengkou-pinglu",
+      "location": {
+        "lat": 34.974611,
+        "lng": 111.142604,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/8505872268, query=\"运城市 运城平陆风口\")"
+      }
+    },
+    {
+      "id": "guangwu",
+      "location": {
+        "lat": 39.234664,
+        "lng": 112.809859,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/10767284198, query=\"广武国际滑雪场\")"
+      }
+    },
+    {
+      "id": "gufengshan",
+      "location": {
+        "lat": 35.317851,
+        "lng": 110.787525,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/4525019747, query=\"运城市 孤峰山\")"
+      }
+    },
+    {
+      "id": "jiulong",
+      "location": {
+        "lat": 37.708963,
+        "lng": 112.441499,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/3443817, query=\"太原市 九龙\")"
+      }
+    },
+    {
+      "id": "mijiagou",
+      "location": {
+        "lat": 36.25961,
+        "lng": 111.749575,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1133756994, query=\"米家沟滑雪场\")"
+      }
+    },
+    {
+      "id": "qiannian",
+      "location": {
+        "lat": 37.638568,
+        "lng": 111.460941,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1056404438, query=\"吕梁市 吕梁千年\")"
+      }
+    },
+    {
+      "id": "qicai-taihang",
+      "location": {
+        "lat": 35.811309,
+        "lng": 113.408565,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1561246879, query=\"七彩太行云上滑雪场\")"
+      }
+    },
+    {
+      "id": "qiliyu",
+      "location": {
+        "lat": 36.608248,
+        "lng": 111.89889,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1479083550, query=\"七里峪滑雪场\")"
+      }
+    },
+    {
+      "id": "shennong",
+      "location": {
+        "lat": 36.189813,
+        "lng": 113.157004,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1167705050, query=\"神农滑雪场\")"
+      }
+    },
+    {
+      "id": "shigaoshan",
+      "location": {
+        "lat": 36.72941,
+        "lng": 111.90988,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1472550445, query=\"晋中市 石膏山\")"
+      }
+    },
+    {
+      "id": "sijiao",
+      "location": {
+        "lat": 35.08592,
+        "lng": 111.400533,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/9114903, query=\"运城市 运城泗交\")"
+      }
+    },
+    {
+      "id": "taolingou",
+      "location": {
+        "lat": 37.892473,
+        "lng": 113.552269,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1429282017, query=\"阳泉市 桃林沟\")"
+      }
+    },
+    {
+      "id": "wanlong-baideng",
+      "location": {
+        "lat": 40.129375,
+        "lng": 113.37893,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1033576624, query=\"大同万龙白登山国际滑雪场\")"
+      }
+    },
+    {
+      "id": "wolongwan",
+      "location": {
+        "lat": 37.826288,
+        "lng": 112.504644,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1321791460, query=\"晋城市 卧龙湾\")"
+      }
+    },
+    {
+      "id": "yunqiushan",
+      "location": {
+        "lat": 35.741793,
+        "lng": 111.032285,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/13346825697, query=\"临汾市 云丘山\")"
+      }
+    },
+    {
+      "id": "aoshan",
+      "location": {
+        "lat": 34.017399,
+        "lng": 107.399658,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1037156692, query=\"鳌山滑雪场\")"
+      }
+    },
+    {
+      "id": "bailuyuan",
+      "location": {
+        "lat": 34.217826,
+        "lng": 109.089417,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1286132214, query=\"白鹿原滑雪场\")"
+      }
+    },
+    {
+      "id": "cuihuashan",
+      "location": {
+        "lat": 33.969696,
+        "lng": 109.018454,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/292818837, query=\"西安翠华山滑雪场\")"
+      }
+    },
+    {
+      "id": "fuxiling",
+      "location": {
+        "lat": 34.230619,
+        "lng": 109.321865,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1356118534, query=\"蓝田簸箕掌伏羲岭滑雪场\")"
+      }
+    },
+    {
+      "id": "jingongshan",
+      "location": {
+        "lat": 35.521412,
+        "lng": 110.259262,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1356118537, query=\"韩城晋公山滑雪场\")"
+      }
+    },
+    {
+      "id": "longtoushan",
+      "location": {
+        "lat": 32.762265,
+        "lng": 106.984926,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/21460855, query=\"汉中市 龙头山\")"
+      }
+    },
+    {
+      "id": "muhuguan",
+      "location": {
+        "lat": 34.009597,
+        "lng": 109.73047,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/14022461470, query=\"商洛市 牧护关\")"
+      }
+    },
+    {
+      "id": "taibaishan",
+      "location": {
+        "lat": 34.059979,
+        "lng": 107.898411,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1135626375, query=\"太白山滑雪场\")"
+      }
+    },
+    {
+      "id": "yanan-guoji",
+      "location": {
+        "lat": 36.622733,
+        "lng": 109.47902,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1122817275, query=\"延安国际滑雪场\")"
+      }
+    },
+    {
+      "id": "yuhuagong",
+      "location": {
+        "lat": 35.324825,
+        "lng": 108.90348,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1356118530, query=\"玉华宫滑雪场\")"
+      }
+    },
+    {
+      "id": "zhaojin",
+      "location": {
+        "lat": 35.058127,
+        "lng": 108.633955,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/9659348964, query=\"铜川市 照金\")"
+      }
+    },
+    {
+      "id": "zhulinpan",
+      "location": {
+        "lat": 34.008898,
+        "lng": 109.253915,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1356118525, query=\"竹林畔滑雪场\")"
+      }
+    },
+    {
+      "id": "shanghai-lplus-snow",
+      "location": {
+        "lat": 30.92175,
+        "lng": 121.902069,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1316726163, query=\"上海耀雪冰雪世界\")"
+      }
+    },
+    {
+      "id": "bataishan",
+      "location": {
+        "lat": 31.895594,
+        "lng": 108.27934,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/560314809, query=\"达州市 八台山\")"
+      }
+    },
+    {
+      "id": "bipenggou",
+      "location": {
+        "lat": 31.3233,
+        "lng": 102.954059,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359306581, query=\"毕棚沟滑雪场\")"
+      }
+    },
+    {
+      "id": "chengdu-hotsnow",
+      "location": {
+        "lat": 30.955218,
+        "lng": 103.616603,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/937257286, query=\"成都市 成都融创雪世界\")"
+      }
+    },
+    {
+      "id": "emeishan",
+      "location": {
+        "lat": 29.545041,
+        "lng": 103.328182,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1333661055, query=\"峨眉山滑雪场\")"
+      }
+    },
+    {
+      "id": "gukede",
+      "location": {
+        "lat": 27.925365,
+        "lng": 102.542032,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359332323, query=\"谷克德滑雪场\")"
+      }
+    },
+    {
+      "id": "jiuhuangshan",
+      "location": {
+        "lat": 31.948515,
+        "lng": 104.693972,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/526595463, query=\"九皇山滑雪场\")"
+      }
+    },
+    {
+      "id": "mengtun",
+      "location": {
+        "lat": 31.708135,
+        "lng": 103.109982,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1336427884, query=\"阿坝藏族羌族自治州 孟屯河谷\")"
+      }
+    },
+    {
+      "id": "micangshan",
+      "location": {
+        "lat": 32.691209,
+        "lng": 107.005884,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/21460854, query=\"巴中市 米仓山国家森林公园\")"
+      }
+    },
+    {
+      "id": "qiangrengu",
+      "location": {
+        "lat": 31.684926,
+        "lng": 103.503803,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1524517512, query=\"羌人谷滑雪场\")"
+      }
+    },
+    {
+      "id": "qixiagou",
+      "location": {
+        "lat": 32.944068,
+        "lng": 103.537847,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359331913, query=\"阿坝藏族羌族自治州 松潘奇峡沟滑雪场\")"
+      }
+    },
+    {
+      "id": "taiziling",
+      "location": {
+        "lat": 31.518711,
+        "lng": 103.738468,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1312749200, query=\"九鼎山太子岭滑雪场\")"
+      }
+    },
+    {
+      "id": "wanggangping",
+      "location": {
+        "lat": 29.474165,
+        "lng": 102.297329,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359434334, query=\"王岗坪滑雪场\")"
+      }
+    },
+    {
+      "id": "xiling-snowmountain",
+      "location": {
+        "lat": 30.701113,
+        "lng": 103.186755,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1354178778, query=\"西岭雪山滑雪场\")"
+      }
+    },
+    {
+      "id": "zengjiashan",
+      "location": {
+        "lat": 32.635301,
+        "lng": 106.108895,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359329107, query=\"广元市 曾家山\")"
+      }
+    },
+    {
+      "id": "zhegushan",
+      "location": {
+        "lat": 31.876669,
+        "lng": 102.745374,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/9406104804, query=\"鹧鸪山自然公园滑雪场\")"
+      }
+    },
+    {
+      "id": "jizhou-international",
+      "location": {
+        "lat": 39.993651,
+        "lng": 117.362603,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/1799763620, query=\"天津市 蓟州\")"
+      }
+    },
+    {
+      "id": "jiangjunshan",
+      "location": {
+        "lat": 47.830618,
+        "lng": 88.154707,
+        "system": "WGS84",
+        "source": "GCJ02→WGS84转换 (原出处: 雪纳瑞雪场页高德地图POI（近似中心点） https://www.xuenarui.com/index.php/resorts/70)"
+      }
+    },
+    {
+      "id": "jikepulin",
+      "location": {
+        "lat": 48.609636,
+        "lng": 87.554805,
+        "system": "WGS84",
+        "source": "GCJ02→WGS84转换 (原出处: 雪纳瑞雪场页高德地图POI（近似中心点） https://www.xuenarui.com/index.php/resorts/63)"
+      }
+    },
+    {
+      "id": "kekutuohai",
+      "location": {
+        "lat": 47.181226,
+        "lng": 90.063354,
+        "system": "WGS84",
+        "source": "GCJ02→WGS84转换 (原出处: 雪纳瑞雪场页高德地图POI（近似中心点） https://www.xuenarui.com/skiresort/62.html)"
+      }
+    },
+    {
+      "id": "silk-road",
+      "location": {
+        "lat": 43.434411,
+        "lng": 87.411791,
+        "system": "WGS84",
+        "source": "GCJ02→WGS84转换 (原出处: 雪纳瑞雪场页高德地图POI（近似中心点） https://www.xuenarui.com/resorts/59)"
+      }
+    },
+    {
+      "id": "tianshan-tianchi",
+      "location": {
+        "lat": 43.965872,
+        "lng": 88.064595,
+        "system": "WGS84",
+        "source": "GCJ02→WGS84转换 (原出处: 雪纳瑞雪场页高德地图POI（近似中心点） https://www.xuenarui.com/resorts/395)"
+      }
+    },
+    {
+      "id": "dahai-caoshan",
+      "location": {
+        "lat": 26.224374,
+        "lng": 103.265555,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/12108167541, query=\"曲靖市 会泽大海草山\")"
+      }
+    },
+    {
+      "id": "jiaozi",
+      "location": {
+        "lat": 26.058323,
+        "lng": 102.819391,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1144268627, query=\"轿子雪山国际滑雪场\")"
+      }
+    },
+    {
+      "id": "kunming-hotsnow",
+      "location": {
+        "lat": 25.019531,
+        "lng": 102.648218,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/764038640, query=\"昆明市 昆明融创雪世界\")"
+      }
+    },
+    {
+      "id": "shilin-bingxue",
+      "location": {
+        "lat": 24.814876,
+        "lng": 103.309244,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1103666631, query=\"石林冰雪海洋世界\")"
+      }
+    },
+    {
+      "id": "damingshan",
+      "location": {
+        "lat": 30.02607,
+        "lng": 118.991918,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358537125, query=\"杭州 大明山滑雪场\")"
+      }
+    },
+    {
+      "id": "jiangnan-tianchi",
+      "location": {
+        "lat": 30.472881,
+        "lng": 119.592033,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/555897348, query=\"安吉江南天池滑雪场\")"
+      }
+    },
+    {
+      "id": "qingtian-leyuan",
+      "location": {
+        "lat": 28.264492,
+        "lng": 120.129211,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1359796499, query=\"青田乐园室内滑雪场\")"
+      }
+    },
+    {
+      "id": "shanglianggang",
+      "location": {
+        "lat": 29.722533,
+        "lng": 121.19816,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/973901268, query=\"宁波商量岗滑雪场\")"
+      }
+    },
+    {
+      "id": "shaoxing-qiaobo",
+      "location": {
+        "lat": 30.056928,
+        "lng": 120.47218,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/566717681, query=\"绍兴乔波冰雪世界\")"
+      }
+    },
+    {
+      "id": "shengxianli",
+      "location": {
+        "lat": 29.995016,
+        "lng": 119.247619,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358546915, query=\"杭州 桐庐生仙里\")"
+      }
+    },
+    {
+      "id": "zhedong-diyijian",
+      "location": {
+        "lat": 29.407336,
+        "lng": 121.240024,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1181974280, query=\"宁海浙东第一尖滑雪场\")"
+      }
+    },
+    {
+      "id": "hongchiba",
+      "location": {
+        "lat": 31.52415,
+        "lng": 108.868407,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/5385033642, query=\"红池坝\")"
+      }
+    },
+    {
+      "id": "longshan",
+      "location": {
+        "lat": 36.034178,
+        "lng": 103.848506,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/269826006, query=\"兰州龙山\")"
+      }
+    },
+    {
+      "id": "yulin-xueleyuan",
+      "location": {
+        "lat": 22.856377,
+        "lng": 110.197782,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/4560473548, query=\"玉林大容山\")"
+      }
+    },
+    {
+      "id": "yushe",
+      "location": {
+        "lat": 26.4938,
+        "lng": 104.772766,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/5549746428, query=\"玉舍\")"
+      }
+    },
+    {
+      "id": "xibaipo-wenquan",
+      "location": {
+        "lat": 38.261607,
+        "lng": 114.083134,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/3628286804, query=\"平山西柏坡\")"
+      }
+    },
+    {
+      "id": "songding",
+      "location": {
+        "lat": 34.533298,
+        "lng": 112.999535,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1358520412, query=\"巩义嵩顶滑雪场\")"
+      }
+    },
+    {
+      "id": "songshan-dengfeng",
+      "location": {
+        "lat": 34.467929,
+        "lng": 113.044264,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/968804135, query=\"登封嵩山\")"
+      }
+    },
+    {
+      "id": "yaoshan",
+      "location": {
+        "lat": 33.720283,
+        "lng": 112.244446,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/6798951393, query=\"尧山\")"
+      }
+    },
+    {
+      "id": "aoyue-nianzishan",
+      "location": {
+        "lat": 47.513429,
+        "lng": 122.876449,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/1595854629, query=\"齐齐哈尔碾子山\")"
+      }
+    },
+    {
+      "id": "huatian-wujimi",
+      "location": {
+        "lat": 45.22051,
+        "lng": 127.843794,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/6200921463, query=\"乌吉密\")"
+      }
+    },
+    {
+      "id": "longzhu-erlongshan",
+      "location": {
+        "lat": 45.711751,
+        "lng": 127.420851,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/6711120668, query=\"二龙山\")"
+      }
+    },
+    {
+      "id": "riyuexia",
+      "location": {
+        "lat": 47.20758,
+        "lng": 128.350192,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/12478777495, query=\"日月峡\")"
+      }
+    },
+    {
+      "id": "wanbaoshan",
+      "location": {
+        "lat": 46.270275,
+        "lng": 128.535588,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/6711621554, query=\"万宝山\")"
+      }
+    },
+    {
+      "id": "yabuli-sun-mountain",
+      "location": {
+        "lat": 44.774725,
+        "lng": 128.435676,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1350577159, query=\"亚布力阳光\")"
+      }
+    },
+    {
+      "id": "hengchong",
+      "location": {
+        "lat": 30.214849,
+        "lng": 111.380084,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/5172536877, query=\"横冲\")"
+      }
+    },
+    {
+      "id": "shennongjia-tianyan",
+      "location": {
+        "lat": 31.726292,
+        "lng": 110.468854,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/9887908997, query=\"神农架天燕\")"
+      }
+    },
+    {
+      "id": "wugaishan",
+      "location": {
+        "lat": 25.625058,
+        "lng": 113.095268,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/9250140727, query=\"五盖山\")"
+      }
+    },
+    {
+      "id": "changchun-wanda",
+      "location": {
+        "lat": 43.740807,
+        "lng": 125.364847,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1551544961, query=\"长春万达茂\")"
+      }
+    },
+    {
+      "id": "luneng-changbaishan",
+      "location": {
+        "lat": 41.961196,
+        "lng": 127.515509,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1355956620, query=\"长白山华美胜地滑雪场\")"
+      }
+    },
+    {
+      "id": "vanke-songhuahu",
+      "location": {
+        "lat": 43.6825,
+        "lng": 126.621214,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/10046218772, query=\"万科松花湖滑雪场\")"
+      }
+    },
+    {
+      "id": "wanda-changbaishan",
+      "location": {
+        "lat": 42.103843,
+        "lng": 127.496859,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/1092867823, query=\"万达长白山国际度假区\")"
+      }
+    },
+    {
+      "id": "guyunhe",
+      "location": {
+        "lat": 32.384572,
+        "lng": 119.431279,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, way/87899364, query=\"古运河\")"
+      }
+    },
+    {
+      "id": "luoshan-bijie",
+      "location": {
+        "lat": 37.46389,
+        "lng": 120.48852,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/9881490518, query=\"罗山\")"
+      }
+    },
+    {
+      "id": "jinci-longshan",
+      "location": {
+        "lat": 37.708151,
+        "lng": 112.435134,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, relation/18173329, query=\"晋祠龙山\")"
+      }
+    },
+    {
+      "id": "wujinshan",
+      "location": {
+        "lat": 37.76436,
+        "lng": 112.720946,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/4269766306, query=\"乌金山\")"
+      }
+    },
+    {
+      "id": "wulaofeng",
+      "location": {
+        "lat": 34.798835,
+        "lng": 110.590138,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/4523726530, query=\"五老峰\")"
+      }
+    },
+    {
+      "id": "xiyaogou",
+      "location": {
+        "lat": 40.163991,
+        "lng": 112.315453,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/13430754837, query=\"西窑沟\")"
+      }
+    },
+    {
+      "id": "guanyintang",
+      "location": {
+        "lat": 30.247053,
+        "lng": 120.195622,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/9495187316, query=\"观音塘\")"
+      }
+    },
+    {
+      "id": "yunshang-caoyuan",
+      "location": {
+        "lat": 30.449676,
+        "lng": 119.641233,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/9107233368, query=\"安吉云上草原\")"
+      }
+    },
+    {
+      "id": "hefei-hotsnow",
+      "location": {
+        "lat": 23.429425,
+        "lng": 113.226252,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, relation/11612375)"
+      }
+    },
+    {
+      "id": "lianhuashan-jinzhai",
+      "location": {
+        "lat": 43.858596,
+        "lng": 125.731341,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1333161786)"
+      }
+    },
+    {
+      "id": "badaling",
+      "location": {
+        "lat": 40.346102,
+        "lng": 115.952004,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1243966309)"
+      }
+    },
+    {
+      "id": "guojia-gaoshan",
+      "location": {
+        "lat": 40.541983,
+        "lng": 115.801916,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/997113561)"
+      }
+    },
+    {
+      "id": "jingzhihu",
+      "location": {
+        "lat": 40.250638,
+        "lng": 116.428879,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1355950585)"
+      }
+    },
+    {
+      "id": "lianhuashan-shunyi",
+      "location": {
+        "lat": 43.858596,
+        "lng": 125.731341,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1333161786)"
+      }
+    },
+    {
+      "id": "shijinglong",
+      "location": {
+        "lat": 40.526525,
+        "lng": 115.962463,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/958363389)"
+      }
+    },
+    {
+      "id": "xishan",
+      "location": {
+        "lat": 40.032195,
+        "lng": 116.151407,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1355950571)"
+      }
+    },
+    {
+      "id": "yunfoshan",
+      "location": {
+        "lat": 40.471564,
+        "lng": 116.876001,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/998811773)"
+      }
+    },
+    {
+      "id": "yunju",
+      "location": {
+        "lat": 39.596685,
+        "lng": 115.765831,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1125982668)"
+      }
+    },
+    {
+      "id": "chongqing-hotsnow",
+      "location": {
+        "lat": 23.429425,
+        "lng": 113.226252,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, relation/11612375)"
+      }
+    },
+    {
+      "id": "hubei-ningde",
+      "location": {
+        "lat": 26.775971,
+        "lng": 119.255899,
+        "system": "WGS84",
+        "source": "OpenStreetMap (photon, W/390940640, query=\"虎贝\")"
+      }
+    },
+    {
+      "id": "xuanbi",
+      "location": {
+        "lat": 39.851805,
+        "lng": 98.176455,
+        "system": "WGS84",
+        "source": "OpenStreetMap (photon, N/4258759191, query=\"悬壁\")"
+      }
+    },
+    {
+      "id": "zhengding-hotsnow",
+      "location": {
+        "lat": 23.429425,
+        "lng": 113.226252,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, relation/11612375)"
+      }
+    },
+    {
+      "id": "wulongshan",
+      "location": {
+        "lat": 35.498019,
+        "lng": 113.862691,
+        "system": "WGS84",
+        "source": "OpenStreetMap (photon, W/704656217, query=\"五龙山响水河\")"
+      }
+    },
+    {
+      "id": "bachagou",
+      "location": {
+        "lat": 40.007889,
+        "lng": 116.177754,
+        "system": "WGS84",
+        "source": "OpenStreetMap (photon, W/974041623, query=\"八岔沟\")"
+      }
+    },
+    {
+      "id": "harbin-hotsnow",
+      "location": {
+        "lat": 23.429425,
+        "lng": 113.226252,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, relation/11612375)"
+      }
+    },
+    {
+      "id": "yabuli-haohanpo",
+      "location": {
+        "lat": 40.350828,
+        "lng": 116.004381,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/11609596717, query=\"好汉岭\")"
+      }
+    },
+    {
+      "id": "shennongjia-zhonghe",
+      "location": {
+        "lat": 31.552517,
+        "lng": 110.381454,
+        "system": "WGS84",
+        "source": "OpenStreetMap (photon, W/1312747745, query=\"神农架中和国际滑雪场\")"
+      }
+    },
+    {
+      "id": "wuhan-ws-hotsnow",
+      "location": {
+        "lat": 23.429425,
+        "lng": 113.226252,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, relation/11612375)"
+      }
+    },
+    {
+      "id": "changbaishan-nanshan",
+      "location": {
+        "lat": 40.329966,
+        "lng": 116.856486,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/46999143)"
+      }
+    },
+    {
+      "id": "qianyehu",
+      "location": {
+        "lat": 30.472996,
+        "lng": 119.592549,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/555897348)"
+      }
+    },
+    {
+      "id": "suzhou-hotsnow",
+      "location": {
+        "lat": 23.429425,
+        "lng": 113.226252,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, relation/11612375)"
+      }
+    },
+    {
+      "id": "tashanhu",
+      "location": {
+        "lat": 37.510621,
+        "lng": 121.395632,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1116025091)"
+      }
+    },
+    {
+      "id": "wuxi-hotsnow",
+      "location": {
+        "lat": 23.429425,
+        "lng": 113.226252,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, relation/11612375)"
+      }
+    },
+    {
+      "id": "yuanboyuan-xuzhou",
+      "location": {
+        "lat": 39.859933,
+        "lng": 116.194948,
+        "system": "WGS84",
+        "source": "OpenStreetMap (photon, W/330150818, query=\"园博园\")"
+      }
+    },
+    {
+      "id": "jinshi-tangfeng",
+      "location": {
+        "lat": 39.060683,
+        "lng": 121.956609,
+        "system": "WGS84",
+        "source": "OpenStreetMap (photon, W/1486196558, query=\"金石唐风\")"
+      }
+    },
+    {
+      "id": "arxan",
+      "location": {
+        "lat": 47.168177,
+        "lng": 119.928142,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1054497527)"
+      }
+    },
+    {
+      "id": "daihai",
+      "location": {
+        "lat": 40.656937,
+        "lng": 112.546584,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1355941481)"
+      }
+    },
+    {
+      "id": "daogu-nanshan",
+      "location": {
+        "lat": 40.329966,
+        "lng": 116.856486,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/46999143)"
+      }
+    },
+    {
+      "id": "fenghuangshan-yakeshi",
+      "location": {
+        "lat": 49.152861,
+        "lng": 120.904972,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1574111429)"
+      }
+    },
+    {
+      "id": "taiwei",
+      "location": {
+        "lat": 40.94948,
+        "lng": 111.817391,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1157802711)"
+      }
+    },
+    {
+      "id": "suyukou",
+      "location": {
+        "lat": 40.297175,
+        "lng": 116.537611,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/9706735044, query=\"苏峪口\")"
+      }
+    },
+    {
+      "id": "caihong-buluo",
+      "location": {
+        "lat": 36.834403,
+        "lng": 101.930187,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1359535247)"
+      }
+    },
+    {
+      "id": "baoshan-zibo",
+      "location": {
+        "lat": 40.976609,
+        "lng": 117.861808,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1358328910)"
+      }
+    },
+    {
+      "id": "jinan-qibu-hotsnow",
+      "location": {
+        "lat": 23.429425,
+        "lng": 113.226252,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, relation/11612375)"
+      }
+    },
+    {
+      "id": "nanli-bijie",
+      "location": {
+        "lat": 34.608963,
+        "lng": 108.52199,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1356118528)"
+      }
+    },
+    {
+      "id": "wenwangshan-bijie",
+      "location": {
+        "lat": 34.608963,
+        "lng": 108.52199,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1356118528)"
+      }
+    },
+    {
+      "id": "donghuashan",
+      "location": {
+        "lat": 34.55802,
+        "lng": 110.126099,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1356118543)"
+      }
+    },
+    {
+      "id": "jiulongshan-linfen",
+      "location": {
+        "lat": 39.892109,
+        "lng": 116.471685,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/3369001428, query=\"九龙山\")"
+      }
+    },
+    {
+      "id": "meiyuan-nanshan",
+      "location": {
+        "lat": 40.329966,
+        "lng": 116.856486,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/46999143)"
+      }
+    },
+    {
+      "id": "nanshan-xinjing",
+      "location": {
+        "lat": 40.329966,
+        "lng": 116.856486,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/46999143)"
+      }
+    },
+    {
+      "id": "qingliangshan-shuozhou",
+      "location": {
+        "lat": 38.06998,
+        "lng": 114.014111,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1358326145)"
+      }
+    },
+    {
+      "id": "xiling",
+      "location": {
+        "lat": 30.700333,
+        "lng": 103.18675,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1354178778)"
+      }
+    },
+    {
+      "id": "xinanshan",
+      "location": {
+        "lat": 40.329966,
+        "lng": 116.856486,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/46999143)"
+      }
+    },
+    {
+      "id": "yongji-nanshan",
+      "location": {
+        "lat": 40.329966,
+        "lng": 116.856486,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/46999143)"
+      }
+    },
+    {
+      "id": "baoji-bijie",
+      "location": {
+        "lat": 34.608963,
+        "lng": 108.52199,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1356118528)"
+      }
+    },
+    {
+      "id": "jinyanan",
+      "location": {
+        "lat": 36.622919,
+        "lng": 109.47776,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1122817275)"
+      }
+    },
+    {
+      "id": "longweipo",
+      "location": {
+        "lat": 34.608963,
+        "lng": 108.52199,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1356118528)"
+      }
+    },
+    {
+      "id": "xian-hotsnow",
+      "location": {
+        "lat": 23.429425,
+        "lng": 113.226252,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, relation/11612375)"
+      }
+    },
+    {
+      "id": "yuanjiacun",
+      "location": {
+        "lat": 34.608963,
+        "lng": 108.52199,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1356118528)"
+      }
+    },
+    {
+      "id": "shanghai-songjiang-hotsnow",
+      "location": {
+        "lat": 23.429425,
+        "lng": 113.226252,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, relation/11612375)"
+      }
+    },
+    {
+      "id": "bashan-luopanding",
+      "location": {
+        "lat": 31.645068,
+        "lng": 108.433605,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1359335215)"
+      }
+    },
+    {
+      "id": "baiyun",
+      "location": {
+        "lat": 43.441514,
+        "lng": 87.493328,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1354178769)"
+      }
+    },
+    {
+      "id": "dujia-nanshan",
+      "location": {
+        "lat": 43.448651,
+        "lng": 87.475942,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1573990080)"
+      }
+    },
+    {
+      "id": "nalati",
+      "location": {
+        "lat": 43.281666,
+        "lng": 84.028362,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1350546208)"
+      }
+    },
+    {
+      "id": "nalati-hayinsai",
+      "location": {
+        "lat": 43.281666,
+        "lng": 84.028362,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1350546208)"
+      }
+    },
+    {
+      "id": "qinggeli-langshan",
+      "location": {
+        "lat": 46.533808,
+        "lng": 90.351545,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1101207107)"
+      }
+    },
+    {
+      "id": "wukesong",
+      "location": {
+        "lat": 39.906221,
+        "lng": 116.268034,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/6617849505, query=\"五棵松\")"
+      }
+    },
+    {
+      "id": "yangguang",
+      "location": {
+        "lat": 43.445429,
+        "lng": 87.485349,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1573972850)"
+      }
+    },
+    {
+      "id": "yekaxia",
+      "location": {
+        "lat": 48.174361,
+        "lng": 88.303619,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1351118810)"
+      }
+    },
+    {
+      "id": "hangzhou-hotsnow",
+      "location": {
+        "lat": 23.429425,
+        "lng": 113.226252,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, relation/11612375)"
+      }
+    },
+    {
+      "id": "taizhou-hotsnow",
+      "location": {
+        "lat": 23.429425,
+        "lng": 113.226252,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, relation/11612375)"
+      }
+    },
+    {
+      "id": "wencheng-tianebao",
+      "location": {
+        "lat": 27.864977,
+        "lng": 119.832122,
+        "system": "WGS84",
+        "source": "OpenStreetMap (overpass-bulk, way/1359796587)"
+      }
+    },
+    {
+      "id": "jinraoshan",
+      "location": {
+        "lat": 26.757121,
+        "lng": 116.930022,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/5040264197, query=\"白石顶\")"
+      }
+    },
+    {
+      "id": "taerwan",
+      "location": {
+        "lat": 36.1031,
+        "lng": 108.477,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/4793902620, query=\"塔儿湾\")"
+      }
+    },
+    {
+      "id": "dongshanfeng",
+      "location": {
+        "lat": 29.927007,
+        "lng": 110.669803,
+        "system": "WGS84",
+        "source": "OpenStreetMap (nominatim, node/9738896270, query=\"东山峰\")"
+      }
+    }
+  ]
+}

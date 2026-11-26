@@ -1,0 +1,345 @@
+{
+  "trails": [
+    {
+      "id": "jikepulin--osm-w21",
+      "resort_id": "jikepulin",
+      "name": "W21",
+      "number": "W21",
+      "difficulty_official": "advanced",
+      "length_m": 942,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891943）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891943"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-e15",
+      "resort_id": "jikepulin",
+      "name": "E15",
+      "number": "E15",
+      "difficulty_official": "beginner",
+      "length_m": 888,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891872）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891872"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-w40",
+      "resort_id": "jikepulin",
+      "name": "W40",
+      "number": "W40",
+      "difficulty_official": "intermediate",
+      "length_m": 726,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891883）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891883"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-w8",
+      "resort_id": "jikepulin",
+      "name": "W8",
+      "number": "W8",
+      "difficulty_official": "advanced",
+      "length_m": 664,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891941）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891941"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-w30",
+      "resort_id": "jikepulin",
+      "name": "W30",
+      "number": "W30",
+      "difficulty_official": "beginner",
+      "length_m": 639,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891850）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891850"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-w13",
+      "resort_id": "jikepulin",
+      "name": "W13",
+      "number": "W13",
+      "difficulty_official": "advanced",
+      "length_m": 629,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891936）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891936"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-w31",
+      "resort_id": "jikepulin",
+      "name": "W31",
+      "number": "W31",
+      "difficulty_official": "beginner",
+      "length_m": 624,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891851）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891851"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-w11",
+      "resort_id": "jikepulin",
+      "name": "W11",
+      "number": "W11",
+      "difficulty_official": "advanced",
+      "length_m": 601,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891939）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891939"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-e14",
+      "resort_id": "jikepulin",
+      "name": "E14",
+      "number": "E14",
+      "difficulty_official": "advanced",
+      "length_m": 428,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891917）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891917"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-w17",
+      "resort_id": "jikepulin",
+      "name": "W17",
+      "number": "W17",
+      "difficulty_official": "advanced",
+      "length_m": 421,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891933）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891933"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-w3",
+      "resort_id": "jikepulin",
+      "name": "W3",
+      "number": "W3",
+      "difficulty_official": "advanced",
+      "length_m": 325,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891904）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891904"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-w15",
+      "resort_id": "jikepulin",
+      "name": "W15",
+      "number": "W15",
+      "difficulty_official": "advanced",
+      "length_m": 279,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891934）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891934"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-w7",
+      "resort_id": "jikepulin",
+      "name": "W7",
+      "number": "W7",
+      "difficulty_official": "advanced",
+      "length_m": 269,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891946）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891946"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-w29",
+      "resort_id": "jikepulin",
+      "name": "W29",
+      "number": "W29",
+      "difficulty_official": "beginner",
+      "length_m": 253,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891847）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891847"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-w28",
+      "resort_id": "jikepulin",
+      "name": "W28",
+      "number": "W28",
+      "difficulty_official": "beginner",
+      "length_m": 253,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891848）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891848"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-e5-1",
+      "resort_id": "jikepulin",
+      "name": "E5",
+      "number": "E5",
+      "difficulty_official": "beginner",
+      "length_m": 184,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891895）。OSM中两条相邻way均标E5，按两段记录。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891895"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-e5-2",
+      "resort_id": "jikepulin",
+      "name": "E5",
+      "number": "E5",
+      "difficulty_official": "beginner",
+      "length_m": 171,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891900）。OSM中两条相邻way均标E5，按两段记录。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891900"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-w23",
+      "resort_id": "jikepulin",
+      "name": "W23",
+      "number": "W23",
+      "difficulty_official": "beginner",
+      "length_m": 159,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891855）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891855"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-w26",
+      "resort_id": "jikepulin",
+      "name": "W26",
+      "number": "W26",
+      "difficulty_official": "beginner",
+      "length_m": 158,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891853）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891853"
+      ]
+    },
+    {
+      "id": "jikepulin--osm-w24",
+      "resort_id": "jikepulin",
+      "name": "W24",
+      "number": "W24",
+      "difficulty_official": "beginner",
+      "length_m": 156,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包分区编号（W=西区/E=东区），官方103条雪道名录无对应公开名称；长度/等级按OSM几何与标签（https://www.openstreetmap.org/way/1127891854）。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1127891854"
+      ]
+    }
+  ],
+  "lifts": []
+}

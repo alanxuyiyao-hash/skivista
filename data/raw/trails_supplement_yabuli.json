@@ -1,0 +1,213 @@
+{
+  "trails": [
+    {
+      "id": "yabuli-sun-mountain--a1",
+      "resort_id": "yabuli-sun-mountain",
+      "vertical_m": 518,
+      "avg_slope_pct": 30,
+      "max_slope_pct": 31,
+      "width_m": 25,
+      "difficulty_note": "【2026-11核对】官方参数（阳光度假村微信公众号2023-01，搜狐转载）：长3842米/宽25米/落差518/平均17°最大31°，原6号道。2026-27官方开放名录列A1为中级道。",
+      "sources": [
+        "https://m.sohu.com/a/748944009_121124414",
+        "https://m.sohu.com/a/624285868_121124414",
+        "https://m.sohu.com/a/990300156_121124414"
+      ]
+    },
+    {
+      "id": "yabuli-sun-mountain--a2",
+      "resort_id": "yabuli-sun-mountain",
+      "length_m": 3517,
+      "vertical_m": 360,
+      "avg_slope_pct": 37,
+      "max_slope_pct": 42,
+      "width_m": 40,
+      "difficulty_note": "【2026-11核对】官方参数（阳光度假村微信公众号2024-01，搜狐转载）：长3517米/宽40米/落差360/平均37°最大42°，原6号半道。",
+      "sources": [
+        "https://m.sohu.com/a/748944009_121124414",
+        "https://m.sohu.com/a/624285868_121124414",
+        "https://m.sohu.com/a/990300156_121124414"
+      ]
+    },
+    {
+      "id": "yabuli-sun-mountain--a3",
+      "resort_id": "yabuli-sun-mountain",
+      "length_m": 860,
+      "vertical_m": 320,
+      "max_slope_pct": 41,
+      "difficulty_note": "【2026-11核对】官方参数（阳光度假村微信公众号2024-01，搜狐转载）：长860米/落差320/最大41°。",
+      "sources": [
+        "https://m.sohu.com/a/748944009_121124414",
+        "https://m.sohu.com/a/624285868_121124414",
+        "https://m.sohu.com/a/990300156_121124414"
+      ]
+    },
+    {
+      "id": "yabuli-sun-mountain--a4",
+      "resort_id": "yabuli-sun-mountain",
+      "length_m": 2736,
+      "vertical_m": 478,
+      "avg_slope_pct": 37,
+      "max_slope_pct": 43,
+      "width_m": 30,
+      "difficulty_note": "【2026-11核对】官方参数（阳光度假村微信公众号2024-01，搜狐转载）：长2736米/宽30米/落差478/平均37°最大43°，原8号道。",
+      "sources": [
+        "https://m.sohu.com/a/748944009_121124414",
+        "https://m.sohu.com/a/624285868_121124414",
+        "https://m.sohu.com/a/990300156_121124414"
+      ]
+    },
+    {
+      "id": "yabuli-sun-mountain--a5",
+      "resort_id": "yabuli-sun-mountain",
+      "vertical_m": 481,
+      "avg_slope_pct": 33,
+      "max_slope_pct": 43,
+      "width_m": 35,
+      "difficulty_note": "【2026-11核对】官方参数（阳光度假村微信公众号2023-01，搜狐转载）：长2700米/宽35米/落差481/平均33°最大43°，原9号道。",
+      "sources": [
+        "https://m.sohu.com/a/748944009_121124414",
+        "https://m.sohu.com/a/624285868_121124414",
+        "https://m.sohu.com/a/990300156_121124414"
+      ]
+    },
+    {
+      "id": "yabuli-sun-mountain--b1",
+      "resort_id": "yabuli-sun-mountain",
+      "length_m": null,
+      "difficulty_note": "【2026-11核对】2026-27官方开放名录列B1红珊瑚为中级道；2023-01官方参数表曾列高级（最大坡度40°/落差280/长1973米），以最新官方分级为准。",
+      "sources": [
+        "https://m.sohu.com/a/748944009_121124414",
+        "https://m.sohu.com/a/624285868_121124414",
+        "https://m.sohu.com/a/990300156_121124414"
+      ]
+    },
+    {
+      "id": "yabuli-sun-mountain--b2",
+      "resort_id": "yabuli-sun-mountain",
+      "length_m": 1973,
+      "vertical_m": 280,
+      "max_slope_pct": 40,
+      "difficulty_note": "【2026-11核对】2023-01官方参数：长1973米/落差280/最大40°（当时列高级）；2026-27官方开放名录列B2黄琥珀为中级道。",
+      "sources": [
+        "https://m.sohu.com/a/748944009_121124414",
+        "https://m.sohu.com/a/624285868_121124414",
+        "https://m.sohu.com/a/990300156_121124414"
+      ]
+    },
+    {
+      "id": "yabuli-sun-mountain--b3",
+      "resort_id": "yabuli-sun-mountain",
+      "length_m": 2072,
+      "vertical_m": 315,
+      "avg_slope_pct": 29,
+      "max_slope_pct": 42,
+      "width_m": 27,
+      "difficulty_note": "【2026-11核对】2023-01官方参数：长2072米/宽27米/落差315/平均29°最大42°（当时列高级）；2026-27官方开放名录列B3绿翡翠为中级道（旗门道）。",
+      "sources": [
+        "https://m.sohu.com/a/748944009_121124414",
+        "https://m.sohu.com/a/624285868_121124414",
+        "https://m.sohu.com/a/990300156_121124414"
+      ]
+    },
+    {
+      "id": "yabuli-sun-mountain--b4",
+      "resort_id": "yabuli-sun-mountain",
+      "length_m": 2202,
+      "vertical_m": 340,
+      "avg_slope_pct": 32,
+      "max_slope_pct": 46,
+      "width_m": 38,
+      "difficulty_note": "【2026-11核对】2023-01官方参数：长2202米/宽38米/落差340/平均32°最大46°（当时列中/高级）；2026-27官方开放名录列B4蓝宝石为中级道。",
+      "sources": [
+        "https://m.sohu.com/a/748944009_121124414",
+        "https://m.sohu.com/a/624285868_121124414",
+        "https://m.sohu.com/a/990300156_121124414"
+      ]
+    },
+    {
+      "id": "yabuli-sun-mountain--b5",
+      "resort_id": "yabuli-sun-mountain",
+      "length_m": 2156,
+      "vertical_m": 362,
+      "avg_slope_pct": 25,
+      "max_slope_pct": 39,
+      "width_m": 30,
+      "difficulty_note": "【2026-11核对】2023-01官方参数：长2156米/宽30米/落差362/平均25°最大39°（当时列中级）；2026-27官方开放名录列B5紫水晶为中级道。",
+      "sources": [
+        "https://m.sohu.com/a/748944009_121124414",
+        "https://m.sohu.com/a/624285868_121124414",
+        "https://m.sohu.com/a/990300156_121124414"
+      ]
+    },
+    {
+      "id": "yabuli-sun-mountain--osm-snow-ribbon",
+      "resort_id": "yabuli-sun-mountain",
+      "name": "Snow Ribbon（OSM英文名）",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "length_m": 2066,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包英文名（https://www.openstreetmap.org/way/747202209），长度按OSM几何实测；官方中文名录（A1-A10/B1-B5）无已核实的对应道名，暂按OSM独立记录，中文名待核实。位于阳光度假村山顶区域。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/747202209"
+      ]
+    },
+    {
+      "id": "yabuli-sun-mountain--osm-mekka-road",
+      "resort_id": "yabuli-sun-mountain",
+      "name": "Mekka Road（OSM英文名）",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "length_m": 1491,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包英文名（https://www.openstreetmap.org/way/640840691），长度按OSM几何实测；官方中文名录（A1-A10/B1-B5）无已核实的对应道名，暂按OSM独立记录，中文名待核实。位于阳光度假村山顶区域。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/640840691"
+      ]
+    },
+    {
+      "id": "yabuli-sun-mountain--osm-mountain-over",
+      "resort_id": "yabuli-sun-mountain",
+      "name": "Mountain over（OSM英文名）",
+      "number": null,
+      "difficulty_official": "advanced",
+      "length_m": 880,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包英文名（https://www.openstreetmap.org/way/640840692），长度按OSM几何实测；官方中文名录（A1-A10/B1-B5）无已核实的对应道名，暂按OSM独立记录，中文名待核实。位于阳光度假村山顶区域。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/640840692"
+      ]
+    },
+    {
+      "id": "yabuli-sun-mountain--osm-sun-mountain",
+      "resort_id": "yabuli-sun-mountain",
+      "name": "Sun Mountain（OSM英文名）",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "length_m": 633,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM众包英文名（https://www.openstreetmap.org/way/640840693），长度按OSM几何实测；官方中文名录（A1-A10/B1-B5）无已核实的对应道名，暂按OSM独立记录，中文名待核实。位于阳光度假村山顶区域。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/640840693"
+      ]
+    }
+  ],
+  "lifts": []
+}

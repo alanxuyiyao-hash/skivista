@@ -1,0 +1,28 @@
+{
+  "resorts": [
+    {
+      "id": "jizhou-international",
+      "note": "【2026-11核对】OSM（2026-11查询，bbox 39.90-40.09/117.27-117.46）未收录该雪场任何piste/aerialway几何；9条雪道记录来自官方/攻略口径，3D建模需另寻地形数据或人工矢量化雪道图。",
+      "sources": [
+        "https://www.openstreetmap.org/#map=15/39.9937/117.3626"
+      ]
+    },
+    {
+      "id": "greatwall-ridge",
+      "note": "【2026-11核对】OSM有7条无名downhill way（几何可用），但无名称/难度标签，无法与官方4条雪道（苜蓿地/小南沟/红柳林/松涛林）自动对应；建模时可按位置人工指派。",
+      "sources": [
+        "https://www.openstreetmap.org/#map=15/41.0057/115.4534"
+      ]
+    },
+    {
+      "id": "panshan",
+      "scale": {
+        "trails_count": null
+      },
+      "note": "【2026-11核对】OSM仅6条无名短way（总长约1622米），无索道、无难度标签；官方雪道名录未查到，已建聚合记录。",
+      "sources": [
+        "https://www.openstreetmap.org/way/1358305207"
+      ]
+    }
+  ]
+}

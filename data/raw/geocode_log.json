@@ -1,0 +1,6911 @@
+{
+  "stats": {
+    "matched": 313,
+    "missing": 119,
+    "kept_existing_wgs84": 20,
+    "converted": 5
+  },
+  "missing": [
+    {
+      "id": "sijiliuyuan",
+      "name": "淮北四季榴园滑雪场",
+      "province": "安徽省"
+    },
+    {
+      "id": "beijing-qiaobo",
+      "name": "北京乔波冰雪世界",
+      "province": "北京市"
+    },
+    {
+      "id": "huabin",
+      "name": "华彬生态园滑雪场",
+      "province": "北京市"
+    },
+    {
+      "id": "wanlong-bayi",
+      "name": "万龙八易滑雪场",
+      "province": "北京市"
+    },
+    {
+      "id": "xuedu",
+      "name": "雪都滑雪场",
+      "province": "北京市"
+    },
+    {
+      "id": "dafengbao",
+      "name": "大风堡滑雪场",
+      "province": "重庆市"
+    },
+    {
+      "id": "fuzhou-zuohai-guangnian",
+      "name": "左海·光年PARK室内真雪滑雪场（福州）",
+      "province": "福建省"
+    },
+    {
+      "id": "xiamen-maluanwan",
+      "name": "厦门集美马銮湾室内滑雪场（规划）",
+      "province": "福建省"
+    },
+    {
+      "id": "xiamen-snowone",
+      "name": "厦门海上世界·雪亦世界",
+      "province": "福建省"
+    },
+    {
+      "id": "baiyin-base",
+      "name": "白银国家雪上项目训练基地",
+      "province": "甘肃省"
+    },
+    {
+      "id": "baolongshan-fenghuangling",
+      "name": "抱龙山凤凰岭滑雪场",
+      "province": "甘肃省"
+    },
+    {
+      "id": "qingjuanshan",
+      "name": "天水青鹃山滑雪场",
+      "province": "甘肃省"
+    },
+    {
+      "id": "wenshushan",
+      "name": "张掖文殊山滑雪场",
+      "province": "甘肃省"
+    },
+    {
+      "id": "lianzhou",
+      "name": "连州户外高山滑雪场（规划名）",
+      "province": "广东省"
+    },
+    {
+      "id": "shenzhen-jinxiu-zhonghua",
+      "name": "锦绣中华室内滑雪场",
+      "province": "广东省"
+    },
+    {
+      "id": "shenzhen-karoo",
+      "name": "卡鲁冰雪世界",
+      "province": "广东省"
+    },
+    {
+      "id": "liuzhou-sunac",
+      "name": "柳州融创雪世界（规划）",
+      "province": "广西壮族自治区"
+    },
+    {
+      "id": "qiyuling",
+      "name": "关岭奇遇岭滑雪场",
+      "province": "贵州省"
+    },
+    {
+      "id": "taiyangping",
+      "name": "太阳坪滑雪场",
+      "province": "贵州省"
+    },
+    {
+      "id": "yunding",
+      "name": "贵阳云顶滑雪场",
+      "province": "贵州省"
+    },
+    {
+      "id": "liuliu-tianyuan",
+      "name": "刘伶田园小镇滑雪场",
+      "province": "河北省"
+    },
+    {
+      "id": "nangaoji",
+      "name": "南高基滑雪场",
+      "province": "河北省"
+    },
+    {
+      "id": "qianxi-fenghuangshan",
+      "name": "迁西凤凰山滑雪场",
+      "province": "河北省"
+    },
+    {
+      "id": "qinhuang-gudao",
+      "name": "秦皇古道滑雪场",
+      "province": "河北省"
+    },
+    {
+      "id": "shuangyanshan",
+      "name": "双龑山滑雪场",
+      "province": "河北省"
+    },
+    {
+      "id": "tiannv-xiaozhen",
+      "name": "天女小镇冰雪运动山谷",
+      "province": "河北省"
+    },
+    {
+      "id": "dahongzhai",
+      "name": "许昌大鸿寨滑雪场",
+      "province": "河南省"
+    },
+    {
+      "id": "dangyangyu",
+      "name": "焦作当阳峪滑雪场",
+      "province": "河南省"
+    },
+    {
+      "id": "linkou-feiyan",
+      "name": "林口飞燕山庄滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "mingren",
+      "name": "伊春名人滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "shihoushan",
+      "name": "石猴山滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "touyizhuang",
+      "name": "头一庄滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "wangyunfeng",
+      "name": "鹤岗望云峰滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "wofoshan",
+      "name": "佳木斯市卧佛山滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "xinhongji",
+      "name": "鑫红骥滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "xuanyangling",
+      "name": "悬羊岭滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "yabuli-xuedu",
+      "name": "亚布力雪都滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "yilan-danqinghu",
+      "name": "依兰丹青湖综合冰雪乐园",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "yingshanhong",
+      "name": "大兴安岭映山红滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "yinhushan",
+      "name": "大庆银湖山滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "yuquan-dongao",
+      "name": "哈尔滨市阿城区玉泉东澳滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "yuquan-luminggu",
+      "name": "玉泉国际狩猎场鹿鸣谷滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "yuquan-shuangxue",
+      "name": "玉泉霜雪滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "yuquan-xingwang",
+      "name": "玉泉兴旺滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "yuquan-yufeng",
+      "name": "哈尔滨玉泉玉峰滑雪场",
+      "province": "黑龙江省"
+    },
+    {
+      "id": "sanjiaoshan",
+      "name": "浠水三角山滑雪场",
+      "province": "湖北省"
+    },
+    {
+      "id": "shennongjia-longjiangping",
+      "name": "神农架龙降坪国际滑雪场",
+      "province": "湖北省"
+    },
+    {
+      "id": "xianning-jihua",
+      "name": "际华冰雪·香城滑雪馆",
+      "province": "湖北省"
+    },
+    {
+      "id": "liuyang-ruixiang",
+      "name": "浏阳瑞翔冰雪世界",
+      "province": "湖南省"
+    },
+    {
+      "id": "qixingshan",
+      "name": "张家界七星山滑雪场",
+      "province": "湖南省"
+    },
+    {
+      "id": "ziquejie",
+      "name": "紫鹊界野外滑雪场",
+      "province": "湖南省"
+    },
+    {
+      "id": "lujiaocun",
+      "name": "鹿角村滑雪场",
+      "province": "吉林省"
+    },
+    {
+      "id": "mantianxing",
+      "name": "延边满天星滑雪场",
+      "province": "吉林省"
+    },
+    {
+      "id": "qilinshan",
+      "name": "麒麟山滑雪场",
+      "province": "吉林省"
+    },
+    {
+      "id": "xianfeng",
+      "name": "仙峰滑雪场",
+      "province": "吉林省"
+    },
+    {
+      "id": "xuexiang-yanbian",
+      "name": "雪乡滑雪场",
+      "province": "吉林省"
+    },
+    {
+      "id": "dajingshan",
+      "name": "徐州大景山滑雪场",
+      "province": "江苏省"
+    },
+    {
+      "id": "dugongshan",
+      "name": "徐州督公山滑雪乐园",
+      "province": "江苏省"
+    },
+    {
+      "id": "huxi-donghai",
+      "name": "东海湖西温泉滑雪场",
+      "province": "江苏省"
+    },
+    {
+      "id": "shuimo-danian",
+      "name": "南京水墨大埝滑雪场",
+      "province": "江苏省"
+    },
+    {
+      "id": "ganzhou-taidi",
+      "name": "赣州泰迪寰球冰雪世界",
+      "province": "江西省"
+    },
+    {
+      "id": "qixingling",
+      "name": "铜鼓七星岭国际滑雪场",
+      "province": "江西省"
+    },
+    {
+      "id": "dalian-xuesiji",
+      "name": "大连雪四季滑雪训练场",
+      "province": "辽宁省"
+    },
+    {
+      "id": "hongxigu",
+      "name": "营口盖州思拉堡虹溪谷滑雪场",
+      "province": "辽宁省"
+    },
+    {
+      "id": "lvyuan-xiaomaju",
+      "name": "铁岭绿园小马驹滑雪场",
+      "province": "辽宁省"
+    },
+    {
+      "id": "shenyang-longzhimeng",
+      "name": "沈阳龙之梦冰雪世界",
+      "province": "辽宁省"
+    },
+    {
+      "id": "dahewan",
+      "name": "日光草原大河湾滑雪场",
+      "province": "内蒙古自治区"
+    },
+    {
+      "id": "hailar-dongshan",
+      "name": "海拉尔东山滑雪场",
+      "province": "内蒙古自治区"
+    },
+    {
+      "id": "jiuchenggong",
+      "name": "九城宫滑雪场",
+      "province": "内蒙古自治区"
+    },
+    {
+      "id": "kunlun",
+      "name": "包头昆仑国际滑雪场",
+      "province": "内蒙古自治区"
+    },
+    {
+      "id": "ouxiang-jiujiu",
+      "name": "通辽欧翔玖玖滑雪场",
+      "province": "内蒙古自治区"
+    },
+    {
+      "id": "helanshan-yanhua",
+      "name": "贺兰山岩画滑雪场",
+      "province": "宁夏回族自治区"
+    },
+    {
+      "id": "mingcuihu",
+      "name": "银川鸣翠湖四季滑雪场",
+      "province": "宁夏回族自治区"
+    },
+    {
+      "id": "yahao",
+      "name": "娅豪国际滑雪场",
+      "province": "宁夏回族自治区"
+    },
+    {
+      "id": "qili-huahai",
+      "name": "民和七里花海滑雪场",
+      "province": "青海省"
+    },
+    {
+      "id": "zhaobishan",
+      "name": "门源照壁山滑雪场",
+      "province": "青海省"
+    },
+    {
+      "id": "dixia-hualang",
+      "name": "沂水地下画廊滑雪场",
+      "province": "山东省"
+    },
+    {
+      "id": "fulaiqing",
+      "name": "浮来青四季滑雪场",
+      "province": "山东省"
+    },
+    {
+      "id": "jinan-zhangqiu",
+      "name": "济南章丘室内滑雪场（规划）",
+      "province": "山东省"
+    },
+    {
+      "id": "tiantai-jimo",
+      "name": "即墨天泰假日温泉滑雪场",
+      "province": "山东省"
+    },
+    {
+      "id": "yuejishan",
+      "name": "月季山滑雪场",
+      "province": "山东省"
+    },
+    {
+      "id": "baimasi",
+      "name": "新世纪白马寺滑雪场",
+      "province": "山西省"
+    },
+    {
+      "id": "caiwei",
+      "name": "采薇庄园四季滑雪场",
+      "province": "山西省"
+    },
+    {
+      "id": "caoxihe",
+      "name": "曹溪河滑雪场",
+      "province": "山西省"
+    },
+    {
+      "id": "delan",
+      "name": "德兰滑雪场",
+      "province": "山西省"
+    },
+    {
+      "id": "dongyishan",
+      "name": "东壹山亚布洛尼滑雪场",
+      "province": "山西省"
+    },
+    {
+      "id": "fengqi",
+      "name": "凤麒滑雪场",
+      "province": "山西省"
+    },
+    {
+      "id": "hongyaxia",
+      "name": "红崖峡谷滑雪场",
+      "province": "山西省"
+    },
+    {
+      "id": "jiurun",
+      "name": "九润滑雪场",
+      "province": "山西省"
+    },
+    {
+      "id": "wolongshan-datong",
+      "name": "大同卧龙山滑雪场",
+      "province": "山西省"
+    },
+    {
+      "id": "wulong",
+      "name": "五龙滑雪场",
+      "province": "山西省"
+    },
+    {
+      "id": "xiaoshizi",
+      "name": "小石子景区滑雪场",
+      "province": "山西省"
+    },
+    {
+      "id": "longquan",
+      "name": "龙泉国际滑雪场",
+      "province": "陕西省"
+    },
+    {
+      "id": "qinling-siji",
+      "name": "秦岭四季滑雪场",
+      "province": "陕西省"
+    },
+    {
+      "id": "xian-jihua",
+      "name": "际华冰雪·西安冰雪中心",
+      "province": "陕西省"
+    },
+    {
+      "id": "ziboshan",
+      "name": "紫柏山国际滑雪场",
+      "province": "陕西省"
+    },
+    {
+      "id": "shanghai-yinqixing",
+      "name": "银七星室内滑雪场",
+      "province": "上海市"
+    },
+    {
+      "id": "qiongqia",
+      "name": "穹恰冰雪大世界",
+      "province": "四川省"
+    },
+    {
+      "id": "shenmulei",
+      "name": "神木垒滑雪场",
+      "province": "四川省"
+    },
+    {
+      "id": "yueba",
+      "name": "月坝滑雪场",
+      "province": "四川省"
+    },
+    {
+      "id": "riduo",
+      "name": "日多滑雪场",
+      "province": "西藏自治区"
+    },
+    {
+      "id": "dushanzi-bingfeng",
+      "name": "独山子冰峰滑雪场",
+      "province": "新疆维吾尔自治区"
+    },
+    {
+      "id": "fuhai-mogui",
+      "name": "福海海上魔鬼城滑雪场",
+      "province": "新疆维吾尔自治区"
+    },
+    {
+      "id": "hongshulin",
+      "name": "新疆红树林国际滑雪度假区",
+      "province": "新疆维吾尔自治区"
+    },
+    {
+      "id": "huocheng-fushoushan",
+      "name": "霍城福寿山滑雪场",
+      "province": "新疆维吾尔自治区"
+    },
+    {
+      "id": "kalajun",
+      "name": "喀拉峻滑雪场",
+      "province": "新疆维吾尔自治区"
+    },
+    {
+      "id": "karamay-longshan",
+      "name": "克拉玛依龙山滑雪场",
+      "province": "新疆维吾尔自治区"
+    },
+    {
+      "id": "sayram-lake",
+      "name": "赛里木湖国际滑雪度假区",
+      "province": "新疆维吾尔自治区"
+    },
+    {
+      "id": "weisite",
+      "name": "维斯特滑雪场",
+      "province": "新疆维吾尔自治区"
+    },
+    {
+      "id": "wenquan-cross",
+      "name": "温泉越野滑雪场",
+      "province": "新疆维吾尔自治区"
+    },
+    {
+      "id": "wuqia-yunfeng",
+      "name": "乌恰县云峰滑雪场",
+      "province": "新疆维吾尔自治区"
+    },
+    {
+      "id": "yiligedai",
+      "name": "伊力格代滑雪场",
+      "province": "新疆维吾尔自治区"
+    },
+    {
+      "id": "qixingxue",
+      "name": "香格里拉七星雪滑雪场",
+      "province": "云南省"
+    },
+    {
+      "id": "hangzhou-xuejixing",
+      "name": "雪极星城市滑雪中心",
+      "province": "浙江省"
+    },
+    {
+      "id": "huzhou-longzhimeng",
+      "name": "太湖龙之梦冰雪世界",
+      "province": "浙江省"
+    },
+    {
+      "id": "lishui-nanminghu",
+      "name": "丽水莲都南明湖冰雪大世界",
+      "province": "浙江省"
+    },
+    {
+      "id": "taizhou-tiantaishan",
+      "name": "绿城天台山雪乐园",
+      "province": "浙江省"
+    },
+    {
+      "id": "wenzhou-qite",
+      "name": "温州鹿城奇特冰雪乐园",
+      "province": "浙江省"
+    },
+    {
+      "id": "wenzhou-zhongti",
+      "name": "温州中体冰雪城",
+      "province": "浙江省"
+    }
+  ],
+  "log": [
+    {
+      "id": "dabieshan",
+      "name": "安徽大别山滑雪乐园",
+      "province": "安徽省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "安徽大别山滑雪乐园",
+      "chosen": {
+        "name": "大别山滑雪乐园",
+        "state": "安徽省",
+        "city": "石关乡",
+        "lat": 30.9857928,
+        "lng": 116.4066536,
+        "osm": "node/9408983732"
+      }
+    },
+    {
+      "id": "hefei-hotsnow",
+      "name": "合肥热雪奇迹（在建）",
+      "province": "安徽省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "热雪奇迹",
+        "state": "",
+        "city": "",
+        "lat": 23.4294246,
+        "lng": 113.2262516,
+        "osm": "relation/11612375"
+      }
+    },
+    {
+      "id": "lianhuashan-jinzhai",
+      "name": "金寨莲花山滑雪场",
+      "province": "安徽省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "长春莲花山滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 43.8585958,
+        "lng": 125.7313406,
+        "osm": "way/1333161786"
+      }
+    },
+    {
+      "id": "sijiliuyuan",
+      "name": "淮北四季榴园滑雪场",
+      "province": "安徽省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "tianzhushan",
+      "name": "天柱山滑雪胜地",
+      "province": "安徽省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "天柱山滑雪胜地",
+      "chosen": {
+        "name": "天柱山滑雪胜地",
+        "state": "安徽省",
+        "city": "潜山市",
+        "lat": 30.7765024,
+        "lng": 116.4290108,
+        "osm": "way/1150933778"
+      }
+    },
+    {
+      "id": "badaling",
+      "name": "八达岭滑雪场",
+      "province": "北京市",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "八达岭滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 40.3461017,
+        "lng": 115.9520036,
+        "osm": "way/1243966309"
+      }
+    },
+    {
+      "id": "beijing-qiaobo",
+      "name": "北京乔波冰雪世界",
+      "province": "北京市",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "guojia-gaoshan",
+      "name": "国家高山滑雪中心",
+      "province": "北京市",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "国家高山滑雪中心",
+        "state": "",
+        "city": "",
+        "lat": 40.5419831,
+        "lng": 115.8019159,
+        "osm": "way/997113561"
+      }
+    },
+    {
+      "id": "huabin",
+      "name": "华彬生态园滑雪场",
+      "province": "北京市",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "huaibei-lianhuashan",
+      "name": "北京怀北国际滑雪场",
+      "province": "北京市",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "jingzhihu",
+      "name": "静之湖滑雪场",
+      "province": "北京市",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "静之湖滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 40.2506381,
+        "lng": 116.428879,
+        "osm": "way/1355950585"
+      }
+    },
+    {
+      "id": "jundushan",
+      "name": "北京军都山滑雪场",
+      "province": "北京市",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "lianhuashan-shunyi",
+      "name": "北京莲花山滑雪场",
+      "province": "北京市",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "长春莲花山滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 43.8585958,
+        "lng": 125.7313406,
+        "osm": "way/1333161786"
+      }
+    },
+    {
+      "id": "nanshan",
+      "name": "北京南山滑雪场",
+      "province": "北京市",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "shijinglong",
+      "name": "万科石京龙滑雪场",
+      "province": "北京市",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "万科石京龙滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 40.5265247,
+        "lng": 115.9624626,
+        "osm": "way/958363389"
+      }
+    },
+    {
+      "id": "wanlong-bayi",
+      "name": "万龙八易滑雪场",
+      "province": "北京市",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "xishan",
+      "name": "西山滑雪场",
+      "province": "北京市",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "西山滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 40.0321945,
+        "lng": 116.1514073,
+        "osm": "way/1355950571"
+      }
+    },
+    {
+      "id": "xuedu",
+      "name": "雪都滑雪场",
+      "province": "北京市",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yunfoshan",
+      "name": "云佛山滑雪场",
+      "province": "北京市",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "云佛山滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 40.4715645,
+        "lng": 116.8760012,
+        "osm": "way/998811773"
+      }
+    },
+    {
+      "id": "yunju",
+      "name": "云居滑雪场",
+      "province": "北京市",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "云居滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 39.596685,
+        "lng": 115.7658313,
+        "osm": "way/1125982668"
+      }
+    },
+    {
+      "id": "yuyang",
+      "name": "北京渔阳国际滑雪场",
+      "province": "北京市",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "chongqing-hotsnow",
+      "name": "重庆热雪奇迹",
+      "province": "重庆市",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "热雪奇迹",
+        "state": "",
+        "city": "",
+        "lat": 23.4294246,
+        "lng": 113.2262516,
+        "osm": "relation/11612375"
+      }
+    },
+    {
+      "id": "dafengbao",
+      "name": "大风堡滑雪场",
+      "province": "重庆市",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "hongchiba",
+      "name": "红池坝国际滑雪度假村",
+      "province": "重庆市",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "红池坝",
+      "chosen": {
+        "name": "红池坝镇",
+        "state": "重庆市",
+        "city": "红池坝镇",
+        "lat": 31.5241497,
+        "lng": 108.8684074,
+        "osm": "node/5385033642"
+      }
+    },
+    {
+      "id": "jinfoshan",
+      "name": "金佛山滑雪场",
+      "province": "重庆市",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "重庆市 金佛山",
+      "chosen": {
+        "name": "金佛山",
+        "state": "重庆市",
+        "city": "头渡镇",
+        "lat": 29.0344318,
+        "lng": 107.1926863,
+        "osm": "node/3929901978"
+      }
+    },
+    {
+      "id": "maocaoba",
+      "name": "茅草坝滑雪场",
+      "province": "重庆市",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "茅草坝滑雪场",
+      "chosen": {
+        "name": "茅草坝滑雪场",
+        "state": "重庆市",
+        "city": "奉节县",
+        "lat": 30.7230111,
+        "lng": 109.5826601,
+        "osm": "way/1359293503"
+      }
+    },
+    {
+      "id": "nantianhu",
+      "name": "南天湖国际滑雪场",
+      "province": "重庆市",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "重庆市 南天湖",
+      "chosen": {
+        "name": "南天湖镇",
+        "state": "重庆市",
+        "city": "南天湖镇",
+        "lat": 29.7005924,
+        "lng": 107.9204561,
+        "osm": "relation/21534567"
+      }
+    },
+    {
+      "id": "xiannvshan",
+      "name": "仙女山滑雪场",
+      "province": "重庆市",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "仙女山滑雪场",
+      "chosen": {
+        "name": "仙女山滑雪场",
+        "state": "重庆市",
+        "city": "武隆区",
+        "lat": 29.4740477,
+        "lng": 107.7187652,
+        "osm": "way/1359291274"
+      }
+    },
+    {
+      "id": "yunyang-longgang",
+      "name": "云阳龙缸滑雪场",
+      "province": "重庆市",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "云阳龙缸滑雪场",
+      "chosen": {
+        "name": "云阳龙缸滑雪场",
+        "state": "重庆市",
+        "city": "云阳县",
+        "lat": 30.598482,
+        "lng": 108.9216409,
+        "osm": "way/1359298848"
+      }
+    },
+    {
+      "id": "fuzhou-zuohai-guangnian",
+      "name": "左海·光年PARK室内真雪滑雪场（福州）",
+      "province": "福建省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "hubei-ningde",
+      "name": "宁德虎贝滑雪场",
+      "province": "福建省",
+      "status": "matched",
+      "method": "photon-pass3",
+      "query": "虎贝",
+      "chosen": {
+        "name": "虎贝矿区",
+        "state": "福建省",
+        "city": "蕉城区",
+        "lat": 26.7759708,
+        "lng": 119.2558988,
+        "osm": "W/390940640"
+      }
+    },
+    {
+      "id": "jinraoshan",
+      "name": "建宁金铙山滑雪场",
+      "province": "福建省",
+      "status": "matched",
+      "method": "nominatim-pass4",
+      "query": "白石顶",
+      "chosen": {
+        "name": "白石顶",
+        "state": "福建省",
+        "city": "建宁县",
+        "lat": 26.7571208,
+        "lng": 116.9300223,
+        "osm": "node/5040264197"
+      }
+    },
+    {
+      "id": "xiamen-maluanwan",
+      "name": "厦门集美马銮湾室内滑雪场（规划）",
+      "province": "福建省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "xiamen-snowone",
+      "name": "厦门海上世界·雪亦世界",
+      "province": "福建省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "baiyin-base",
+      "name": "白银国家雪上项目训练基地",
+      "province": "甘肃省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "baolongshan-fenghuangling",
+      "name": "抱龙山凤凰岭滑雪场",
+      "province": "甘肃省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "daqingshan",
+      "name": "兰州安宁大青山滑雪场",
+      "province": "甘肃省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "兰州市 兰州安宁大青山",
+      "chosen": {
+        "name": "大青山",
+        "state": "甘肃省",
+        "city": "安宁区",
+        "lat": 36.1238715,
+        "lng": 103.7222886,
+        "osm": "node/6530455537"
+      }
+    },
+    {
+      "id": "longshan",
+      "name": "龙山国际滑雪场",
+      "province": "甘肃省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "兰州龙山",
+      "chosen": {
+        "name": "兰州",
+        "state": "甘肃省",
+        "city": "兰州市",
+        "lat": 36.034178,
+        "lng": 103.8485056,
+        "osm": "node/269826006"
+      }
+    },
+    {
+      "id": "qilianshan",
+      "name": "张掖祁连山国际滑雪场",
+      "province": "甘肃省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "张掖市 张掖祁连山",
+      "chosen": {
+        "name": "祁连山",
+        "state": "甘肃省",
+        "city": "康乐镇",
+        "lat": 38.3619966,
+        "lng": 99.8691655,
+        "osm": "node/2036588867"
+      }
+    },
+    {
+      "id": "qingjuanshan",
+      "name": "天水青鹃山滑雪场",
+      "province": "甘肃省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "songmingyan",
+      "name": "松鸣岩国际滑雪场",
+      "province": "甘肃省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "松鸣岩国际滑雪场",
+      "chosen": {
+        "name": "松鸣岩国际滑雪场",
+        "state": "甘肃省",
+        "city": "松鸣镇",
+        "lat": 35.2619851,
+        "lng": 103.4023989,
+        "osm": "way/695951178"
+      }
+    },
+    {
+      "id": "taerwan",
+      "name": "武威塔儿湾滑雪场",
+      "province": "甘肃省",
+      "status": "matched",
+      "method": "nominatim-pass4",
+      "query": "塔儿湾",
+      "chosen": {
+        "name": "塔儿湾",
+        "state": "甘肃省",
+        "city": "合水县",
+        "lat": 36.1031,
+        "lng": 108.477,
+        "osm": "node/4793902620"
+      }
+    },
+    {
+      "id": "wenshushan",
+      "name": "张掖文殊山滑雪场",
+      "province": "甘肃省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "wushaoling",
+      "name": "天祝乌鞘岭国际滑雪场",
+      "province": "甘肃省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "天祝乌鞘岭国际滑雪场",
+      "chosen": {
+        "name": "乌鞘岭国际滑雪场",
+        "state": "甘肃省",
+        "city": "抓喜秀龙镇 བཀྲ་ཤིས་ཕྱུག་ལུང་གྲོང་རྡལ།",
+        "lat": 37.1737327,
+        "lng": 102.851158,
+        "osm": "node/6926956938"
+      }
+    },
+    {
+      "id": "xinglongshan",
+      "name": "兰州兴隆山滑雪场",
+      "province": "甘肃省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "兰州兴隆山滑雪场",
+      "chosen": {
+        "name": "兴隆山滑雪场",
+        "state": "甘肃省",
+        "city": "榆中县",
+        "lat": 35.8158364,
+        "lng": 104.0795442,
+        "osm": "way/407720449"
+      }
+    },
+    {
+      "id": "xuanbi",
+      "name": "嘉峪关悬壁长城四季滑雪场",
+      "province": "甘肃省",
+      "status": "matched",
+      "method": "photon-pass3",
+      "query": "悬壁",
+      "chosen": {
+        "name": "悬壁长城",
+        "state": "甘肃省",
+        "city": "嘉峪关市",
+        "lat": 39.8518051,
+        "lng": 98.1764545,
+        "osm": "N/4258759191"
+      }
+    },
+    {
+      "id": "guangzhou-hotsnow",
+      "name": "广州热雪奇迹",
+      "province": "广东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "广州热雪奇迹",
+      "chosen": {
+        "name": "热雪奇迹",
+        "state": "广东省",
+        "city": "广州市",
+        "lat": 23.4297571,
+        "lng": 113.2263755,
+        "osm": "relation/11612375"
+      }
+    },
+    {
+      "id": "lianzhou",
+      "name": "连州户外高山滑雪场（规划名）",
+      "province": "广东省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "shenzhen-alps",
+      "name": "世界之窗阿尔卑斯冰雪世界",
+      "province": "广东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "深圳市 阿尔卑斯冰雪世界",
+      "chosen": {
+        "name": "阿尔卑斯冰雪世界",
+        "state": "广东省",
+        "city": "南山区",
+        "lat": 22.5373647,
+        "lng": 113.9678121,
+        "osm": "way/264350257"
+      }
+    },
+    {
+      "id": "shenzhen-jinxiu-zhonghua",
+      "name": "锦绣中华室内滑雪场",
+      "province": "广东省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "shenzhen-karoo",
+      "name": "卡鲁冰雪世界",
+      "province": "广东省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "shenzhen-qianhai-huafa",
+      "name": "深圳前海华发冰雪世界",
+      "province": "广东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "深圳前海华发冰雪世界",
+      "chosen": {
+        "name": "深圳前海华发冰雪世界",
+        "state": "广东省",
+        "city": "宝安区",
+        "lat": 22.7157734,
+        "lng": 113.766717,
+        "osm": "way/669623937"
+      }
+    },
+    {
+      "id": "liuzhou-sunac",
+      "name": "柳州融创雪世界（规划）",
+      "province": "广西壮族自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "nanning-wanda-milun",
+      "name": "南宁万达米伦滑雪场",
+      "province": "广西壮族自治区",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "南宁万达米伦滑雪场",
+      "chosen": {
+        "name": "米伦滑雪场",
+        "state": "广西壮族自治区",
+        "city": "南宁市",
+        "lat": 22.7709079,
+        "lng": 108.4274756,
+        "osm": "way/1574164019"
+      }
+    },
+    {
+      "id": "tianhu",
+      "name": "桂林全州天湖滑雪场",
+      "province": "广西壮族自治区",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "桂林全州天湖滑雪场",
+      "chosen": {
+        "name": "天湖滑雪场",
+        "state": "广西壮族自治区",
+        "city": "全州县",
+        "lat": 26.1425559,
+        "lng": 110.9007419,
+        "osm": "node/9409016224"
+      }
+    },
+    {
+      "id": "wuzhou-xuelifang",
+      "name": "启迪鸿星梧州雪立方冰雪世界",
+      "province": "广西壮族自治区",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "梧州市 梧州雪立方",
+      "chosen": {
+        "name": "雪立方冰雪世界",
+        "state": "广西壮族自治区",
+        "city": "龙圩区",
+        "lat": 23.3933687,
+        "lng": 111.2410603,
+        "osm": "way/1307038265"
+      }
+    },
+    {
+      "id": "yulin-xueleyuan",
+      "name": "大容山·雪乐源滑雪馆",
+      "province": "广西壮族自治区",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "玉林大容山",
+      "chosen": {
+        "name": "大容山",
+        "state": "广西壮族自治区",
+        "city": "兴业县",
+        "lat": 22.8563769,
+        "lng": 110.197782,
+        "osm": "node/4560473548"
+      }
+    },
+    {
+      "id": "daloushan",
+      "name": "大娄山滑雪场",
+      "province": "贵州省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "遵义市 大娄山",
+      "chosen": {
+        "name": "大娄山",
+        "state": "贵州省",
+        "city": "遵义市",
+        "lat": 27.9990437,
+        "lng": 106.7965174,
+        "osm": "node/11252336194"
+      }
+    },
+    {
+      "id": "qiyuling",
+      "name": "关岭奇遇岭滑雪场",
+      "province": "贵州省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "taiyangping",
+      "name": "太阳坪滑雪场",
+      "province": "贵州省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "wumeng",
+      "name": "乌蒙滑雪场",
+      "province": "贵州省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "乌蒙滑雪场",
+      "chosen": {
+        "name": "乌蒙滑雪场",
+        "state": "贵州省",
+        "city": "六盘水市",
+        "lat": 26.1575073,
+        "lng": 104.6113731,
+        "osm": "way/1550194311"
+      }
+    },
+    {
+      "id": "yunding",
+      "name": "贵阳云顶滑雪场",
+      "province": "贵州省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yushe",
+      "name": "玉舍雪山滑雪场",
+      "province": "贵州省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "玉舍",
+      "chosen": {
+        "name": "玉舍镇",
+        "state": "贵州省",
+        "city": "六盘水市",
+        "lat": 26.4938001,
+        "lng": 104.772766,
+        "osm": "node/5549746428"
+      }
+    },
+    {
+      "id": "cuiyunshan-galaxy",
+      "name": "翠云山银河滑雪场",
+      "province": "河北省",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "duolemeidi",
+      "name": "多乐美地滑雪场",
+      "province": "河北省",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "foshan-yongnian",
+      "name": "佛山滑雪场",
+      "province": "河北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "邯郸市 永年佛山滑雪场",
+      "chosen": {
+        "name": "邯郸佛山滑雪场",
+        "state": "河北省",
+        "city": "邯郸市",
+        "lat": 36.7233201,
+        "lng": 114.3617665,
+        "osm": "way/1358334353"
+      }
+    },
+    {
+      "id": "fulong",
+      "name": "富龙滑雪场",
+      "province": "河北省",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "genting-secret-garden",
+      "name": "云顶滑雪公园",
+      "province": "河北省",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "greatwall-ridge",
+      "name": "长城岭滑雪场",
+      "province": "河北省",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "jinshanling",
+      "name": "金山岭国际滑雪场",
+      "province": "河北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "承德市 金山岭",
+      "chosen": {
+        "name": "金山岭",
+        "state": "河北省",
+        "city": "承德市",
+        "lat": 40.6847391,
+        "lng": 117.2367507,
+        "osm": "node/380495799"
+      }
+    },
+    {
+      "id": "langyashan",
+      "name": "狼牙山滑雪场",
+      "province": "河北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "狼牙山滑雪场",
+      "chosen": {
+        "name": "狼牙山滑雪场",
+        "state": "河北省",
+        "city": "保定市",
+        "lat": 39.1269914,
+        "lng": 115.2545497,
+        "osm": "way/1354178741"
+      }
+    },
+    {
+      "id": "liuliu-tianyuan",
+      "name": "刘伶田园小镇滑雪场",
+      "province": "河北省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "nangaoji",
+      "name": "南高基滑雪场",
+      "province": "河北省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "qianxi-fenghuangshan",
+      "name": "迁西凤凰山滑雪场",
+      "province": "河北省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "qingliangshan-jingxing",
+      "name": "清凉山滑雪场",
+      "province": "河北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "清凉山滑雪场",
+      "chosen": {
+        "name": "清凉山滑雪场",
+        "state": "河北省",
+        "city": "井陉矿区",
+        "lat": 38.0697435,
+        "lng": 114.0142827,
+        "osm": "way/1358326145"
+      }
+    },
+    {
+      "id": "qinhuang-gudao",
+      "name": "秦皇古道滑雪场",
+      "province": "河北省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "qishan",
+      "name": "七山滑雪度假区",
+      "province": "河北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "保定市 涞源七山滑雪场",
+      "chosen": {
+        "name": "涞源七山滑雪场",
+        "state": "河北省",
+        "city": "涞源县",
+        "lat": 39.3238814,
+        "lng": 114.675873,
+        "osm": "way/1347762380"
+      }
+    },
+    {
+      "id": "saibei",
+      "name": "塞北滑雪场",
+      "province": "河北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "塞北滑雪场",
+      "chosen": {
+        "name": "塞北滑雪场",
+        "state": "河北省",
+        "city": "张家口市",
+        "lat": 40.8410698,
+        "lng": 115.3625512,
+        "osm": "way/533580381"
+      }
+    },
+    {
+      "id": "shixuechuan",
+      "name": "拾雪川滑雪场",
+      "province": "河北省",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "shuangyanshan",
+      "name": "双龑山滑雪场",
+      "province": "河北省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "taipinghe",
+      "name": "太平河滑雪场",
+      "province": "河北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "石家庄市 太平河",
+      "chosen": {
+        "name": "太平河",
+        "state": "河北省",
+        "city": "石家庄市",
+        "lat": 38.0879836,
+        "lng": 114.3515301,
+        "osm": "way/261718622"
+      }
+    },
+    {
+      "id": "thaiwoo",
+      "name": "太舞滑雪小镇",
+      "province": "河北省",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "tiannv-xiaozhen",
+      "name": "天女小镇冰雪运动山谷",
+      "province": "河北省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "wandashan",
+      "name": "弯道山滑雪场",
+      "province": "河北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "唐山市 弯道山",
+      "chosen": {
+        "name": "弯道山",
+        "state": "河北省",
+        "city": "唐山市",
+        "lat": 39.6691238,
+        "lng": 118.2051631,
+        "osm": "node/5059428939"
+      }
+    },
+    {
+      "id": "wanlong",
+      "name": "万龙滑雪场",
+      "province": "河北省",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "xibaipo-wenquan",
+      "name": "西柏坡温泉滑雪场",
+      "province": "河北省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "平山西柏坡",
+      "chosen": {
+        "name": "西柏坡",
+        "state": "河北省",
+        "city": "石家庄市",
+        "lat": 38.2616068,
+        "lng": 114.0831336,
+        "osm": "node/3628286804"
+      }
+    },
+    {
+      "id": "xibu-changqing",
+      "name": "西部长青滑雪场",
+      "province": "河北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "西部长青滑雪场",
+      "chosen": {
+        "name": "西部长青滑雪场",
+        "state": "河北省",
+        "city": "鹿泉区",
+        "lat": 38.0286639,
+        "lng": 114.2915302,
+        "osm": "way/1358331058"
+      }
+    },
+    {
+      "id": "xinxueguo",
+      "name": "新雪国滑雪场",
+      "province": "河北省",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "xueruyi",
+      "name": "雪如意滑雪场",
+      "province": "河北省",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yanshan",
+      "name": "滦州研山滑雪场",
+      "province": "河北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "唐山市 滦州研山",
+      "chosen": {
+        "name": "研山风景区",
+        "state": "河北省",
+        "city": "唐山市",
+        "lat": 39.7014617,
+        "lng": 118.7599429,
+        "osm": "way/525487847"
+      }
+    },
+    {
+      "id": "yuanbaoshan",
+      "name": "承德元宝山滑雪场",
+      "province": "河北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "承德元宝山滑雪场",
+      "chosen": {
+        "name": "承德元宝山滑雪场",
+        "state": "河北省",
+        "city": "承德市",
+        "lat": 40.9770768,
+        "lng": 117.8623207,
+        "osm": "way/1358328910"
+      }
+    },
+    {
+      "id": "yulongwan",
+      "name": "玉龙湾滑雪场",
+      "province": "河北省",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "zhengding-hotsnow",
+      "name": "正定热雪奇迹",
+      "province": "河北省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "热雪奇迹",
+        "state": "",
+        "city": "",
+        "lat": 23.4294246,
+        "lng": 113.2262516,
+        "osm": "relation/11612375"
+      }
+    },
+    {
+      "id": "ziyunshan",
+      "name": "紫云山滑雪场",
+      "province": "河北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "紫云山滑雪场",
+      "chosen": {
+        "name": "紫云山滑雪场",
+        "state": "河北省",
+        "city": "秦皇岛市",
+        "lat": 40.0225271,
+        "lng": 119.5947329,
+        "osm": "way/1202227601"
+      }
+    },
+    {
+      "id": "baiyunshan-songxian",
+      "name": "洛阳白云山滑雪场",
+      "province": "河南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "洛阳市 洛阳白云山",
+      "chosen": {
+        "name": "白云山",
+        "state": "河南省",
+        "city": "洛阳市",
+        "lat": 33.683709,
+        "lng": 111.8298605,
+        "osm": "node/11350793660"
+      }
+    },
+    {
+      "id": "dahongzhai",
+      "name": "许昌大鸿寨滑雪场",
+      "province": "河南省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "dangyangyu",
+      "name": "焦作当阳峪滑雪场",
+      "province": "河南省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "funiushan",
+      "name": "洛阳伏牛山滑雪度假乐园",
+      "province": "河南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "洛阳市 伏牛山滑雪场",
+      "chosen": {
+        "name": "伏牛山滑雪场",
+        "state": "河南省",
+        "city": "洛阳市",
+        "lat": 33.7385844,
+        "lng": 111.4748247,
+        "osm": "way/1354190073"
+      }
+    },
+    {
+      "id": "ganshan",
+      "name": "三门峡甘山滑雪场",
+      "province": "河南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "三门峡市 三门峡甘山",
+      "chosen": {
+        "name": "甘山路",
+        "state": "河南省",
+        "city": "张湾乡",
+        "lat": 34.7658665,
+        "lng": 111.1476052,
+        "osm": "way/481492340"
+      }
+    },
+    {
+      "id": "laojieling",
+      "name": "南阳老界岭滑雪场",
+      "province": "河南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "南阳老界岭滑雪场",
+      "chosen": {
+        "name": "老界岭滑雪场",
+        "state": "河南省",
+        "city": "南阳市",
+        "lat": 33.6269765,
+        "lng": 111.6828707,
+        "osm": "way/1358524193"
+      }
+    },
+    {
+      "id": "qifengshan",
+      "name": "七峰山滑雪场",
+      "province": "河南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "南阳市 七峰山",
+      "chosen": {
+        "name": "七峰山",
+        "state": "河南省",
+        "city": "南阳市",
+        "lat": 33.3978042,
+        "lng": 112.9769488,
+        "osm": "node/6774584852"
+      }
+    },
+    {
+      "id": "songding",
+      "name": "中岳嵩顶滑雪度假区",
+      "province": "河南省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "巩义嵩顶滑雪场",
+      "chosen": {
+        "name": "嵩顶滑雪场",
+        "state": "河南省",
+        "city": "巩义市",
+        "lat": 34.5332982,
+        "lng": 112.9995353,
+        "osm": "way/1358520412"
+      }
+    },
+    {
+      "id": "songshan-dengfeng",
+      "name": "嵩山滑雪滑草场",
+      "province": "河南省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "登封嵩山",
+      "chosen": {
+        "name": "嵩山壹号",
+        "state": "河南省",
+        "city": "登封市",
+        "lat": 34.467929,
+        "lng": 113.0442636,
+        "osm": "way/968804135"
+      }
+    },
+    {
+      "id": "taihangshan-linzhou",
+      "name": "林州太行山国际滑雪场",
+      "province": "河南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "安阳市 林州太行山",
+      "chosen": {
+        "name": "南太行山隧道",
+        "state": "河南省",
+        "city": "",
+        "lat": 36.2721381,
+        "lng": 113.7323141,
+        "osm": "way/258566245"
+      }
+    },
+    {
+      "id": "taohuayu",
+      "name": "郑州桃花峪滑雪场",
+      "province": "河南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "郑州桃花峪滑雪场",
+      "chosen": {
+        "name": "桃花峪滑雪场",
+        "state": "河南省",
+        "city": "荥阳市",
+        "lat": 34.9525096,
+        "lng": 113.482812,
+        "osm": "way/1374661233"
+      }
+    },
+    {
+      "id": "tianlongchi",
+      "name": "鲁山天龙池滑雪世界",
+      "province": "河南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "平顶山市 天龙池滑雪场",
+      "chosen": {
+        "name": "天龙池滑雪场",
+        "state": "河南省",
+        "city": "平顶山市",
+        "lat": 33.7475203,
+        "lng": 112.3067607,
+        "osm": "way/1358522784"
+      }
+    },
+    {
+      "id": "wangwushan",
+      "name": "济源王屋山滑雪场",
+      "province": "河南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "济源王屋山滑雪场",
+      "chosen": {
+        "name": "王屋山滑雪场",
+        "state": "河南省",
+        "city": "济源市",
+        "lat": 35.1603615,
+        "lng": 112.3117331,
+        "osm": "way/1358524197"
+      }
+    },
+    {
+      "id": "wanxianshan",
+      "name": "新乡万仙山滑雪场",
+      "province": "河南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "新乡市 新乡万仙山",
+      "chosen": {
+        "name": "万仙山",
+        "state": "河南省",
+        "city": "辉县市",
+        "lat": 35.7294749,
+        "lng": 113.7241912,
+        "osm": "node/3807158211"
+      }
+    },
+    {
+      "id": "wulongshan",
+      "name": "新乡五龙山滑雪场",
+      "province": "河南省",
+      "status": "matched",
+      "method": "photon-pass3",
+      "query": "五龙山响水河",
+      "chosen": {
+        "name": "五龙山响水河游乐园",
+        "state": "河南省",
+        "city": "辉县市",
+        "lat": 35.4980185,
+        "lng": 113.8626911,
+        "osm": "W/704656217"
+      }
+    },
+    {
+      "id": "yaoshan",
+      "name": "尧山滑雪乐园",
+      "province": "河南省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "尧山",
+      "chosen": {
+        "name": "尧山",
+        "state": "河南省",
+        "city": "平顶山市",
+        "lat": 33.7202826,
+        "lng": 112.2444462,
+        "osm": "node/6798951393"
+      }
+    },
+    {
+      "id": "yuanrenshan",
+      "name": "猿人山滑雪场",
+      "province": "河南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "南阳市 猿人山",
+      "chosen": {
+        "name": "南召猿人山滑雪场",
+        "state": "河南省",
+        "city": "南召县",
+        "lat": 33.6938644,
+        "lng": 112.296586,
+        "osm": "way/1358348292"
+      }
+    },
+    {
+      "id": "aoqiwan",
+      "name": "敖其湾滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "佳木斯市 敖其湾",
+      "chosen": {
+        "name": "敖其湾赫哲族特色公园",
+        "state": "黑龙江省",
+        "city": "敖其镇",
+        "lat": 46.7519365,
+        "lng": 130.1214332,
+        "osm": "way/1309021724"
+      }
+    },
+    {
+      "id": "aoyue-nianzishan",
+      "name": "奥悦碾子山国际滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "齐齐哈尔碾子山",
+      "chosen": {
+        "name": "碾子山",
+        "state": "黑龙江省",
+        "city": "碾子山区",
+        "lat": 47.5134285,
+        "lng": 122.8764486,
+        "osm": "node/1595854629"
+      }
+    },
+    {
+      "id": "bachagou",
+      "name": "兰西八岔沟滑雪度假小镇",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "photon-pass3",
+      "query": "八岔沟",
+      "chosen": {
+        "name": "八岔沟",
+        "state": "",
+        "city": "北京市",
+        "lat": 40.0078892,
+        "lng": 116.1777543,
+        "osm": "W/974041623"
+      }
+    },
+    {
+      "id": "bingxue-dashijie",
+      "name": "哈尔滨冰雪大世界滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "哈尔滨市 哈尔滨冰雪大世界",
+      "chosen": {
+        "name": "哈尔滨冰雪大世界",
+        "state": "黑龙江省",
+        "city": "哈尔滨市",
+        "lat": 45.7753381,
+        "lng": 126.5564228,
+        "osm": "way/350536247"
+      }
+    },
+    {
+      "id": "guangdian",
+      "name": "广电滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "哈尔滨市 广电",
+      "chosen": {
+        "name": "龙江广电",
+        "state": "黑龙江省",
+        "city": "哈尔滨市",
+        "lat": 45.6979674,
+        "lng": 126.5885472,
+        "osm": "way/1204720733"
+      }
+    },
+    {
+      "id": "harbin-hotsnow",
+      "name": "哈尔滨热雪奇迹",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "热雪奇迹",
+        "state": "",
+        "city": "",
+        "lat": 23.4294246,
+        "lng": 113.2262516,
+        "osm": "relation/11612375"
+      }
+    },
+    {
+      "id": "honghegu",
+      "name": "红河谷国际滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "黑河市 红河谷",
+      "chosen": {
+        "name": "黑河红河谷国际滑雪场",
+        "state": "黑龙江省",
+        "city": "幸福乡",
+        "lat": 50.2922075,
+        "lng": 127.3292282,
+        "osm": "node/13323622901"
+      }
+    },
+    {
+      "id": "huaguoshan",
+      "name": "花果山滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "哈尔滨市 花果山",
+      "chosen": {
+        "name": "花果山",
+        "state": "黑龙江省",
+        "city": "阿城区",
+        "lat": 45.3904312,
+        "lng": 127.1203641,
+        "osm": "node/5848992471"
+      }
+    },
+    {
+      "id": "huatian-wujimi",
+      "name": "哈尔滨华天乌吉密滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "乌吉密",
+      "chosen": {
+        "name": "乌吉密",
+        "state": "黑龙江省",
+        "city": "尚志市",
+        "lat": 45.2205097,
+        "lng": 127.843794,
+        "osm": "node/6200921463"
+      }
+    },
+    {
+      "id": "jihua-changshoushan",
+      "name": "吉华长寿山滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "吉华长寿山滑雪场",
+      "chosen": {
+        "name": "吉华长寿山滑雪场",
+        "state": "黑龙江省",
+        "city": "宾县",
+        "lat": 45.6175442,
+        "lng": 127.2486247,
+        "osm": "way/1007213246"
+      }
+    },
+    {
+      "id": "jixi-dongzhiwuyuan",
+      "name": "鸡西动植物园滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "鸡西市 鸡西动植物园",
+      "chosen": {
+        "name": "鸡西动植物园",
+        "state": "黑龙江省",
+        "city": "鸡冠区",
+        "lat": 45.301204,
+        "lng": 130.8930911,
+        "osm": "way/551168940"
+      }
+    },
+    {
+      "id": "linkou",
+      "name": "牡丹江林口滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "牡丹江市 牡丹江林口",
+      "chosen": {
+        "name": "林口县",
+        "state": "黑龙江省",
+        "city": "林口县",
+        "lat": 45.4427775,
+        "lng": 130.0904711,
+        "osm": "relation/2756893"
+      }
+    },
+    {
+      "id": "linkou-feiyan",
+      "name": "林口飞燕山庄滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "longzhu-erlongshan",
+      "name": "龙珠二龙山滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "二龙山",
+      "chosen": {
+        "name": "二龙山",
+        "state": "黑龙江省",
+        "city": "哈尔滨市",
+        "lat": 45.7117513,
+        "lng": 127.4208505,
+        "osm": "node/6711120668"
+      }
+    },
+    {
+      "id": "maoershan",
+      "name": "帽儿山滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "帽儿山滑雪场",
+      "chosen": {
+        "name": "帽儿山滑雪场",
+        "state": "黑龙江省",
+        "city": "尚志市",
+        "lat": 45.2503463,
+        "lng": 127.4470388,
+        "osm": "way/1007205572"
+      }
+    },
+    {
+      "id": "meihuashan",
+      "name": "伊春梅花山滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "伊春市 伊春梅花山",
+      "chosen": {
+        "name": "梅花山国家森林公园",
+        "state": "黑龙江省",
+        "city": "伊春市",
+        "lat": 47.695974,
+        "lng": 128.877834,
+        "osm": "node/6389108771"
+      }
+    },
+    {
+      "id": "mingdu",
+      "name": "哈尔滨名都滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "哈尔滨市 哈尔滨名都",
+      "chosen": {
+        "name": "恒大名都",
+        "state": "黑龙江省",
+        "city": "哈尔滨市",
+        "lat": 45.8320693,
+        "lng": 126.6134353,
+        "osm": "way/221584066"
+      }
+    },
+    {
+      "id": "mingren",
+      "name": "伊春名人滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "mudanfeng",
+      "name": "牡丹江牡丹峰滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "牡丹江牡丹峰滑雪场",
+      "chosen": {
+        "name": "牡丹峰滑雪场",
+        "state": "黑龙江省",
+        "city": "兴隆镇",
+        "lat": 44.4605104,
+        "lng": 129.7416446,
+        "osm": "way/1355956627"
+      }
+    },
+    {
+      "id": "pingshan-shenlu",
+      "name": "平山神鹿滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "平山神鹿滑雪场",
+      "chosen": {
+        "name": "神鹿滑雪场",
+        "state": "黑龙江省",
+        "city": "阿城区",
+        "lat": 45.3070957,
+        "lng": 127.3614931,
+        "osm": "way/1356118490"
+      }
+    },
+    {
+      "id": "riyuexia",
+      "name": "伊春市铁力日月峡滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "日月峡",
+      "chosen": {
+        "name": "日月峡",
+        "state": "黑龙江省",
+        "city": "绥化市",
+        "lat": 47.2075796,
+        "lng": 128.3501917,
+        "osm": "node/12478777495"
+      }
+    },
+    {
+      "id": "shangjing-guoji",
+      "name": "上京国际滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "上京国际滑雪场",
+      "chosen": {
+        "name": "上京国际滑雪场",
+        "state": "黑龙江省",
+        "city": "阿城区",
+        "lat": 45.4227757,
+        "lng": 127.0761353,
+        "osm": "node/12274411228"
+      }
+    },
+    {
+      "id": "shengjie-yaolanshan",
+      "name": "圣洁摇篮山滑雪旅游度假地",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "圣洁摇篮山滑雪旅游度假地",
+      "chosen": {
+        "name": "圣洁摇篮山滑雪旅游度假地",
+        "state": "黑龙江省",
+        "city": "宝清县",
+        "lat": 46.3090994,
+        "lng": 132.0046202,
+        "osm": "node/13372378601"
+      }
+    },
+    {
+      "id": "shihoushan",
+      "name": "石猴山滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "shoushan",
+      "name": "大庆寿山滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "大庆市 大庆寿山",
+      "chosen": {
+        "name": "寿山将军墓",
+        "state": "黑龙江省",
+        "city": "一心乡",
+        "lat": 46.7015196,
+        "lng": 124.4443195,
+        "osm": "node/6176274682"
+      }
+    },
+    {
+      "id": "suifenhe-senlin",
+      "name": "牡丹江绥芬河国家森林公园滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "牡丹江市 绥芬河森林公园滑雪场",
+      "chosen": {
+        "name": "绥芬河森林公园滑雪场",
+        "state": "黑龙江省",
+        "city": "阜宁镇",
+        "lat": 44.3737545,
+        "lng": 130.9754586,
+        "osm": "node/11448692370"
+      }
+    },
+    {
+      "id": "sunwu-yilong",
+      "name": "孙吴亿龙滑雪度假区",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "黑河市 孙吴亿龙",
+      "chosen": {
+        "name": "孙吴县亿龙滑雪场",
+        "state": "黑龙江省",
+        "city": "孙吴城区街道",
+        "lat": 49.4112272,
+        "lng": 127.3344756,
+        "osm": "node/13535647101"
+      }
+    },
+    {
+      "id": "taoshan",
+      "name": "伊春铁力桃山滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "伊春市 伊春铁力桃山",
+      "chosen": {
+        "name": "桃山",
+        "state": "黑龙江省",
+        "city": "桃山镇",
+        "lat": 46.9228136,
+        "lng": 128.1735048,
+        "osm": "node/9137876527"
+      }
+    },
+    {
+      "id": "tianhengshan",
+      "name": "天恒山滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "哈尔滨市 天恒山",
+      "chosen": {
+        "name": "天恒山",
+        "state": "黑龙江省",
+        "city": "哈尔滨市",
+        "lat": 45.7912368,
+        "lng": 126.7899884,
+        "osm": "node/11245570675"
+      }
+    },
+    {
+      "id": "touyizhuang",
+      "name": "头一庄滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "wanbaoshan",
+      "name": "万宝山滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "万宝山",
+      "chosen": {
+        "name": "万宝山",
+        "state": "黑龙江省",
+        "city": "哈尔滨市",
+        "lat": 46.2702755,
+        "lng": 128.5355876,
+        "osm": "node/6711621554"
+      }
+    },
+    {
+      "id": "wangyunfeng",
+      "name": "鹤岗望云峰滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "weihushan-hengdao",
+      "name": "威虎山横道滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "牡丹江市 横道滑雪场",
+      "chosen": {
+        "name": "横道滑雪场",
+        "state": "黑龙江省",
+        "city": "海林市",
+        "lat": 44.7699792,
+        "lng": 129.1174052,
+        "osm": "way/1355956643"
+      }
+    },
+    {
+      "id": "wofoshan",
+      "name": "佳木斯市卧佛山滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "woniuhu",
+      "name": "黑河卧牛湖滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "黑河市 黑河卧牛湖",
+      "chosen": {
+        "name": "卧牛湖风景区",
+        "state": "黑龙江省",
+        "city": "上马厂镇",
+        "lat": 50.3117258,
+        "lng": 127.3266472,
+        "osm": "node/12981834701"
+      }
+    },
+    {
+      "id": "xianglushan",
+      "name": "香炉山滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "哈尔滨市 香炉山",
+      "chosen": {
+        "name": "香炉山",
+        "state": "黑龙江省",
+        "city": "哈尔滨市",
+        "lat": 45.562771,
+        "lng": 127.538015,
+        "osm": "node/6722866613"
+      }
+    },
+    {
+      "id": "xin-yabuli",
+      "name": "黑龙江新亚布力滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "哈尔滨市 黑龙江新亚布力",
+      "chosen": {
+        "name": "亚布力",
+        "state": "黑龙江省",
+        "city": "尚志市",
+        "lat": 44.9186205,
+        "lng": 128.5666943,
+        "osm": "node/2897094264"
+      }
+    },
+    {
+      "id": "xinhongji",
+      "name": "鑫红骥滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "xuanyangling",
+      "name": "悬羊岭滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "xudong",
+      "name": "旭东滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "哈尔滨市 旭东",
+      "chosen": {
+        "name": "旭东街",
+        "state": "黑龙江省",
+        "city": "香坊区",
+        "lat": 45.7028036,
+        "lng": 126.6581837,
+        "osm": "way/568726427"
+      }
+    },
+    {
+      "id": "yabuli-haohanpo",
+      "name": "好汉坡滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim-pass3",
+      "query": "好汉岭",
+      "chosen": {
+        "name": "好汉坡",
+        "state": "",
+        "city": "延庆区",
+        "lat": 40.3508275,
+        "lng": 116.0043814,
+        "osm": "node/11609596717"
+      }
+    },
+    {
+      "id": "yabuli-sun-mountain",
+      "name": "亚布力阳光度假村滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "亚布力阳光",
+      "chosen": {
+        "name": "亚布力阳光滑雪度假区",
+        "state": "黑龙江省",
+        "city": "尚志市",
+        "lat": 44.7747251,
+        "lng": 128.4356763,
+        "osm": "way/1350577159"
+      }
+    },
+    {
+      "id": "yabuli-xintiwei",
+      "name": "亚布力新体委滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "亚布力新体委滑雪场",
+      "chosen": {
+        "name": "亚布力新体委滑雪场",
+        "state": "黑龙江省",
+        "city": "哈尔滨市",
+        "lat": 44.7694474,
+        "lng": 128.453063,
+        "osm": "node/12247706926"
+      }
+    },
+    {
+      "id": "yabuli-xuedu",
+      "name": "亚布力雪都滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yabuli-yawangsi",
+      "name": "亚布力雅旺斯滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "哈尔滨市 亚布力雅旺斯",
+      "chosen": {
+        "name": "雅旺斯雪场（亚布力国际滑雪中心）",
+        "state": "黑龙江省",
+        "city": "尚志市",
+        "lat": 44.7757077,
+        "lng": 128.4656646,
+        "osm": "way/1574128376"
+      }
+    },
+    {
+      "id": "yilan-danqinghu",
+      "name": "依兰丹青湖综合冰雪乐园",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yingshanhong",
+      "name": "大兴安岭映山红滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yinhushan",
+      "name": "大庆银湖山滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yueliangwan",
+      "name": "哈尔滨月亮湾滑雪场",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "哈尔滨市 哈尔滨月亮湾",
+      "chosen": {
+        "name": "月亮湾·环岛路",
+        "state": "黑龙江省",
+        "city": "哈尔滨市",
+        "lat": 45.7683131,
+        "lng": 126.546336,
+        "osm": "way/515024853"
+      }
+    },
+    {
+      "id": "yuquan-dongao",
+      "name": "哈尔滨市阿城区玉泉东澳滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yuquan-luminggu",
+      "name": "玉泉国际狩猎场鹿鸣谷滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yuquan-shuangxue",
+      "name": "玉泉霜雪滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yuquan-xingwang",
+      "name": "玉泉兴旺滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yuquan-yufeng",
+      "name": "哈尔滨玉泉玉峰滑雪场",
+      "province": "黑龙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "zhongguo-xuegu",
+      "name": "中国雪谷",
+      "province": "黑龙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "中国雪谷",
+      "chosen": {
+        "name": "雪谷",
+        "state": "黑龙江省",
+        "city": "五常市",
+        "lat": 44.3848377,
+        "lng": 128.1373767,
+        "osm": "way/1034208497"
+      }
+    },
+    {
+      "id": "bailihuang",
+      "name": "宜昌百里荒滑雪场",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "宜昌市 宜昌百里荒",
+      "chosen": {
+        "name": "百里荒风景区",
+        "state": "湖北省",
+        "city": "宜昌市",
+        "lat": 30.9508008,
+        "lng": 111.5133401,
+        "osm": "way/1533348512"
+      }
+    },
+    {
+      "id": "chunmuying",
+      "name": "恩施椿木营滑雪场",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "恩施州 恩施椿木营",
+      "chosen": {
+        "name": "椿木营乡",
+        "state": "湖北省",
+        "city": "宣恩县",
+        "lat": 30.056064,
+        "lng": 109.824183,
+        "osm": "node/3879301590"
+      }
+    },
+    {
+      "id": "hengchong",
+      "name": "襄阳横冲滑雪场",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "横冲",
+      "chosen": {
+        "name": "横冲",
+        "state": "湖北省",
+        "city": "宜昌市",
+        "lat": 30.214849,
+        "lng": 111.380084,
+        "osm": "node/5172536877"
+      }
+    },
+    {
+      "id": "honghuajian",
+      "name": "罗田红花尖滑雪场",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "罗田红花尖滑雪场",
+      "chosen": {
+        "name": "红花尖滑雪场",
+        "state": "湖北省",
+        "city": "黄冈市",
+        "lat": 31.0613977,
+        "lng": 115.7051107,
+        "osm": "way/1359304756"
+      }
+    },
+    {
+      "id": "jiugongshan",
+      "name": "咸宁九宫山滑雪场",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "咸宁市 九宫山滑雪场",
+      "chosen": {
+        "name": "九宫山滑雪场",
+        "state": "湖北省",
+        "city": "通山县",
+        "lat": 29.3962483,
+        "lng": 114.6593016,
+        "osm": "way/1156579688"
+      }
+    },
+    {
+      "id": "lvcongp",
+      "name": "恩施绿葱坡滑雪场",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "恩施绿葱坡滑雪场",
+      "chosen": {
+        "name": "绿葱坡滑雪场",
+        "state": "湖北省",
+        "city": "巴东县",
+        "lat": 30.8088983,
+        "lng": 110.2413497,
+        "osm": "way/1355944517"
+      }
+    },
+    {
+      "id": "meihuazhai",
+      "name": "襄阳梅花寨云海滑雪场",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "襄阳梅花寨云海滑雪场",
+      "chosen": {
+        "name": "梅花寨云海滑雪场",
+        "state": "湖北省",
+        "city": "保康县",
+        "lat": 31.9655277,
+        "lng": 111.2203337,
+        "osm": "way/1359304326"
+      }
+    },
+    {
+      "id": "nanwudang",
+      "name": "大别山南武当滑雪场",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "大别山南武当滑雪场",
+      "chosen": {
+        "name": "大别山南武当滑雪场",
+        "state": "湖北省",
+        "city": "黄冈市",
+        "lat": 31.0948794,
+        "lng": 115.7908798,
+        "osm": "way/1359301138"
+      }
+    },
+    {
+      "id": "sanjiaoshan",
+      "name": "浠水三角山滑雪场",
+      "province": "湖北省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "shennongjia-international",
+      "name": "神农架国际滑雪场",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "神农架国际滑雪场",
+      "chosen": {
+        "name": "神农架国际滑雪场",
+        "state": "湖北省",
+        "city": "",
+        "lat": 31.5525174,
+        "lng": 110.3814544,
+        "osm": "way/1312747745"
+      }
+    },
+    {
+      "id": "shennongjia-longjiangping",
+      "name": "神农架龙降坪国际滑雪场",
+      "province": "湖北省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "shennongjia-tianyan",
+      "name": "神农架天燕滑雪场",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "神农架天燕",
+      "chosen": {
+        "name": "天燕景区售票处",
+        "state": "湖北省",
+        "city": "",
+        "lat": 31.7262919,
+        "lng": 110.4688543,
+        "osm": "node/9887908997"
+      }
+    },
+    {
+      "id": "shennongjia-zhonghe",
+      "name": "神农架中和国际滑雪场",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "photon-pass3",
+      "query": "神农架中和国际滑雪场",
+      "chosen": {
+        "name": "神农架国际滑雪场",
+        "state": "湖北省",
+        "city": "",
+        "lat": 31.5525174,
+        "lng": 110.3814544,
+        "osm": "W/1312747745"
+      }
+    },
+    {
+      "id": "taohuachong",
+      "name": "英山桃花冲滑雪世界",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "英山桃花冲滑雪世界",
+      "chosen": {
+        "name": "桃花冲滑雪世界",
+        "state": "湖北省",
+        "city": "黄冈市",
+        "lat": 30.9658212,
+        "lng": 116.053916,
+        "osm": "way/1359300436"
+      }
+    },
+    {
+      "id": "wudang-international",
+      "name": "武当国际滑雪场",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "武当国际滑雪场",
+      "chosen": {
+        "name": "武当国际滑雪场",
+        "state": "湖北省",
+        "city": "房县",
+        "lat": 32.3807016,
+        "lng": 110.6864217,
+        "osm": "way/1359301594"
+      }
+    },
+    {
+      "id": "wufeng-international",
+      "name": "五峰国际滑雪场",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "五峰国际滑雪场",
+      "chosen": {
+        "name": "五峰国际滑雪场",
+        "state": "湖北省",
+        "city": "宜昌市",
+        "lat": 30.1359689,
+        "lng": 110.4992565,
+        "osm": "way/1118191446"
+      }
+    },
+    {
+      "id": "wuhan-chengjian-hotsnow",
+      "name": "武汉城建热雪奇迹",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "武汉市 甘露山国际滑雪场",
+      "chosen": {
+        "name": "甘露山国际滑雪场",
+        "state": "湖北省",
+        "city": "武汉市",
+        "lat": 30.8881394,
+        "lng": 114.397112,
+        "osm": "way/1535144657"
+      }
+    },
+    {
+      "id": "wuhan-ws-hotsnow",
+      "name": "WS热雪奇迹",
+      "province": "湖北省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "热雪奇迹",
+        "state": "",
+        "city": "",
+        "lat": 23.4294246,
+        "lng": 113.2262516,
+        "osm": "relation/11612375"
+      }
+    },
+    {
+      "id": "xianning-jihua",
+      "name": "际华冰雪·香城滑雪馆",
+      "province": "湖北省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "changsha-sanzhixiong",
+      "name": "三只熊冰雪王国",
+      "province": "湖南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "三只熊冰雪王国",
+      "chosen": {
+        "name": "三只熊冰雪王国",
+        "state": "湖南省",
+        "city": "天心区",
+        "lat": 28.0450832,
+        "lng": 113.0001039,
+        "osm": "way/688494413"
+      }
+    },
+    {
+      "id": "changsha-xiangjiang",
+      "name": "湘江欢乐城·欢乐雪域",
+      "province": "湖南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "长沙市 欢乐雪域",
+      "chosen": {
+        "name": "欢乐雪域",
+        "state": "湖南省",
+        "city": "",
+        "lat": 28.0902783,
+        "lng": 112.9122923,
+        "osm": "way/1032008675"
+      }
+    },
+    {
+      "id": "daweishan",
+      "name": "浏阳大围山滑雪场",
+      "province": "湖南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "浏阳大围山滑雪场",
+      "chosen": {
+        "name": "大围山滑雪场",
+        "state": "湖南省",
+        "city": "大围山镇",
+        "lat": 28.4223593,
+        "lng": 114.124359,
+        "osm": "way/1359569904"
+      }
+    },
+    {
+      "id": "dongshanfeng",
+      "name": "湖南东山峰云顶滑雪度假区",
+      "province": "湖南省",
+      "status": "matched",
+      "method": "nominatim-pass4",
+      "query": "东山峰",
+      "chosen": {
+        "name": "东山峰",
+        "state": "湖南省",
+        "city": "常德市",
+        "lat": 29.9270067,
+        "lng": 110.6698027,
+        "osm": "node/9738896270"
+      }
+    },
+    {
+      "id": "liuyang-ruixiang",
+      "name": "浏阳瑞翔冰雪世界",
+      "province": "湖南省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "qixingshan",
+      "name": "张家界七星山滑雪场",
+      "province": "湖南省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "wugaishan",
+      "name": "郴州五盖山野外滑雪场",
+      "province": "湖南省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "五盖山",
+      "chosen": {
+        "name": "五盖山",
+        "state": "湖南省",
+        "city": "郴州市",
+        "lat": 25.6250576,
+        "lng": 113.0952678,
+        "osm": "node/9250140727"
+      }
+    },
+    {
+      "id": "ziquejie",
+      "name": "紫鹊界野外滑雪场",
+      "province": "湖南省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "beidahu",
+      "name": "北大湖滑雪度假区",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "吉林市 北大湖",
+      "chosen": {
+        "name": "北大湖镇",
+        "state": "吉林省",
+        "city": "永吉县",
+        "lat": 43.4649152,
+        "lng": 126.4844436,
+        "osm": "relation/17015916"
+      }
+    },
+    {
+      "id": "beishan-siji",
+      "name": "北山四季越野滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "吉林市 北山四季越野",
+      "chosen": {
+        "name": "吉林北山四季越野滑雪场",
+        "state": "吉林省",
+        "city": "吉林市",
+        "lat": 43.8369623,
+        "lng": 126.5199186,
+        "osm": "way/1313927153"
+      }
+    },
+    {
+      "id": "changbaishan-heping",
+      "name": "长白山和平滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "长白山和平滑雪场",
+      "chosen": {
+        "name": "长白山和平滑雪场",
+        "state": "吉林省",
+        "city": "安图县 안도현",
+        "lat": 42.285948,
+        "lng": 128.1890247,
+        "osm": "way/1065847592"
+      }
+    },
+    {
+      "id": "changbaishan-hongsongwang",
+      "name": "长白山红松王滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "长白山红松王滑雪场",
+      "chosen": {
+        "name": "红松王滑雪场",
+        "state": "吉林省",
+        "city": "二道白河镇 이도백하진",
+        "lat": 42.2115838,
+        "lng": 128.19176,
+        "osm": "way/1355956624"
+      }
+    },
+    {
+      "id": "changbaishan-nanshan",
+      "name": "长白山南山滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "南山滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 40.3299657,
+        "lng": 116.8564861,
+        "osm": "way/46999143"
+      }
+    },
+    {
+      "id": "changchun-wanda",
+      "name": "长春万达滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "长春万达茂",
+      "chosen": {
+        "name": "万达茂",
+        "state": "吉林省",
+        "city": "南关区",
+        "lat": 43.7408066,
+        "lng": 125.3648474,
+        "osm": "way/1551544961"
+      }
+    },
+    {
+      "id": "jingyuetan",
+      "name": "净月潭滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "长春市 净月潭",
+      "chosen": {
+        "name": "净月潭",
+        "state": "吉林省",
+        "city": "南关区",
+        "lat": 43.7925114,
+        "lng": 125.4496672,
+        "osm": "relation/1574898"
+      }
+    },
+    {
+      "id": "jixue",
+      "name": "吉雪滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "吉雪滑雪场",
+      "chosen": {
+        "name": "吉雪滑雪场",
+        "state": "吉林省",
+        "city": "吉林市",
+        "lat": 43.843866,
+        "lng": 126.3331484,
+        "osm": "way/1291648706"
+      }
+    },
+    {
+      "id": "lianhuashan-changchun",
+      "name": "长春莲花山滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "长春莲花山滑雪场",
+      "chosen": {
+        "name": "长春莲花山滑雪场",
+        "state": "吉林省",
+        "city": "二道区",
+        "lat": 43.8578504,
+        "lng": 125.7312094,
+        "osm": "way/1333161786"
+      }
+    },
+    {
+      "id": "lujiaocun",
+      "name": "鹿角村滑雪场",
+      "province": "吉林省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "luneng-changbaishan",
+      "name": "长白山华美胜地旅游度假区",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "长白山华美胜地滑雪场",
+      "chosen": {
+        "name": "长白山华美胜地滑雪场",
+        "state": "吉林省",
+        "city": "白山市",
+        "lat": 41.9611955,
+        "lng": 127.5155093,
+        "osm": "way/1355956620"
+      }
+    },
+    {
+      "id": "manjiang",
+      "name": "漫江滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "白山市 漫江",
+      "chosen": {
+        "name": "漫江镇",
+        "state": "吉林省",
+        "city": "白山市",
+        "lat": 41.9476744,
+        "lng": 127.591101,
+        "osm": "relation/16107168"
+      }
+    },
+    {
+      "id": "mantianxing",
+      "name": "延边满天星滑雪场",
+      "province": "吉林省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "mengdumei",
+      "name": "梦都美滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "梦都美滑雪场",
+      "chosen": {
+        "name": "梦都美滑雪场",
+        "state": "吉林省",
+        "city": "依兰镇 의란진",
+        "lat": 43.034229,
+        "lng": 129.582471,
+        "osm": "way/1353603434"
+      }
+    },
+    {
+      "id": "miaoxiangshan",
+      "name": "长春庙香山滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "长春庙香山滑雪场",
+      "chosen": {
+        "name": "庙香山滑雪场",
+        "state": "吉林省",
+        "city": "九台区",
+        "lat": 43.9560747,
+        "lng": 125.8853099,
+        "osm": "way/1291650369"
+      }
+    },
+    {
+      "id": "mingshan-lvzhou",
+      "name": "鸣山绿洲滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "鸣山绿洲滑雪场",
+      "chosen": {
+        "name": "铭山绿洲滑雪场",
+        "state": "吉林省",
+        "city": "吉林市",
+        "lat": 43.8824782,
+        "lng": 126.6602569,
+        "osm": "way/1291648924"
+      }
+    },
+    {
+      "id": "panshi-lianhuashan",
+      "name": "磐石莲花山滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "四平市 莲花山滑雪场",
+      "chosen": {
+        "name": "长春莲花山滑雪场",
+        "state": "吉林省",
+        "city": "二道区",
+        "lat": 43.8578504,
+        "lng": 125.7312094,
+        "osm": "way/1333161786"
+      }
+    },
+    {
+      "id": "qianyehu",
+      "name": "通化千叶湖滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "安吉江南天池滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 30.4729956,
+        "lng": 119.5925489,
+        "osm": "way/555897348"
+      }
+    },
+    {
+      "id": "qilinshan",
+      "name": "麒麟山滑雪场",
+      "province": "吉林省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "tiandingshan",
+      "name": "长春天定山滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "长春天定山滑雪场",
+      "chosen": {
+        "name": "天定山滑雪场",
+        "state": "吉林省",
+        "city": "二道区",
+        "lat": 43.8791838,
+        "lng": 125.5963985,
+        "osm": "way/1355941502"
+      }
+    },
+    {
+      "id": "vanke-songhuahu",
+      "name": "中旅松花湖度假区",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "万科松花湖滑雪场",
+      "chosen": {
+        "name": "万科松花湖滑雪场",
+        "state": "吉林省",
+        "city": "丰满区",
+        "lat": 43.6825002,
+        "lng": 126.6212141,
+        "osm": "node/10046218772"
+      }
+    },
+    {
+      "id": "wanda-changbaishan",
+      "name": "长白山万达国际度假区",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "万达长白山国际度假区",
+      "chosen": {
+        "name": "万达长白山国际度假区",
+        "state": "吉林省",
+        "city": "白山市",
+        "lat": 42.1038429,
+        "lng": 127.4968593,
+        "osm": "way/1092867823"
+      }
+    },
+    {
+      "id": "wanfeng-tonghua",
+      "name": "万峰通化滑雪度假区",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "万峰通化滑雪度假区",
+      "chosen": {
+        "name": "万峰通化滑雪度假区",
+        "state": "吉林省",
+        "city": "金厂镇",
+        "lat": 41.6480425,
+        "lng": 125.95389,
+        "osm": "way/1097096892"
+      }
+    },
+    {
+      "id": "wujiashan",
+      "name": "五家山滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "五家山滑雪场",
+      "chosen": {
+        "name": "五家山滑雪场",
+        "state": "吉林省",
+        "city": "丰满区",
+        "lat": 43.7514454,
+        "lng": 126.7157225,
+        "osm": "way/1359799542"
+      }
+    },
+    {
+      "id": "xianfeng",
+      "name": "仙峰滑雪场",
+      "province": "吉林省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "xuexiang-yanbian",
+      "name": "雪乡滑雪场",
+      "province": "吉林省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "zhuqueshan",
+      "name": "朱雀山滑雪场",
+      "province": "吉林省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "朱雀山滑雪场",
+      "chosen": {
+        "name": "朱雀山滑雪场",
+        "state": "吉林省",
+        "city": "丰满区",
+        "lat": 43.778075,
+        "lng": 126.6805596,
+        "osm": "node/3967380240"
+      }
+    },
+    {
+      "id": "bailongtan",
+      "name": "连云港白龙潭滑雪场",
+      "province": "江苏省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "连云港市 连云港白龙潭",
+      "chosen": {
+        "name": "白龙潭生态园滑雪场",
+        "state": "江苏省",
+        "city": "连云区",
+        "lat": 34.6689713,
+        "lng": 119.2855022,
+        "osm": "way/1359799397"
+      }
+    },
+    {
+      "id": "dajingshan",
+      "name": "徐州大景山滑雪场",
+      "province": "江苏省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "diyishan-xuyi",
+      "name": "盱眙第一山滑雪场",
+      "province": "江苏省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "淮安市 盱眙第一山",
+      "chosen": {
+        "name": "第一山景区",
+        "state": "江苏省",
+        "city": "盱眙县",
+        "lat": 33.0183955,
+        "lng": 118.4928384,
+        "osm": "way/436515247"
+      }
+    },
+    {
+      "id": "dugongshan",
+      "name": "徐州督公山滑雪乐园",
+      "province": "江苏省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "guyunhe",
+      "name": "淮安古运河滑雪场",
+      "province": "江苏省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "古运河",
+      "chosen": {
+        "name": "古运河",
+        "state": "江苏省",
+        "city": "扬州市",
+        "lat": 32.3845721,
+        "lng": 119.4312794,
+        "osm": "way/87899364"
+      }
+    },
+    {
+      "id": "huxi-donghai",
+      "name": "东海湖西温泉滑雪场",
+      "province": "江苏省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "jiagushan",
+      "name": "连云港夹谷山滑雪场",
+      "province": "江苏省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "连云港市 连云港夹谷山",
+      "chosen": {
+        "name": "夹谷山",
+        "state": "江苏省",
+        "city": "连云港市",
+        "lat": 34.9261935,
+        "lng": 118.8553333,
+        "osm": "node/7659737642"
+      }
+    },
+    {
+      "id": "jinshahu",
+      "name": "阜宁金沙湖滑雪场",
+      "province": "江苏省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "盐城市 阜宁金沙湖",
+      "chosen": {
+        "name": "金沙湖",
+        "state": "江苏省",
+        "city": "阜宁县",
+        "lat": 33.7228094,
+        "lng": 119.7952699,
+        "osm": "relation/17794681"
+      }
+    },
+    {
+      "id": "quanshan-xuzhou",
+      "name": "徐州泉山森林公园滑雪场",
+      "province": "江苏省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "徐州 徐州泉山森林公园",
+      "chosen": {
+        "name": "泉山森林公园",
+        "state": "江苏省",
+        "city": "泉山区",
+        "lat": 34.2086793,
+        "lng": 117.1563303,
+        "osm": "way/1496183551"
+      }
+    },
+    {
+      "id": "shuimo-danian",
+      "name": "南京水墨大埝滑雪场",
+      "province": "江苏省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "suzhou-hotsnow",
+      "name": "苏州热雪奇迹",
+      "province": "江苏省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "热雪奇迹",
+        "state": "",
+        "city": "",
+        "lat": 23.4294246,
+        "lng": 113.2262516,
+        "osm": "relation/11612375"
+      }
+    },
+    {
+      "id": "taicang-alps",
+      "name": "太仓阿尔卑斯雪世界",
+      "province": "江苏省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "太仓阿尔卑斯雪世界",
+      "chosen": {
+        "name": "阿尔卑斯雪世界",
+        "state": "江苏省",
+        "city": "太仓市",
+        "lat": 31.4072926,
+        "lng": 121.1443773,
+        "osm": "node/13723554426"
+      }
+    },
+    {
+      "id": "tashanhu",
+      "name": "连云港塔山湖滑雪场",
+      "province": "江苏省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "塔山滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 37.5106215,
+        "lng": 121.395632,
+        "osm": "way/1116025091"
+      }
+    },
+    {
+      "id": "tieshansi",
+      "name": "盱眙铁山寺滑雪场",
+      "province": "江苏省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "淮安市 盱眙铁山寺",
+      "chosen": {
+        "name": "铁山寺",
+        "state": "江苏省",
+        "city": "盱眙县",
+        "lat": 32.8195109,
+        "lng": 118.734593,
+        "osm": "node/1997428046"
+      }
+    },
+    {
+      "id": "wuxi-hotsnow",
+      "name": "无锡热雪奇迹",
+      "province": "江苏省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "热雪奇迹",
+        "state": "",
+        "city": "",
+        "lat": 23.4294246,
+        "lng": 113.2262516,
+        "osm": "relation/11612375"
+      }
+    },
+    {
+      "id": "yilushan-xiabo",
+      "name": "连云港伊芦山霞波滑雪场",
+      "province": "江苏省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "连云港伊芦山霞波滑雪场",
+      "chosen": {
+        "name": "伊芦山霞波滑雪场",
+        "state": "江苏省",
+        "city": "灌云县",
+        "lat": 34.4463155,
+        "lng": 119.3371683,
+        "osm": "way/1359808021"
+      }
+    },
+    {
+      "id": "yuanboyuan-xuzhou",
+      "name": "徐州园博园滑雪场",
+      "province": "江苏省",
+      "status": "matched",
+      "method": "photon-pass3",
+      "query": "园博园",
+      "chosen": {
+        "name": "园博园",
+        "state": "",
+        "city": "北京市",
+        "lat": 39.8599335,
+        "lng": 116.1949479,
+        "osm": "W/330150818"
+      }
+    },
+    {
+      "id": "zhuyushan",
+      "name": "茱萸山滑雪场",
+      "province": "江苏省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "徐州 茱萸山",
+      "chosen": {
+        "name": "茱萸山街道",
+        "state": "江苏省",
+        "city": "贾汪区",
+        "lat": 34.449955,
+        "lng": 117.5058733,
+        "osm": "relation/20751159"
+      }
+    },
+    {
+      "id": "ganzhou-taidi",
+      "name": "赣州泰迪寰球冰雪世界",
+      "province": "江西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "jingan-international",
+      "name": "靖安国际滑雪场",
+      "province": "江西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "靖安国际滑雪场",
+      "chosen": {
+        "name": "靖安国际滑雪场",
+        "state": "江西省",
+        "city": "中源乡",
+        "lat": 28.8524514,
+        "lng": 114.9084583,
+        "osm": "way/1355956652"
+      }
+    },
+    {
+      "id": "lushan",
+      "name": "庐山滑雪场",
+      "province": "江西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "庐山滑雪场",
+      "chosen": {
+        "name": "庐山滑雪场",
+        "state": "江西省",
+        "city": "庐山市",
+        "lat": 29.5763307,
+        "lng": 115.9934455,
+        "osm": "way/1270050270"
+      }
+    },
+    {
+      "id": "mingyueshan",
+      "name": "明月山冰雪体验中心",
+      "province": "江西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "宜春市 明月山滑雪场",
+      "chosen": {
+        "name": "明月山滑雪场",
+        "state": "江西省",
+        "city": "明月山温泉风景名胜区",
+        "lat": 27.5915074,
+        "lng": 114.2878447,
+        "osm": "way/1358556773"
+      }
+    },
+    {
+      "id": "qixingling",
+      "name": "铜鼓七星岭国际滑雪场",
+      "province": "江西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "anbo",
+      "name": "大连安波温泉滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "大连安波温泉滑雪场",
+      "chosen": {
+        "name": "大连安波温泉滑雪场",
+        "state": "辽宁省",
+        "city": "普兰店区",
+        "lat": 39.8112202,
+        "lng": 122.2788665,
+        "osm": "way/1358325456"
+      }
+    },
+    {
+      "id": "baiqingzhai",
+      "name": "沈阳白清寨滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "沈阳市 沈阳白清寨",
+      "chosen": {
+        "name": "白清",
+        "state": "辽宁省",
+        "city": "沈阳市",
+        "lat": 41.5767775,
+        "lng": 123.682746,
+        "osm": "node/4353512443"
+      }
+    },
+    {
+      "id": "dalian-xuesiji",
+      "name": "大连雪四季滑雪训练场",
+      "province": "辽宁省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "dongbeiya",
+      "name": "沈阳东北亚滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "沈阳东北亚滑雪场",
+      "chosen": {
+        "name": "东北亚滑雪场",
+        "state": "辽宁省",
+        "city": "沈阳市",
+        "lat": 42.0384391,
+        "lng": 123.720366,
+        "osm": "way/1354183490"
+      }
+    },
+    {
+      "id": "dongfenghu",
+      "name": "本溪东风湖滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "本溪市 本溪东风湖",
+      "chosen": {
+        "name": "东风湖",
+        "state": "辽宁省",
+        "city": "溪湖区",
+        "lat": 41.3250133,
+        "lng": 123.6899021,
+        "osm": "way/679729566"
+      }
+    },
+    {
+      "id": "fushun-guanxiang",
+      "name": "辽宁冠翔冰雪大世界",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "辽宁冠翔冰雪大世界",
+      "chosen": {
+        "name": "冠翔冰雪大世界",
+        "state": "辽宁省",
+        "city": "望花区",
+        "lat": 41.8732998,
+        "lng": 123.7423503,
+        "osm": "node/10970905976"
+      }
+    },
+    {
+      "id": "gongchangling",
+      "name": "辽阳弓长岭温泉滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "辽阳市 弓长岭滑雪场",
+      "chosen": {
+        "name": "弓长岭滑雪场",
+        "state": "辽宁省",
+        "city": "弓长岭区",
+        "lat": 41.1298965,
+        "lng": 123.4170095,
+        "osm": "way/1345093861"
+      }
+    },
+    {
+      "id": "guaipo",
+      "name": "沈阳怪坡国际滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "沈阳市 沈阳怪坡",
+      "chosen": {
+        "name": "沈阳怪坡风景区",
+        "state": "辽宁省",
+        "city": "沈阳市",
+        "lat": 42.0652019,
+        "lng": 123.6335935,
+        "osm": "way/297043222"
+      }
+    },
+    {
+      "id": "hejiagou",
+      "name": "营口何家沟滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "营口何家沟滑雪场",
+      "chosen": {
+        "name": "何家沟滑雪场",
+        "state": "辽宁省",
+        "city": "鲅鱼圈区",
+        "lat": 40.1988284,
+        "lng": 122.2331295,
+        "osm": "way/1355941468"
+      }
+    },
+    {
+      "id": "hongxigu",
+      "name": "营口盖州思拉堡虹溪谷滑雪场",
+      "province": "辽宁省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "huangjiagou",
+      "name": "阜新黄家沟滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "阜新黄家沟滑雪场",
+      "chosen": {
+        "name": "黄家沟滑雪场",
+        "state": "辽宁省",
+        "city": "四合镇",
+        "lat": 42.0619687,
+        "lng": 121.6057146,
+        "osm": "way/1348664235"
+      }
+    },
+    {
+      "id": "huanle-xueshijie",
+      "name": "大连欢乐雪世界滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "大连欢乐雪世界滑雪场",
+      "chosen": {
+        "name": "欢乐雪世界滑雪场",
+        "state": "辽宁省",
+        "city": "甘井子区",
+        "lat": 38.9388307,
+        "lng": 121.5186928,
+        "osm": "way/890903267"
+      }
+    },
+    {
+      "id": "jiangjunshi",
+      "name": "大连将军石海景滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "大连市 将军石滑雪场",
+      "chosen": {
+        "name": "将军石滑雪场",
+        "state": "辽宁省",
+        "city": "瓦房店市",
+        "lat": 39.9108888,
+        "lng": 121.6788089,
+        "osm": "way/1358324785"
+      }
+    },
+    {
+      "id": "jinshi-tangfeng",
+      "name": "金石唐风滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "photon-pass3",
+      "query": "金石唐风",
+      "chosen": {
+        "name": "金石唐风国际温泉会馆",
+        "state": "辽宁省",
+        "city": "李小店",
+        "lat": 39.0606827,
+        "lng": 121.9566088,
+        "osm": "W/1486196558"
+      }
+    },
+    {
+      "id": "linhai",
+      "name": "大连林海滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "大连林海滑雪场",
+      "chosen": {
+        "name": "林海滑雪场",
+        "state": "辽宁省",
+        "city": "甘井子区",
+        "lat": 38.9460851,
+        "lng": 121.4255905,
+        "osm": "way/1354190074"
+      }
+    },
+    {
+      "id": "longgangshan",
+      "name": "龙岗山滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "抚顺市 龙岗山",
+      "chosen": {
+        "name": "龙岗山滑雪场（即将开业）",
+        "state": "辽宁省",
+        "city": "大泉源满族朝鲜族乡",
+        "lat": 41.6255962,
+        "lng": 125.4246366,
+        "osm": "way/1333162920"
+      }
+    },
+    {
+      "id": "longwan-haibin",
+      "name": "葫芦岛龙湾海滨滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "葫芦岛市 葫芦岛龙湾海滨",
+      "chosen": {
+        "name": "龙湾海滨",
+        "state": "辽宁省",
+        "city": "龙港区",
+        "lat": 40.680345,
+        "lng": 120.8314836,
+        "osm": "node/6513351165"
+      }
+    },
+    {
+      "id": "lvyuan-xiaomaju",
+      "name": "铁岭绿园小马驹滑雪场",
+      "province": "辽宁省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "minghu",
+      "name": "大连铭湖国际温泉滑雪度假区",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "大连市 大连铭湖滑雪场",
+      "chosen": {
+        "name": "铭湖滑雪场",
+        "state": "辽宁省",
+        "city": "金州区",
+        "lat": 39.4991407,
+        "lng": 121.7984015,
+        "osm": "way/1358324557"
+      }
+    },
+    {
+      "id": "qianshan",
+      "name": "鞍山千山滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "鞍山千山滑雪场",
+      "chosen": {
+        "name": "千山滑雪场",
+        "state": "辽宁省",
+        "city": "温泉街道",
+        "lat": 41.0574764,
+        "lng": 123.1160836,
+        "osm": "way/1348663609"
+      }
+    },
+    {
+      "id": "qipanshan",
+      "name": "沈阳棋盘山滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "沈阳市 沈阳棋盘山",
+      "chosen": {
+        "name": "棋盘山冰雪大世界",
+        "state": "辽宁省",
+        "city": "沈阳市",
+        "lat": 41.9353022,
+        "lng": 123.6897606,
+        "osm": "way/1345097736"
+      }
+    },
+    {
+      "id": "shenyang-longzhimeng",
+      "name": "沈阳龙之梦冰雪世界",
+      "province": "辽宁省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "tianqiaogou",
+      "name": "丹东天桥沟滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "丹东天桥沟滑雪场",
+      "chosen": {
+        "name": "天桥沟滑雪场",
+        "state": "辽宁省",
+        "city": "宽甸满族自治县",
+        "lat": 41.0497033,
+        "lng": 124.6249964,
+        "osm": "way/1333471951"
+      }
+    },
+    {
+      "id": "yunshan",
+      "name": "本溪云山滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "本溪云山滑雪场",
+      "chosen": {
+        "name": "云山滑雪场",
+        "state": "辽宁省",
+        "city": "",
+        "lat": 41.0602329,
+        "lng": 124.1404512,
+        "osm": "way/1345023020"
+      }
+    },
+    {
+      "id": "zihualing",
+      "name": "紫花岭滑雪场",
+      "province": "辽宁省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "紫花岭滑雪场",
+      "chosen": {
+        "name": "紫花岭滑雪场",
+        "state": "辽宁省",
+        "city": "兰山乡",
+        "lat": 41.7360627,
+        "lng": 124.1250246,
+        "osm": "way/1358322303"
+      }
+    },
+    {
+      "id": "arxan",
+      "name": "阿尔山滑雪场",
+      "province": "内蒙古自治区",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "阿尔山太伟滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 47.1681772,
+        "lng": 119.9281418,
+        "osm": "way/1054497527"
+      }
+    },
+    {
+      "id": "dahewan",
+      "name": "日光草原大河湾滑雪场",
+      "province": "内蒙古自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "daihai",
+      "name": "岱海国际滑雪场",
+      "province": "内蒙古自治区",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "岱海滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 40.6569369,
+        "lng": 112.5465838,
+        "osm": "way/1355941481"
+      }
+    },
+    {
+      "id": "daogu-nanshan",
+      "name": "道谷南山滑雪场",
+      "province": "内蒙古自治区",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "南山滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 40.3299657,
+        "lng": 116.8564861,
+        "osm": "way/46999143"
+      }
+    },
+    {
+      "id": "fenghuangshan-yakeshi",
+      "name": "牙克石凤凰山滑雪场",
+      "province": "内蒙古自治区",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "凤冠滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 49.1528607,
+        "lng": 120.9049721,
+        "osm": "way/1574111429"
+      }
+    },
+    {
+      "id": "hailar-dongshan",
+      "name": "海拉尔东山滑雪场",
+      "province": "内蒙古自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "jinlongshan",
+      "name": "金龙山滑雪场",
+      "province": "内蒙古自治区",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "jiuchenggong",
+      "name": "九城宫滑雪场",
+      "province": "内蒙古自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "kunlun",
+      "name": "包头昆仑国际滑雪场",
+      "province": "内蒙古自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "mazongshan",
+      "name": "马鬃山滑雪场",
+      "province": "内蒙古自治区",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "meilingu",
+      "name": "美林谷滑雪场",
+      "province": "内蒙古自治区",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "ouxiang-jiujiu",
+      "name": "通辽欧翔玖玖滑雪场",
+      "province": "内蒙古自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "taiwei",
+      "name": "大青山太伟滑雪场",
+      "province": "内蒙古自治区",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "大青山太伟滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 40.94948,
+        "lng": 111.8173913,
+        "osm": "way/1157802711"
+      }
+    },
+    {
+      "id": "helanshan-yanhua",
+      "name": "贺兰山岩画滑雪场",
+      "province": "宁夏回族自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "liupanshan",
+      "name": "六盘山国际滑雪场",
+      "province": "宁夏回族自治区",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "固原市 六盘山",
+      "chosen": {
+        "name": "六盘山",
+        "state": "宁夏回族自治区",
+        "city": "大湾乡",
+        "lat": 35.7069675,
+        "lng": 106.2880087,
+        "osm": "node/1783909024"
+      }
+    },
+    {
+      "id": "mingcuihu",
+      "name": "银川鸣翠湖四季滑雪场",
+      "province": "宁夏回族自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "shahu",
+      "name": "沙湖滑雪场",
+      "province": "宁夏回族自治区",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "石嘴山市 沙湖",
+      "chosen": {
+        "name": "沙湖",
+        "state": "宁夏回族自治区",
+        "city": "石嘴山市",
+        "lat": 38.8081115,
+        "lng": 106.3525716,
+        "osm": "relation/16906759"
+      }
+    },
+    {
+      "id": "suyukou",
+      "name": "苏峪口滑雪场",
+      "province": "宁夏回族自治区",
+      "status": "matched",
+      "method": "nominatim-pass3",
+      "query": "苏峪口",
+      "chosen": {
+        "name": "苏峪口",
+        "state": "",
+        "city": "怀柔区",
+        "lat": 40.2971751,
+        "lng": 116.5376115,
+        "osm": "node/9706735044"
+      }
+    },
+    {
+      "id": "xixia-fengqing",
+      "name": "宁夏西夏风情园滑雪场",
+      "province": "宁夏回族自治区",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "宁夏西夏风情园滑雪场",
+      "chosen": {
+        "name": "西夏风情园滑雪场",
+        "state": "宁夏回族自治区",
+        "city": "银川市",
+        "lat": 38.4835383,
+        "lng": 106.0321962,
+        "osm": "way/1355956626"
+      }
+    },
+    {
+      "id": "yahao",
+      "name": "娅豪国际滑雪场",
+      "province": "宁夏回族自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yuehai",
+      "name": "宁夏阅海滑雪场",
+      "province": "宁夏回族自治区",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "银川市 宁夏阅海",
+      "chosen": {
+        "name": "阅海湖",
+        "state": "宁夏回族自治区",
+        "city": "金凤区",
+        "lat": 38.5420246,
+        "lng": 106.1976947,
+        "osm": "relation/8736854"
+      }
+    },
+    {
+      "id": "aositai",
+      "name": "西宁奥斯陆滑雪场",
+      "province": "青海省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "西宁市 西宁奥斯陆",
+      "chosen": {
+        "name": "新奥斯陆冰雪世界",
+        "state": "青海省",
+        "city": "大通回族土族自治县",
+        "lat": 36.7789808,
+        "lng": 101.7690716,
+        "osm": "node/9411669688"
+      }
+    },
+    {
+      "id": "caihong-buluo",
+      "name": "互助彩虹部落土族园滑雪场",
+      "province": "青海省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "彩虹滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 36.834403,
+        "lng": 101.9301871,
+        "osm": "way/1359535247"
+      }
+    },
+    {
+      "id": "jindishun",
+      "name": "大通金帝顺滑雪场",
+      "province": "青海省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "大通金帝顺滑雪场",
+      "chosen": {
+        "name": "金帝顺滑雪场",
+        "state": "青海省",
+        "city": "东峡镇",
+        "lat": 37.0298675,
+        "lng": 101.8104241,
+        "osm": "way/1359532888"
+      }
+    },
+    {
+      "id": "kangle",
+      "name": "大通康乐滑雪场",
+      "province": "青海省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "大通康乐滑雪场",
+      "chosen": {
+        "name": "鹞子沟康乐山庄滑雪场",
+        "state": "青海省",
+        "city": "东峡镇",
+        "lat": 37.0342256,
+        "lng": 101.817603,
+        "osm": "way/1359535241"
+      }
+    },
+    {
+      "id": "laoyeshan",
+      "name": "大通老爷山滑雪场",
+      "province": "青海省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "西宁市 大通老爷山",
+      "chosen": {
+        "name": "老爷山",
+        "state": "青海省",
+        "city": "大通县",
+        "lat": 36.9327299,
+        "lng": 101.6989529,
+        "osm": "relation/20142409"
+      }
+    },
+    {
+      "id": "qili-huahai",
+      "name": "民和七里花海滑雪场",
+      "province": "青海省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "qutan",
+      "name": "乐都瞿昙国际滑雪场",
+      "province": "青海省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "乐都瞿昙国际滑雪场",
+      "chosen": {
+        "name": "瞿昙国际滑雪场",
+        "state": "青海省",
+        "city": "",
+        "lat": 36.2858618,
+        "lng": 102.2427528,
+        "osm": "way/1359554598"
+      }
+    },
+    {
+      "id": "zhaobishan",
+      "name": "门源照壁山滑雪场",
+      "province": "青海省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "baoshan-zibo",
+      "name": "淄博宝山滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "承德元宝山滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 40.9766091,
+        "lng": 117.8618083,
+        "osm": "way/1358328910"
+      }
+    },
+    {
+      "id": "bolang-yantai",
+      "name": "烟台勃朗滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "烟台市 烟台勃朗",
+      "chosen": {
+        "name": "烟台勃朗鲁东滑雪场",
+        "state": "山东省",
+        "city": "芝罘区",
+        "lat": 37.5127688,
+        "lng": 121.3439117,
+        "osm": "way/1358335738"
+      }
+    },
+    {
+      "id": "dixia-hualang",
+      "name": "沂水地下画廊滑雪场",
+      "province": "山东省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "fulaiqing",
+      "name": "浮来青四季滑雪场",
+      "province": "山东省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "jinan-qibu-hotsnow",
+      "name": "济南起步区室内滑雪场（热雪奇迹）",
+      "province": "山东省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "热雪奇迹",
+        "state": "",
+        "city": "",
+        "lat": 23.4294246,
+        "lng": 113.2262516,
+        "osm": "relation/11612375"
+      }
+    },
+    {
+      "id": "jinan-zhangqiu",
+      "name": "济南章丘室内滑雪场（规划）",
+      "province": "山东省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "jinshan-qingdao",
+      "name": "青岛金山滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "青岛金山滑雪场",
+      "chosen": {
+        "name": "青岛金山滑雪场",
+        "state": "山东省",
+        "city": "莱阳市",
+        "lat": 36.6160521,
+        "lng": 120.7279993,
+        "osm": "way/1358336016"
+      }
+    },
+    {
+      "id": "jinxiangshan",
+      "name": "济南金象山滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "济南金象山滑雪场",
+      "chosen": {
+        "name": "金象山滑雪场",
+        "state": "山东省",
+        "city": "历城区",
+        "lat": 36.473384,
+        "lng": 117.109371,
+        "osm": "way/546824548"
+      }
+    },
+    {
+      "id": "jiudingta",
+      "name": "九顶塔滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "济南市 九顶塔",
+      "chosen": {
+        "name": "九顶塔",
+        "state": "山东省",
+        "city": "历城区",
+        "lat": 36.4213882,
+        "lng": 117.1268401,
+        "osm": "node/9302134341"
+      }
+    },
+    {
+      "id": "laoshan-beizhai",
+      "name": "崂山北宅滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "崂山北宅滑雪场",
+      "chosen": {
+        "name": "青岛北宅滑雪场",
+        "state": "山东省",
+        "city": "崂山区",
+        "lat": 36.2121039,
+        "lng": 120.5049526,
+        "osm": "way/1358336455"
+      }
+    },
+    {
+      "id": "lianqingshan",
+      "name": "莲青山滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "莲青山滑雪场",
+      "chosen": {
+        "name": "莲青山滑雪场",
+        "state": "山东省",
+        "city": "滕州市",
+        "lat": 35.2718495,
+        "lng": 117.3009466,
+        "osm": "way/1481394568"
+      }
+    },
+    {
+      "id": "linshan-haiyang",
+      "name": "海阳市林山滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "海阳市林山滑雪场",
+      "chosen": {
+        "name": "林山滑雪场",
+        "state": "山东省",
+        "city": "海阳市",
+        "lat": 37.0302538,
+        "lng": 121.1200228,
+        "osm": "way/1355950600"
+      }
+    },
+    {
+      "id": "luoshan-bijie",
+      "name": "招远罗山必捷滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "罗山",
+      "chosen": {
+        "name": "罗山",
+        "state": "山东省",
+        "city": "烟台市",
+        "lat": 37.4638905,
+        "lng": 120.4885196,
+        "osm": "node/9881490518"
+      }
+    },
+    {
+      "id": "nanli-bijie",
+      "name": "烟台南里必捷滑雪公园",
+      "province": "山东省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "必捷滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 34.608963,
+        "lng": 108.5219899,
+        "osm": "way/1356118528"
+      }
+    },
+    {
+      "id": "nanshan-longkou",
+      "name": "山东南山国际滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "烟台市 山东南山",
+      "chosen": {
+        "name": "南山",
+        "state": "山东省",
+        "city": "烟台市",
+        "lat": 38.3012017,
+        "lng": 120.8290996,
+        "osm": "node/3829470958"
+      }
+    },
+    {
+      "id": "panlongshan-jinan",
+      "name": "蟠龙山滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "济南市 蟠龙山",
+      "chosen": {
+        "name": "蟠龙山",
+        "state": "山东省",
+        "city": "莱芜区",
+        "lat": 36.217369,
+        "lng": 117.7543026,
+        "osm": "node/9660542395"
+      }
+    },
+    {
+      "id": "shimenshan-qufu",
+      "name": "曲阜石门山滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "济宁市 曲阜石门山",
+      "chosen": {
+        "name": "石门山镇",
+        "state": "山东省",
+        "city": "曲阜市",
+        "lat": 35.7105594,
+        "lng": 117.0654971,
+        "osm": "relation/13304693"
+      }
+    },
+    {
+      "id": "tashan-yantai",
+      "name": "烟台塔山滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "烟台塔山滑雪场",
+      "chosen": {
+        "name": "塔山滑雪场",
+        "state": "山东省",
+        "city": "芝罘区",
+        "lat": 37.5106301,
+        "lng": 121.3955878,
+        "osm": "way/1116025091"
+      }
+    },
+    {
+      "id": "tiantai-jimo",
+      "name": "即墨天泰假日温泉滑雪场",
+      "province": "山东省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "tuoshan",
+      "name": "青州驼山滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "青州驼山滑雪场",
+      "chosen": {
+        "name": "青州驼山滑雪场",
+        "state": "山东省",
+        "city": "青州市",
+        "lat": 36.6679226,
+        "lng": 118.4392581,
+        "osm": "way/805223246"
+      }
+    },
+    {
+      "id": "wenwangshan-bijie",
+      "name": "平度文王山必捷滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "必捷滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 34.608963,
+        "lng": 108.5219899,
+        "osm": "way/1356118528"
+      }
+    },
+    {
+      "id": "wohushan",
+      "name": "济南卧虎山滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "济南卧虎山滑雪场",
+      "chosen": {
+        "name": "卧虎山滑雪场",
+        "state": "山东省",
+        "city": "历城区",
+        "lat": 36.446778,
+        "lng": 117.012377,
+        "osm": "way/693565110"
+      }
+    },
+    {
+      "id": "wulianshan",
+      "name": "五莲山滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "五莲山滑雪场",
+      "chosen": {
+        "name": "日照五莲山滑雪场",
+        "state": "山东省",
+        "city": "五莲县",
+        "lat": 35.7052185,
+        "lng": 119.3935567,
+        "osm": "way/1358347537"
+      }
+    },
+    {
+      "id": "xueye",
+      "name": "莱芜雪野滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "济南市 莱芜雪野",
+      "chosen": {
+        "name": "雪野",
+        "state": "山东省",
+        "city": "莱芜区",
+        "lat": 36.4549986,
+        "lng": 117.5265443,
+        "osm": "node/2123078452"
+      }
+    },
+    {
+      "id": "yuejishan",
+      "name": "月季山滑雪场",
+      "province": "山东省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "zangmashan",
+      "name": "青岛融创藏马山滑雪场",
+      "province": "山东省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "青岛市 青岛藏马山滑雪场",
+      "chosen": {
+        "name": "藏马山滑雪场",
+        "state": "山东省",
+        "city": "黄岛区",
+        "lat": 35.7992795,
+        "lng": 119.7801462,
+        "osm": "way/1355956646"
+      }
+    },
+    {
+      "id": "baimasi",
+      "name": "新世纪白马寺滑雪场",
+      "province": "山西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "caiwei",
+      "name": "采薇庄园四季滑雪场",
+      "province": "山西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "caoxihe",
+      "name": "曹溪河滑雪场",
+      "province": "山西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "changping",
+      "name": "常平滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "长治市 常平",
+      "chosen": {
+        "name": "常平·凤凰城",
+        "state": "山西省",
+        "city": "长治市",
+        "lat": 36.0934703,
+        "lng": 113.1984779,
+        "osm": "way/1031911703"
+      }
+    },
+    {
+      "id": "delan",
+      "name": "德兰滑雪场",
+      "province": "山西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "donghuashan",
+      "name": "东华山滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "华山国际滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 34.5580202,
+        "lng": 110.1260987,
+        "osm": "way/1356118543"
+      }
+    },
+    {
+      "id": "dongling",
+      "name": "东岭滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "临汾市 东岭",
+      "chosen": {
+        "name": "小东岭",
+        "state": "山西省",
+        "city": "山目乡",
+        "lat": 36.4641256,
+        "lng": 111.3984244,
+        "osm": "node/12455586471"
+      }
+    },
+    {
+      "id": "dongyishan",
+      "name": "东壹山亚布洛尼滑雪场",
+      "province": "山西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "fengkou-pinglu",
+      "name": "运城平陆风口滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "运城市 运城平陆风口",
+      "chosen": {
+        "name": "风口",
+        "state": "山西省",
+        "city": "平陆县",
+        "lat": 34.9746106,
+        "lng": 111.1426039,
+        "osm": "node/8505872268"
+      }
+    },
+    {
+      "id": "fengqi",
+      "name": "凤麒滑雪场",
+      "province": "山西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "guangwu",
+      "name": "广武国际滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "广武国际滑雪场",
+      "chosen": {
+        "name": "广武国际滑雪场",
+        "state": "山西省",
+        "city": "广武镇",
+        "lat": 39.2346641,
+        "lng": 112.8098586,
+        "osm": "node/10767284198"
+      }
+    },
+    {
+      "id": "gufengshan",
+      "name": "孤峰山滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "运城市 孤峰山",
+      "chosen": {
+        "name": "孤峰山",
+        "state": "山西省",
+        "city": "万荣县",
+        "lat": 35.3178513,
+        "lng": 110.7875246,
+        "osm": "node/4525019747"
+      }
+    },
+    {
+      "id": "hongyaxia",
+      "name": "红崖峡谷滑雪场",
+      "province": "山西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "jinci-longshan",
+      "name": "太原晋祠龙山滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "晋祠龙山",
+      "chosen": {
+        "name": "晋祠",
+        "state": "山西省",
+        "city": "太原市",
+        "lat": 37.7081513,
+        "lng": 112.4351337,
+        "osm": "relation/18173329"
+      }
+    },
+    {
+      "id": "jiulong",
+      "name": "九龙国际滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "太原市 九龙",
+      "chosen": {
+        "name": "九龙湖",
+        "state": "山西省",
+        "city": "太原市",
+        "lat": 37.708963,
+        "lng": 112.4414986,
+        "osm": "relation/3443817"
+      }
+    },
+    {
+      "id": "jiulongshan-linfen",
+      "name": "临汾九龙山滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim-pass3",
+      "query": "九龙山",
+      "chosen": {
+        "name": "九龙山",
+        "state": "",
+        "city": "朝阳区",
+        "lat": 39.8921089,
+        "lng": 116.4716849,
+        "osm": "node/3369001428"
+      }
+    },
+    {
+      "id": "jiurun",
+      "name": "九润滑雪场",
+      "province": "山西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "meiyuan-nanshan",
+      "name": "梅苑南山滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "南山滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 40.3299657,
+        "lng": 116.8564861,
+        "osm": "way/46999143"
+      }
+    },
+    {
+      "id": "mijiagou",
+      "name": "米家沟滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "米家沟滑雪场",
+      "chosen": {
+        "name": "米家沟滑雪场",
+        "state": "山西省",
+        "city": "广胜寺镇",
+        "lat": 36.25961,
+        "lng": 111.7495751,
+        "osm": "way/1133756994"
+      }
+    },
+    {
+      "id": "nanshan-xinjing",
+      "name": "南山新境滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "南山滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 40.3299657,
+        "lng": 116.8564861,
+        "osm": "way/46999143"
+      }
+    },
+    {
+      "id": "qiannian",
+      "name": "吕梁千年景区滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "吕梁市 吕梁千年",
+      "chosen": {
+        "name": "千年水库",
+        "state": "山西省",
+        "city": "信义镇",
+        "lat": 37.6385676,
+        "lng": 111.4609408,
+        "osm": "way/1056404438"
+      }
+    },
+    {
+      "id": "qicai-taihang",
+      "name": "七彩太行云上滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "七彩太行云上滑雪场",
+      "chosen": {
+        "name": "七彩太行云上滑雪场",
+        "state": "山西省",
+        "city": "晋城市",
+        "lat": 35.8113094,
+        "lng": 113.4085653,
+        "osm": "way/1561246879"
+      }
+    },
+    {
+      "id": "qiliyu",
+      "name": "七里峪滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "七里峪滑雪场",
+      "chosen": {
+        "name": "七里峪滑雪场",
+        "state": "山西省",
+        "city": "李曹镇",
+        "lat": 36.6082476,
+        "lng": 111.8988898,
+        "osm": "way/1479083550"
+      }
+    },
+    {
+      "id": "qingliangshan-shuozhou",
+      "name": "山西清凉山冰雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "清凉山滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 38.06998,
+        "lng": 114.0141108,
+        "osm": "way/1358326145"
+      }
+    },
+    {
+      "id": "shennong",
+      "name": "神农滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "神农滑雪场",
+      "chosen": {
+        "name": "神农滑雪场",
+        "state": "山西省",
+        "city": "长治市",
+        "lat": 36.1898128,
+        "lng": 113.1570042,
+        "osm": "way/1167705050"
+      }
+    },
+    {
+      "id": "shigaoshan",
+      "name": "石膏山滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "晋中市 石膏山",
+      "chosen": {
+        "name": "石膏山风景名胜区",
+        "state": "山西省",
+        "city": "晋中市",
+        "lat": 36.7294103,
+        "lng": 111.9098798,
+        "osm": "way/1472550445"
+      }
+    },
+    {
+      "id": "sijiao",
+      "name": "运城泗交国际滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "运城市 运城泗交",
+      "chosen": {
+        "name": "泗交镇",
+        "state": "山西省",
+        "city": "泗交镇",
+        "lat": 35.0859204,
+        "lng": 111.4005331,
+        "osm": "relation/9114903"
+      }
+    },
+    {
+      "id": "taolingou",
+      "name": "桃林沟滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "阳泉市 桃林沟",
+      "chosen": {
+        "name": "桃林沟景区",
+        "state": "山西省",
+        "city": "郊区",
+        "lat": 37.8924727,
+        "lng": 113.5522688,
+        "osm": "way/1429282017"
+      }
+    },
+    {
+      "id": "wanlong-baideng",
+      "name": "大同万龙白登山国际滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "大同万龙白登山国际滑雪场",
+      "chosen": {
+        "name": "大同万龙白登山国际滑雪场",
+        "state": "山西省",
+        "city": "大同市",
+        "lat": 40.1293754,
+        "lng": 113.3789299,
+        "osm": "way/1033576624"
+      }
+    },
+    {
+      "id": "wolongshan-datong",
+      "name": "大同卧龙山滑雪场",
+      "province": "山西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "wolongwan",
+      "name": "卧龙湾滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "晋城市 卧龙湾",
+      "chosen": {
+        "name": "卧龙湾小区",
+        "state": "山西省",
+        "city": "太原市",
+        "lat": 37.8262876,
+        "lng": 112.5046436,
+        "osm": "way/1321791460"
+      }
+    },
+    {
+      "id": "wujinshan",
+      "name": "李宁乌金山国际滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "乌金山",
+      "chosen": {
+        "name": "乌金山镇",
+        "state": "山西省",
+        "city": "晋中市",
+        "lat": 37.7643599,
+        "lng": 112.7209457,
+        "osm": "node/4269766306"
+      }
+    },
+    {
+      "id": "wulaofeng",
+      "name": "永济五老峰滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "五老峰",
+      "chosen": {
+        "name": "五老峰",
+        "state": "山西省",
+        "city": "永济市",
+        "lat": 34.7988353,
+        "lng": 110.5901378,
+        "osm": "node/4523726530"
+      }
+    },
+    {
+      "id": "wulong",
+      "name": "五龙滑雪场",
+      "province": "山西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "xiaoshizi",
+      "name": "小石子景区滑雪场",
+      "province": "山西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "xiling",
+      "name": "曦岭滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "西岭雪山滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 30.7003329,
+        "lng": 103.1867504,
+        "osm": "way/1354178778"
+      }
+    },
+    {
+      "id": "xinanshan",
+      "name": "长治西南山高山滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "南山滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 40.3299657,
+        "lng": 116.8564861,
+        "osm": "way/46999143"
+      }
+    },
+    {
+      "id": "xiyaogou",
+      "name": "西窑沟滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "西窑沟",
+      "chosen": {
+        "name": "西窑沟",
+        "state": "山西省",
+        "city": "右卫镇",
+        "lat": 40.1639907,
+        "lng": 112.3154532,
+        "osm": "node/13430754837"
+      }
+    },
+    {
+      "id": "yongji-nanshan",
+      "name": "永济市南山滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "南山滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 40.3299657,
+        "lng": 116.8564861,
+        "osm": "way/46999143"
+      }
+    },
+    {
+      "id": "yunqiushan",
+      "name": "云丘山滑雪场",
+      "province": "山西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "临汾市 云丘山",
+      "chosen": {
+        "name": "云丘山村",
+        "state": "山西省",
+        "city": "关王庙乡",
+        "lat": 35.7417926,
+        "lng": 111.0322845,
+        "osm": "node/13346825697"
+      }
+    },
+    {
+      "id": "aoshan",
+      "name": "鳌山滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "鳌山滑雪场",
+      "chosen": {
+        "name": "鳌山滑雪场",
+        "state": "陕西省",
+        "city": "宝鸡市",
+        "lat": 34.0173988,
+        "lng": 107.3996577,
+        "osm": "way/1037156692"
+      }
+    },
+    {
+      "id": "bailuyuan",
+      "name": "白鹿原滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "白鹿原滑雪场",
+      "chosen": {
+        "name": "白鹿原滑雪场",
+        "state": "陕西省",
+        "city": "灞桥区",
+        "lat": 34.2178263,
+        "lng": 109.0894174,
+        "osm": "way/1286132214"
+      }
+    },
+    {
+      "id": "baoji-bijie",
+      "name": "宝鸡必捷滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "必捷滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 34.608963,
+        "lng": 108.5219899,
+        "osm": "way/1356118528"
+      }
+    },
+    {
+      "id": "cuihuashan",
+      "name": "西安翠华山滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "西安翠华山滑雪场",
+      "chosen": {
+        "name": "翠华山滑雪场",
+        "state": "陕西省",
+        "city": "长安区",
+        "lat": 33.9696955,
+        "lng": 109.018454,
+        "osm": "way/292818837"
+      }
+    },
+    {
+      "id": "fuxiling",
+      "name": "蓝田簸箕掌伏羲岭滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "蓝田簸箕掌伏羲岭滑雪场",
+      "chosen": {
+        "name": "伏羲岭滑雪场",
+        "state": "陕西省",
+        "city": "蓝田县",
+        "lat": 34.2306193,
+        "lng": 109.3218648,
+        "osm": "way/1356118534"
+      }
+    },
+    {
+      "id": "jingongshan",
+      "name": "韩城晋公山滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "韩城晋公山滑雪场",
+      "chosen": {
+        "name": "晋公山滑雪场",
+        "state": "陕西省",
+        "city": "渭南市",
+        "lat": 35.5214117,
+        "lng": 110.2592622,
+        "osm": "way/1356118537"
+      }
+    },
+    {
+      "id": "jinyanan",
+      "name": "金延安滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "延安国际滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 36.6229193,
+        "lng": 109.4777595,
+        "osm": "way/1122817275"
+      }
+    },
+    {
+      "id": "longquan",
+      "name": "龙泉国际滑雪场",
+      "province": "陕西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "longtoushan",
+      "name": "龙头山国际旅游度假区滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "汉中市 龙头山",
+      "chosen": {
+        "name": "汉中龙头山国际旅游度假区",
+        "state": "陕西省",
+        "city": "",
+        "lat": 32.7622655,
+        "lng": 106.9849256,
+        "osm": "relation/21460855"
+      }
+    },
+    {
+      "id": "longweipo",
+      "name": "渭南龙尾坡必捷滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "必捷滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 34.608963,
+        "lng": 108.5219899,
+        "osm": "way/1356118528"
+      }
+    },
+    {
+      "id": "muhuguan",
+      "name": "牧护关滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "商洛市 牧护关",
+      "chosen": {
+        "name": "牧护关镇",
+        "state": "陕西省",
+        "city": "商洛市",
+        "lat": 34.0095969,
+        "lng": 109.7304703,
+        "osm": "node/14022461470"
+      }
+    },
+    {
+      "id": "qinling-siji",
+      "name": "秦岭四季滑雪场",
+      "province": "陕西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "taibaishan",
+      "name": "太白山滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "太白山滑雪场",
+      "chosen": {
+        "name": "太白山滑雪场",
+        "state": "陕西省",
+        "city": "宝鸡市",
+        "lat": 34.0599789,
+        "lng": 107.8984107,
+        "osm": "way/1135626375"
+      }
+    },
+    {
+      "id": "xian-hotsnow",
+      "name": "西安热雪奇迹",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "热雪奇迹",
+        "state": "",
+        "city": "",
+        "lat": 23.4294246,
+        "lng": 113.2262516,
+        "osm": "relation/11612375"
+      }
+    },
+    {
+      "id": "xian-jihua",
+      "name": "际华冰雪·西安冰雪中心",
+      "province": "陕西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yanan-guoji",
+      "name": "延安国际滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "延安国际滑雪场",
+      "chosen": {
+        "name": "延安国际滑雪场",
+        "state": "陕西省",
+        "city": "宝塔区",
+        "lat": 36.622733,
+        "lng": 109.4790199,
+        "osm": "way/1122817275"
+      }
+    },
+    {
+      "id": "yuanjiacun",
+      "name": "袁家村必捷滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "必捷滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 34.608963,
+        "lng": 108.5219899,
+        "osm": "way/1356118528"
+      }
+    },
+    {
+      "id": "yuhuagong",
+      "name": "玉华宫滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "玉华宫滑雪场",
+      "chosen": {
+        "name": "玉华宫滑雪场",
+        "state": "陕西省",
+        "city": "印台区",
+        "lat": 35.3248253,
+        "lng": 108.9034796,
+        "osm": "way/1356118530"
+      }
+    },
+    {
+      "id": "zhaojin",
+      "name": "照金国际滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "铜川市 照金",
+      "chosen": {
+        "name": "照金镇",
+        "state": "陕西省",
+        "city": "铜川市",
+        "lat": 35.0581265,
+        "lng": 108.6339551,
+        "osm": "node/9659348964"
+      }
+    },
+    {
+      "id": "zhulinpan",
+      "name": "竹林畔滑雪场",
+      "province": "陕西省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "竹林畔滑雪场",
+      "chosen": {
+        "name": "竹林畔滑雪场",
+        "state": "陕西省",
+        "city": "蓝田县",
+        "lat": 34.0088976,
+        "lng": 109.2539147,
+        "osm": "way/1356118525"
+      }
+    },
+    {
+      "id": "ziboshan",
+      "name": "紫柏山国际滑雪场",
+      "province": "陕西省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "shanghai-lplus-snow",
+      "name": "上海耀雪冰雪世界",
+      "province": "上海市",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "上海耀雪冰雪世界",
+      "chosen": {
+        "name": "耀雪冰雪世界",
+        "state": "上海市",
+        "city": "浦东新区",
+        "lat": 30.9217497,
+        "lng": 121.9020694,
+        "osm": "way/1316726163"
+      }
+    },
+    {
+      "id": "shanghai-songjiang-hotsnow",
+      "name": "上海松江冰雪运动综合体（热雪奇迹）",
+      "province": "上海市",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "热雪奇迹",
+        "state": "",
+        "city": "",
+        "lat": 23.4294246,
+        "lng": 113.2262516,
+        "osm": "relation/11612375"
+      }
+    },
+    {
+      "id": "shanghai-yinqixing",
+      "name": "银七星室内滑雪场",
+      "province": "上海市",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "bashan-luopanding",
+      "name": "巴山大峡谷罗盘顶滑雪场",
+      "province": "四川省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "巴山罗盘顶滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 31.6450679,
+        "lng": 108.4336047,
+        "osm": "way/1359335215"
+      }
+    },
+    {
+      "id": "bataishan",
+      "name": "八台山滑雪场",
+      "province": "四川省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "达州市 八台山",
+      "chosen": {
+        "name": "八台山隧道",
+        "state": "四川省",
+        "city": "",
+        "lat": 31.895594,
+        "lng": 108.2793401,
+        "osm": "way/560314809"
+      }
+    },
+    {
+      "id": "bipenggou",
+      "name": "毕棚沟滑雪场",
+      "province": "四川省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "毕棚沟滑雪场",
+      "chosen": {
+        "name": "毕棚沟滑雪场",
+        "state": "四川省",
+        "city": "朴头镇",
+        "lat": 31.3232996,
+        "lng": 102.9540587,
+        "osm": "way/1359306581"
+      }
+    },
+    {
+      "id": "chengdu-hotsnow",
+      "name": "成都热雪奇迹",
+      "province": "四川省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "成都市 成都融创雪世界",
+      "chosen": {
+        "name": "融创雪世界",
+        "state": "四川省",
+        "city": "都江堰市",
+        "lat": 30.9552181,
+        "lng": 103.6166034,
+        "osm": "way/937257286"
+      }
+    },
+    {
+      "id": "emeishan",
+      "name": "峨眉山滑雪场",
+      "province": "四川省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "峨眉山滑雪场",
+      "chosen": {
+        "name": "峨眉山滑雪场",
+        "state": "四川省",
+        "city": "峨眉山市",
+        "lat": 29.5450406,
+        "lng": 103.3281825,
+        "osm": "way/1333661055"
+      }
+    },
+    {
+      "id": "gukede",
+      "name": "谷克德滑雪场",
+      "province": "四川省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "谷克德滑雪场",
+      "chosen": {
+        "name": "谷克德滑雪场",
+        "state": "四川省",
+        "city": "昭觉县 ꏪꐦꑤ",
+        "lat": 27.9253649,
+        "lng": 102.5420318,
+        "osm": "way/1359332323"
+      }
+    },
+    {
+      "id": "jiuhuangshan",
+      "name": "九皇山滑雪场",
+      "province": "四川省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "九皇山滑雪场",
+      "chosen": {
+        "name": "九皇山滑雪场",
+        "state": "四川省",
+        "city": "绵阳市",
+        "lat": 31.9485151,
+        "lng": 104.6939719,
+        "osm": "way/526595463"
+      }
+    },
+    {
+      "id": "mengtun",
+      "name": "孟屯河谷滑雪场",
+      "province": "四川省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "阿坝藏族羌族自治州 孟屯河谷",
+      "chosen": {
+        "name": "孟屯河谷",
+        "state": "四川省",
+        "city": "上孟乡",
+        "lat": 31.7081352,
+        "lng": 103.1099819,
+        "osm": "way/1336427884"
+      }
+    },
+    {
+      "id": "micangshan",
+      "name": "米仓山国家森林公园滑雪场",
+      "province": "四川省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "巴中市 米仓山国家森林公园",
+      "chosen": {
+        "name": "米仓山国家森林公园",
+        "state": "四川省",
+        "city": "南江县",
+        "lat": 32.6912088,
+        "lng": 107.005884,
+        "osm": "relation/21460854"
+      }
+    },
+    {
+      "id": "qiangrengu",
+      "name": "羌人谷滑雪场",
+      "province": "四川省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "羌人谷滑雪场",
+      "chosen": {
+        "name": "羌人谷滑雪场",
+        "state": "四川省",
+        "city": "龙溪乡",
+        "lat": 31.6849263,
+        "lng": 103.503803,
+        "osm": "way/1524517512"
+      }
+    },
+    {
+      "id": "qiongqia",
+      "name": "穹恰冰雪大世界",
+      "province": "四川省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "qixiagou",
+      "name": "奇峡沟冰雪欢乐谷",
+      "province": "四川省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "阿坝藏族羌族自治州 松潘奇峡沟滑雪场",
+      "chosen": {
+        "name": "奇峡沟滑雪场",
+        "state": "四川省",
+        "city": "松潘县 ཟུང་ཆུ་རྫོང།",
+        "lat": 32.9440684,
+        "lng": 103.5378467,
+        "osm": "way/1359331913"
+      }
+    },
+    {
+      "id": "shenmulei",
+      "name": "神木垒滑雪场",
+      "province": "四川省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "taiziling",
+      "name": "九鼎山太子岭滑雪场",
+      "province": "四川省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "九鼎山太子岭滑雪场",
+      "chosen": {
+        "name": "九鼎山·太子岭滑雪场",
+        "state": "四川省",
+        "city": "南新镇",
+        "lat": 31.5187113,
+        "lng": 103.7384679,
+        "osm": "way/1312749200"
+      }
+    },
+    {
+      "id": "wanggangping",
+      "name": "王岗坪滑雪场",
+      "province": "四川省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "王岗坪滑雪场",
+      "chosen": {
+        "name": "王岗坪滑雪场",
+        "state": "四川省",
+        "city": "石棉县",
+        "lat": 29.4741649,
+        "lng": 102.2973287,
+        "osm": "way/1359434334"
+      }
+    },
+    {
+      "id": "xiling-snowmountain",
+      "name": "西岭雪山滑雪场",
+      "province": "四川省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "西岭雪山滑雪场",
+      "chosen": {
+        "name": "西岭雪山滑雪场",
+        "state": "四川省",
+        "city": "大邑县",
+        "lat": 30.7011132,
+        "lng": 103.1867545,
+        "osm": "way/1354178778"
+      }
+    },
+    {
+      "id": "yueba",
+      "name": "月坝滑雪场",
+      "province": "四川省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "zengjiashan",
+      "name": "曾家山国际滑雪场",
+      "province": "四川省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "广元市 曾家山",
+      "chosen": {
+        "name": "曾家山滑雪场",
+        "state": "四川省",
+        "city": "曾家镇",
+        "lat": 32.6353015,
+        "lng": 106.1088949,
+        "osm": "way/1359329107"
+      }
+    },
+    {
+      "id": "zhegushan",
+      "name": "鹧鸪山自然公园滑雪场",
+      "province": "四川省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "鹧鸪山自然公园滑雪场",
+      "chosen": {
+        "name": "鹧鸪山自然公园滑雪场",
+        "state": "四川省",
+        "city": "米亚罗镇",
+        "lat": 31.8766689,
+        "lng": 102.7453741,
+        "osm": "node/9406104804"
+      }
+    },
+    {
+      "id": "jizhou-international",
+      "name": "蓟州国际滑雪场",
+      "province": "天津市",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "天津市 蓟州",
+      "chosen": {
+        "name": "蓟州",
+        "state": "天津市",
+        "city": "蓟州区",
+        "lat": 39.9936505,
+        "lng": 117.3626034,
+        "osm": "node/1799763620"
+      }
+    },
+    {
+      "id": "panshan",
+      "name": "天津盘山滑雪场",
+      "province": "天津市",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yulong",
+      "name": "玉龙滑雪场",
+      "province": "天津市",
+      "status": "kept_existing_wgs84",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "riduo",
+      "name": "日多滑雪场",
+      "province": "西藏自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "baiyun",
+      "name": "白云国际滑雪场度假区",
+      "province": "新疆维吾尔自治区",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "白云滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 43.4415137,
+        "lng": 87.493328,
+        "osm": "way/1354178769"
+      }
+    },
+    {
+      "id": "dujia-nanshan",
+      "name": "度假南山大众滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "度假南山大众滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 43.448651,
+        "lng": 87.4759415,
+        "osm": "way/1573990080"
+      }
+    },
+    {
+      "id": "dushanzi-bingfeng",
+      "name": "独山子冰峰滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "fuhai-mogui",
+      "name": "福海海上魔鬼城滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "hongshulin",
+      "name": "新疆红树林国际滑雪度假区",
+      "province": "新疆维吾尔自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "huocheng-fushoushan",
+      "name": "霍城福寿山滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "jiangjunshan",
+      "name": "将军山国际滑雪度假区",
+      "province": "新疆维吾尔自治区",
+      "status": "converted",
+      "method": "GCJ02→WGS84",
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "jikepulin",
+      "name": "吉克普林国际滑雪度假区",
+      "province": "新疆维吾尔自治区",
+      "status": "converted",
+      "method": "GCJ02→WGS84",
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "kalajun",
+      "name": "喀拉峻滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "karamay-longshan",
+      "name": "克拉玛依龙山滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "kekutuohai",
+      "name": "可可托海国际滑雪度假区",
+      "province": "新疆维吾尔自治区",
+      "status": "converted",
+      "method": "GCJ02→WGS84",
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "nalati",
+      "name": "那拉提国际滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "那拉提哈茵赛滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 43.2816658,
+        "lng": 84.0283616,
+        "osm": "way/1350546208"
+      }
+    },
+    {
+      "id": "nalati-hayinsai",
+      "name": "那拉提哈茵赛滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "那拉提哈茵赛滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 43.2816658,
+        "lng": 84.0283616,
+        "osm": "way/1350546208"
+      }
+    },
+    {
+      "id": "qinggeli-langshan",
+      "name": "青格里狼山国际滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "青格里狼山滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 46.5338084,
+        "lng": 90.351545,
+        "osm": "way/1101207107"
+      }
+    },
+    {
+      "id": "sayram-lake",
+      "name": "赛里木湖国际滑雪度假区",
+      "province": "新疆维吾尔自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "silk-road",
+      "name": "丝绸之路国际度假区",
+      "province": "新疆维吾尔自治区",
+      "status": "converted",
+      "method": "GCJ02→WGS84",
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "tianshan-tianchi",
+      "name": "天山天池国际滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "converted",
+      "method": "GCJ02→WGS84",
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "weisite",
+      "name": "维斯特滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "wenquan-cross",
+      "name": "温泉越野滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "wukesong",
+      "name": "五棵松滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "matched",
+      "method": "nominatim-pass3",
+      "query": "五棵松",
+      "chosen": {
+        "name": "五棵松",
+        "state": "",
+        "city": "海淀区",
+        "lat": 39.9062214,
+        "lng": 116.2680336,
+        "osm": "node/6617849505"
+      }
+    },
+    {
+      "id": "wuqia-yunfeng",
+      "name": "乌恰县云峰滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yangguang",
+      "name": "阳光滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "阳光滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 43.4454286,
+        "lng": 87.4853487,
+        "osm": "way/1573972850"
+      }
+    },
+    {
+      "id": "yekaxia",
+      "name": "野卡峡野雪公园",
+      "province": "新疆维吾尔自治区",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "野卡峡野雪滑雪区（暂无缆车）",
+        "state": "",
+        "city": "",
+        "lat": 48.1743614,
+        "lng": 88.303619,
+        "osm": "way/1351118810"
+      }
+    },
+    {
+      "id": "yiligedai",
+      "name": "伊力格代滑雪场",
+      "province": "新疆维吾尔自治区",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "dahai-caoshan",
+      "name": "会泽大海草山国际滑雪度假区",
+      "province": "云南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "曲靖市 会泽大海草山",
+      "chosen": {
+        "name": "大海草山",
+        "state": "云南省",
+        "city": "会泽县",
+        "lat": 26.2243739,
+        "lng": 103.2655547,
+        "osm": "node/12108167541"
+      }
+    },
+    {
+      "id": "jiaozi",
+      "name": "轿子雪山国际滑雪场",
+      "province": "云南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "轿子雪山国际滑雪场",
+      "chosen": {
+        "name": "轿子雪山国际滑雪场",
+        "state": "云南省",
+        "city": "禄劝彝族苗族自治县",
+        "lat": 26.0583226,
+        "lng": 102.8193907,
+        "osm": "way/1144268627"
+      }
+    },
+    {
+      "id": "kunming-hotsnow",
+      "name": "昆明热雪奇迹",
+      "province": "云南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "昆明市 昆明融创雪世界",
+      "chosen": {
+        "name": "融创雪世界",
+        "state": "云南省",
+        "city": "西山区",
+        "lat": 25.0195313,
+        "lng": 102.6482178,
+        "osm": "way/764038640"
+      }
+    },
+    {
+      "id": "qixingxue",
+      "name": "香格里拉七星雪滑雪场",
+      "province": "云南省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "shilin-bingxue",
+      "name": "石林冰雪海洋世界",
+      "province": "云南省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "石林冰雪海洋世界",
+      "chosen": {
+        "name": "石林冰雪海洋世界",
+        "state": "云南省",
+        "city": "昆明市",
+        "lat": 24.8148764,
+        "lng": 103.3092444,
+        "osm": "way/1103666631"
+      }
+    },
+    {
+      "id": "damingshan",
+      "name": "大明山万松岭滑雪场",
+      "province": "浙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "杭州 大明山滑雪场",
+      "chosen": {
+        "name": "大明山滑雪场",
+        "state": "浙江省",
+        "city": "临安区",
+        "lat": 30.0260698,
+        "lng": 118.9919185,
+        "osm": "way/1358537125"
+      }
+    },
+    {
+      "id": "guanyintang",
+      "name": "安吉观音堂滑雪场",
+      "province": "浙江省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "观音塘",
+      "chosen": {
+        "name": "观音塘",
+        "state": "浙江省",
+        "city": "上城区",
+        "lat": 30.2470526,
+        "lng": 120.1956215,
+        "osm": "node/9495187316"
+      }
+    },
+    {
+      "id": "hangzhou-hotsnow",
+      "name": "杭州热雪奇迹（在建）",
+      "province": "浙江省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "热雪奇迹",
+        "state": "",
+        "city": "",
+        "lat": 23.4294246,
+        "lng": 113.2262516,
+        "osm": "relation/11612375"
+      }
+    },
+    {
+      "id": "hangzhou-xuejixing",
+      "name": "雪极星城市滑雪中心",
+      "province": "浙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "huzhou-longzhimeng",
+      "name": "太湖龙之梦冰雪世界",
+      "province": "浙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "jiangnan-tianchi",
+      "name": "安吉江南天池滑雪场",
+      "province": "浙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "安吉江南天池滑雪场",
+      "chosen": {
+        "name": "安吉江南天池滑雪场",
+        "state": "浙江省",
+        "city": "安吉县",
+        "lat": 30.4728809,
+        "lng": 119.5920329,
+        "osm": "way/555897348"
+      }
+    },
+    {
+      "id": "lishui-nanminghu",
+      "name": "丽水莲都南明湖冰雪大世界",
+      "province": "浙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "qingtian-leyuan",
+      "name": "青田乐园室内滑雪场",
+      "province": "浙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "青田乐园室内滑雪场",
+      "chosen": {
+        "name": "青田乐园室内滑雪场",
+        "state": "浙江省",
+        "city": "丽水市",
+        "lat": 28.2644924,
+        "lng": 120.1292113,
+        "osm": "way/1359796499"
+      }
+    },
+    {
+      "id": "shanglianggang",
+      "name": "宁波商量岗滑雪场",
+      "province": "浙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "宁波商量岗滑雪场",
+      "chosen": {
+        "name": "商量岗滑雪场",
+        "state": "浙江省",
+        "city": "奉化区",
+        "lat": 29.7225333,
+        "lng": 121.1981603,
+        "osm": "way/973901268"
+      }
+    },
+    {
+      "id": "shaoxing-qiaobo",
+      "name": "绍兴乔波冰雪世界",
+      "province": "浙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "绍兴乔波冰雪世界",
+      "chosen": {
+        "name": "乔波冰雪世界",
+        "state": "浙江省",
+        "city": "柯桥区",
+        "lat": 30.0569283,
+        "lng": 120.4721799,
+        "osm": "way/566717681"
+      }
+    },
+    {
+      "id": "shengxianli",
+      "name": "桐庐生仙里国际滑雪场",
+      "province": "浙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "杭州 桐庐生仙里",
+      "chosen": {
+        "name": "桐庐生仙里滑雪场",
+        "state": "浙江省",
+        "city": "桐庐县",
+        "lat": 29.9950165,
+        "lng": 119.2476187,
+        "osm": "way/1358546915"
+      }
+    },
+    {
+      "id": "taizhou-hotsnow",
+      "name": "台州黄金海岸TOD冰雪运动中心（热雪奇迹）",
+      "province": "浙江省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "热雪奇迹",
+        "state": "",
+        "city": "",
+        "lat": 23.4294246,
+        "lng": 113.2262516,
+        "osm": "relation/11612375"
+      }
+    },
+    {
+      "id": "taizhou-tiantaishan",
+      "name": "绿城天台山雪乐园",
+      "province": "浙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "wencheng-tianebao",
+      "name": "文成天鹅堡室内滑雪场",
+      "province": "浙江省",
+      "status": "matched",
+      "method": "overpass-bulk",
+      "query": null,
+      "chosen": {
+        "name": "天鹅堡滑雪场",
+        "state": "",
+        "city": "",
+        "lat": 27.8649775,
+        "lng": 119.8321222,
+        "osm": "way/1359796587"
+      }
+    },
+    {
+      "id": "wenzhou-qite",
+      "name": "温州鹿城奇特冰雪乐园",
+      "province": "浙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "wenzhou-zhongti",
+      "name": "温州中体冰雪城",
+      "province": "浙江省",
+      "status": "missing",
+      "method": null,
+      "query": null,
+      "chosen": null
+    },
+    {
+      "id": "yunshang-caoyuan",
+      "name": "安吉云上草原星空滑雪场",
+      "province": "浙江省",
+      "status": "matched",
+      "method": "nominatim-pass2",
+      "query": "安吉云上草原",
+      "chosen": {
+        "name": "云上草原高山四季旅游度假区",
+        "state": "浙江省",
+        "city": "安吉县",
+        "lat": 30.4496764,
+        "lng": 119.6412332,
+        "osm": "node/9107233368"
+      }
+    },
+    {
+      "id": "zhedong-diyijian",
+      "name": "宁海浙东第一尖滑雪场",
+      "province": "浙江省",
+      "status": "matched",
+      "method": "nominatim",
+      "query": "宁海浙东第一尖滑雪场",
+      "chosen": {
+        "name": "浙东第一尖滑雪场",
+        "state": "浙江省",
+        "city": "宁海县",
+        "lat": 29.4073361,
+        "lng": 121.2400243,
+        "osm": "way/1181974280"
+      }
+    }
+  ]
+}

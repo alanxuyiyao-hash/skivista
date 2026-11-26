@@ -1,0 +1,96 @@
+{
+  "resorts": [
+    {
+      "id": "xiling-snowmountain",
+      "name_official": "西岭雪山滑雪场",
+      "aliases": ["成都西岭雪山滑雪场", "四川大邑西岭雪山滑雪旅游度假地"],
+      "province": "四川省",
+      "city": "成都市",
+      "district": "大邑县",
+      "location": { "lat": null, "lng": null, "system": "unknown", "source": null },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "冬季滑雪(12月中下旬-3月)，夏季滑草，四季运营",
+      "website": null,
+      "official_accounts": { "wechat": null, "weibo": null, "douyin": null, "other": null },
+      "scale": {
+        "trails_count": 7,
+        "total_length_km": 4,
+        "vertical_m": null,
+        "lifts_count": 7,
+        "area_hectares": 20,
+        "summit_elev_m": 2400,
+        "base_elev_m": 2200
+      },
+      "opened_year": 1998,
+      "notes": "南方规模最大高山滑雪场、南方唯一首批国家级滑雪旅游度假地。现官方口径7条雪道、雪道总面积约20万㎡、滑雪区海拔2200-2400m；旧资料口径不一(央视旧稿称雪道总长10km/索道9条，百科旧稿称初级5条3km+中级1条2km，成都市文旅局称雪道总长4km)，取近年官方口径并在建模时以实测为准。另有2580m观光索道(落差1000m)连接滑雪场与日月坪，属景区交通索道非雪道缆车。2025年冬新增西岭·熊猫地形公园(18000㎡，西南最大滑雪地形公园)。",
+      "sources": [
+        "https://baike.baidu.com/item/%E8%A5%BF%E5%B2%AD%E9%9B%AA%E5%B1%B1%E6%BB%91%E9%9B%AA%E5%9C%BA/10111631",
+        "https://www.cctv.com/special/353/1/32079.html",
+        "https://baike.quark.cn/baike?id=0c5ede690e3942c79621bcad5f6ab847"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "yanan-guoji",
+      "name_official": "延安国际滑雪场",
+      "aliases": ["延安新区国际滑雪场"],
+      "province": "陕西省",
+      "city": "延安市",
+      "district": "宝塔区",
+      "location": { "lat": null, "lng": null, "system": "unknown", "source": "延安新区北区贵人峁西侧(文字描述)" },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "冬季运营；同程页面曾标'暂停营业'(可能为淡季状态)，待核实",
+      "website": null,
+      "official_accounts": { "wechat": null, "weibo": null, "douyin": null, "other": null },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": 5.5,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": 43.3,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": 2017,
+      "notes": "延安市新区投资开发建设有限公司运营。占地约650亩(约43.3公顷)，总造雪面积约322.5亩；规划雪道11条总长约5.5km(规划口径，建成条数待核实)，分初级赛道与中高级赛道。2024年12月14日开业并举办陕西省单板滑雪积分赛等赛事。与金延安滑雪场为两个不同雪场。",
+      "sources": [
+        "https://baike.baidu.com/item/%E5%BB%B6%E5%AE%89%E6%96%B0%E5%8C%BA%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA/20493482",
+        "https://m.ly.com/scenery_1/detail/?sceneryId=639011",
+        "https://www.yanan.gov.cn/gk/fdzdgknr/shgy/wtly/wlyw/gsgg/1873529686773014529.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "jinyanan",
+      "name_official": "金延安滑雪场",
+      "aliases": ["圣地河谷·金延安滑雪场"],
+      "province": "陕西省",
+      "city": "延安市",
+      "district": "宝塔区",
+      "location": { "lat": null, "lng": null, "system": "unknown", "source": "河庄坪金延安景区内(文字描述)" },
+      "type": "outdoor",
+      "status": "operating",
+      "status_note": "冬季运营，每年12月前后开板(2024年12月21日第六届金延安冰雪文化旅游节开幕)",
+      "website": null,
+      "official_accounts": { "wechat": null, "weibo": null, "douyin": null, "other": null },
+      "scale": {
+        "trails_count": null,
+        "total_length_km": null,
+        "vertical_m": null,
+        "lifts_count": null,
+        "area_hectares": 3.8,
+        "summit_elev_m": null,
+        "base_elev_m": null
+      },
+      "opened_year": null,
+      "notes": "陕旅集团延安商业运营管理有限公司运营，位于河庄坪金延安景区(圣地河谷·金延安东区F地块)。占地3.8万㎡，设130米初级滑雪道，以嬉雪娱乐为主(雪圈/雪地坦克等数十项)。截至2023年2月已运营三年(约2020年投用)。与延安国际滑雪场为两个不同雪场。",
+      "sources": [
+        "https://baike.baidu.com/item/%E9%87%91%E5%BB%B6%E5%AE%89%E6%BB%91%E9%9B%AA%E5%9C%BA/68926730",
+        "https://www.yanan.gov.cn/gk/fdzdgknr/shgy/wtly/wlyw/gsgg/1873529686773014529.html"
+      ],
+      "data_quality": "partial"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "resorts": [
+    {
+      "id": "baiyun",
+      "scale": {
+        "trails_count": 8,
+        "lifts_count": 2
+      },
+      "note": "【2026-11核对】OSM核实：云道系列8条（4晋/5唐/6宋/7元/8明/9清/10新疆/11中华）+云道区2条吊厢索道。原记录trails_count=13/lifts_count=2中雪道数过时；欢乐谷/玄奘大道/艾文大道/非常道/买买提道及1-6号索道经几何核实属丝绸之路国际度假区（silk-road）。",
+      "sources": [
+        "https://www.openstreetmap.org/#map=15/43.4415/87.4933"
+      ]
+    }
+  ]
+}

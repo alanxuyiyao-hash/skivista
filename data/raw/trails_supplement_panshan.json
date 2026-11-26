@@ -1,0 +1,23 @@
+{
+  "trails": [
+    {
+      "id": "panshan--xuedao-qu",
+      "resort_id": "panshan",
+      "name": "雪道区（聚合记录，OSM无名）",
+      "number": null,
+      "difficulty_official": "unknown",
+      "length_m": 1622,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】OSM有6条无名downhill way（1358305207-212，总长约1622米），无难度标签、无索道记录；官方雪道名录未查到，等级/名称待核实。几何可用于3D建模。",
+      "data_quality": "stub",
+      "sources": [
+        "https://www.openstreetmap.org/way/1358305207",
+        "https://www.openstreetmap.org/#map=16/40.0635/117.2855"
+      ]
+    }
+  ],
+  "lifts": []
+}

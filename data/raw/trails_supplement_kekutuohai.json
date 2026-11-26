@@ -1,0 +1,192 @@
+{
+  "trails": [
+    {
+      "id": "kekutuohai--dalang-shanji",
+      "resort_id": "kekutuohai",
+      "name": "大狼山脊-严禁左转",
+      "number": null,
+      "difficulty_official": "expert",
+      "length_m": 4279,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】长度按OSM几何实测（https://www.openstreetmap.org/way/1571237003），OSM难度标签=freeride。OSM标freeride；名称含\"严禁左转\"安全警示，高危野雪线路。可可托海以野雪/大山滑行著称，狼王系列为高海拔野雪线路，长度含预估成分，滑行需评估雪况并结伴。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1571237003"
+      ]
+    },
+    {
+      "id": "kekutuohai--xiaolangwang-shangu",
+      "resort_id": "kekutuohai",
+      "name": "小狼王山谷",
+      "number": null,
+      "difficulty_official": "expert",
+      "length_m": 4182,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】长度按OSM几何实测（https://www.openstreetmap.org/way/1313919321），OSM难度标签=intermediate。OSM标intermediate，但属狼王野雪区域，按专家级野雪记录。可可托海以野雪/大山滑行著称，狼王系列为高海拔野雪线路，长度含预估成分，滑行需评估雪况并结伴。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1313919321"
+      ]
+    },
+    {
+      "id": "kekutuohai--zhongji-lang",
+      "resort_id": "kekutuohai",
+      "name": "终极狼（高危、预估）",
+      "number": null,
+      "difficulty_official": "expert",
+      "length_m": 3333,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】长度按OSM几何实测（https://www.openstreetmap.org/way/1570311474），OSM难度标签=freeride。OSM标freeride，名称自带\"高危、预估\"警示。可可托海以野雪/大山滑行著称，狼王系列为高海拔野雪线路，长度含预估成分，滑行需评估雪况并结伴。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1570311474"
+      ]
+    },
+    {
+      "id": "kekutuohai--xiaolangwang-shanji",
+      "resort_id": "kekutuohai",
+      "name": "小狼王山脊",
+      "number": null,
+      "difficulty_official": "expert",
+      "length_m": 2800,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】长度按OSM几何实测（https://www.openstreetmap.org/way/1313919322），OSM难度标签=intermediate。OSM标intermediate，但属狼王野雪区域，按专家级野雪记录。可可托海以野雪/大山滑行著称，狼王系列为高海拔野雪线路，长度含预估成分，滑行需评估雪况并结伴。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1313919322"
+      ]
+    },
+    {
+      "id": "kekutuohai--chaoji-lang",
+      "resort_id": "kekutuohai",
+      "name": "超级狼-高危、预估",
+      "number": null,
+      "difficulty_official": "expert",
+      "length_m": 2774,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】长度按OSM几何实测（https://www.openstreetmap.org/way/1570311475），OSM难度标签=freeride。OSM标freeride，名称自带\"高危、预估\"警示。可可托海以野雪/大山滑行著称，狼王系列为高海拔野雪线路，长度含预估成分，滑行需评估雪况并结伴。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1570311475"
+      ]
+    },
+    {
+      "id": "kekutuohai--jiuji-lang",
+      "resort_id": "kekutuohai",
+      "name": "究极狼（高危、预估）",
+      "number": null,
+      "difficulty_official": "expert",
+      "length_m": 2358,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】长度按OSM几何实测（https://www.openstreetmap.org/way/1570311473），OSM难度标签=freeride。OSM标freeride，名称自带\"高危、预估\"警示。可可托海以野雪/大山滑行著称，狼王系列为高海拔野雪线路，长度含预估成分，滑行需评估雪况并结伴。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1570311473"
+      ]
+    },
+    {
+      "id": "kekutuohai--zhong-lang",
+      "resort_id": "kekutuohai",
+      "name": "中狼-预估、高危",
+      "number": null,
+      "difficulty_official": "expert",
+      "length_m": 1581,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】长度按OSM几何实测（https://www.openstreetmap.org/way/1570311476），OSM难度标签=freeride。OSM标freeride，名称自带\"预估、高危\"警示。可可托海以野雪/大山滑行著称，狼王系列为高海拔野雪线路，长度含预估成分，滑行需评估雪况并结伴。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1570311476"
+      ]
+    },
+    {
+      "id": "kekutuohai--xiaolangwang-lanche",
+      "resort_id": "kekutuohai",
+      "name": "小狼王缆车道",
+      "number": null,
+      "difficulty_official": "expert",
+      "length_m": 1205,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】长度按OSM几何实测（https://www.openstreetmap.org/way/1313919332），OSM难度标签=expert。沿小狼王缆车下方的野雪道。可可托海以野雪/大山滑行著称，狼王系列为高海拔野雪线路，长度含预估成分，滑行需评估雪况并结伴。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1313919332"
+      ]
+    },
+    {
+      "id": "kekutuohai--tianran-u",
+      "resort_id": "kekutuohai",
+      "name": "天然U槽",
+      "number": null,
+      "difficulty_official": "expert",
+      "length_m": 914,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】长度按OSM几何实测（https://www.openstreetmap.org/way/1313919327），OSM难度标签=intermediate。OSM标intermediate；天然U型槽野雪地形，按专家级记录。可可托海以野雪/大山滑行著称，狼王系列为高海拔野雪线路，长度含预估成分，滑行需评估雪况并结伴。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1313919327"
+      ]
+    },
+    {
+      "id": "kekutuohai--xiaolangwang-changgui",
+      "resort_id": "kekutuohai",
+      "name": "小狼王山脊下山谷常规线",
+      "number": null,
+      "difficulty_official": "advanced",
+      "length_m": 650,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】长度按OSM几何实测（https://www.openstreetmap.org/way/1555343236），OSM难度标签=advanced。小狼王山脊下撤山谷的常规线路。可可托海以野雪/大山滑行著称，狼王系列为高海拔野雪线路，长度含预估成分，滑行需评估雪况并结伴。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1555343236"
+      ]
+    },
+    {
+      "id": "kekutuohai--jinsi-yu",
+      "resort_id": "kekutuohai",
+      "name": "金丝玉道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "length_m": 410,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "width_m": null,
+      "lift_ids": [],
+      "difficulty_note": "【2026-11核对】长度按OSM几何实测（https://www.openstreetmap.org/way/1313919330），OSM难度标签=intermediate。可可托海以野雪/大山滑行著称，狼王系列为高海拔野雪线路，长度含预估成分，滑行需评估雪况并结伴。",
+      "data_quality": "partial",
+      "sources": [
+        "https://www.openstreetmap.org/way/1313919330"
+      ]
+    }
+  ],
+  "lifts": []
+}

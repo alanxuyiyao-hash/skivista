@@ -1,0 +1,4159 @@
+{
+  "trails": [
+    {
+      "id": "wanlong--changlong",
+      "resort_id": "wanlong",
+      "name": "长龙道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均坡度8度、最大坡度12度 【2026-11核对】官方最长初级道4500m/均坡5-8°（马蜂窝），大众点评列初级；OSM标intermediate误。维持beginner。",
+      "start_point": "山顶（1/2/5/6索共同山顶站，山顶左侧）",
+      "end_point": null,
+      "start_elev_m": 1857,
+      "end_elev_m": null,
+      "length_m": 4160,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanlong--yulong",
+        "wanlong--youlong",
+        "云顶云龙连接道"
+      ],
+      "forks": "长龙道分叉：左支接玉龙道、前方接游龙道；山顶右侧蓝旗方向可滑入云顶（云龙连接道）",
+      "lift_ids": [
+        "wanlong--lift-1",
+        "wanlong--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.ixigua.com/7340283875618685494",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://www.mafengwo.cn/gonglve/ziyouxing/409302.html",
+        "https://m.dianping.com/ugcdetail/220033500?bizType=29"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--duanlong",
+      "resort_id": "wanlong",
+      "name": "短龙道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均坡度6度、最大坡度9度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 800,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-1",
+        "wanlong--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--wolong",
+      "resort_id": "wanlong",
+      "name": "卧龙道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均坡度5度、最大坡度12度 【2026-11核对】官方初级道（马蜂窝初级5条之一，均坡5-8°）；OSM标intermediate误。维持beginner。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1668,
+      "end_elev_m": null,
+      "length_m": 300,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-carpet-wolong"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://m.dianping.com/ugcdetail/309776696?bizType=29&msource=baiduappugc&sceneType=0",
+        "https://www.mafengwo.cn/gonglve/ziyouxing/409302.html",
+        "https://m.dianping.com/ugcdetail/220033500?bizType=29"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--jiaolong",
+      "resort_id": "wanlong",
+      "name": "娇龙道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均坡度7度、最大坡度10度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1646,
+      "end_elev_m": null,
+      "length_m": 700,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--youlong",
+      "resort_id": "wanlong",
+      "name": "游龙道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度15度、最大坡度22度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1885,
+      "end_elev_m": null,
+      "length_m": 3500,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanlong--changlong"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-1",
+        "wanlong--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://www.ixigua.com/7340283875618685494"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--yulong",
+      "resort_id": "wanlong",
+      "name": "玉龙道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度18度、最大坡度20度；金龙道、银龙道汇入玉龙道下半段",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2110,
+      "end_elev_m": null,
+      "length_m": 2500,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanlong--jinlong",
+        "wanlong--yinlong",
+        "wanlong--changlong"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-1",
+        "wanlong--lift-2"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://post.smzdm.com/p/a658e96e/",
+        "https://m.dianping.com/ugcdetail/309776696?bizType=29&msource=baiduappugc&sceneType=0"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--feilong",
+      "resort_id": "wanlong",
+      "name": "飞龙道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度20度、最大坡度25度；攻略列为常保留非机压野雪的道之一",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2079,
+      "end_elev_m": null,
+      "length_m": 1300,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-1",
+        "wanlong--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://post.smzdm.com/p/a2637022/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--xiaolong",
+      "resort_id": "wanlong",
+      "name": "小龙道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度10度、最大坡度18度；参数表\"最高海拔856米\"疑为笔误，海拔未采用",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 600,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-1",
+        "wanlong--lift-2"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://m.dianping.com/ugcdetail/309776696?bizType=29&msource=baiduappugc&sceneType=0"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--kulong",
+      "resort_id": "wanlong",
+      "name": "酷龙道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度22度、最大坡度25度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1792,
+      "end_elev_m": null,
+      "length_m": 799,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--yinlong",
+      "resort_id": "wanlong",
+      "name": "银龙道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度12度、最大坡度15度；末端接大奔头；汇入玉龙道下半段 【2026-11核对】马蜂窝官方口径中级道（均坡10-18°），下段大奔头为万龙最陡32°+高级段；OSM整体标advanced反映大奔头段。维持intermediate（分段难度）。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2110,
+      "end_elev_m": null,
+      "length_m": 1300,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanlong--yulong",
+        "wanlong--dabentou"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-1",
+        "wanlong--lift-2"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://post.smzdm.com/p/a658e96e/",
+        "https://baike.sogou.com/v1812260.htm",
+        "https://m.dianping.com/ugcdetail/309776696?bizType=29&msource=baiduappugc&sceneType=0",
+        "https://www.mafengwo.cn/gonglve/ziyouxing/409302.html",
+        "https://zhuanlan.zhihu.com/p/1906122577702810032"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--yulong2",
+      "resort_id": "wanlong",
+      "name": "雨龙道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度12度、最大坡度13度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1752,
+      "end_elev_m": null,
+      "length_m": 850,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--zilong",
+      "resort_id": "wanlong",
+      "name": "紫龙道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度10度、最大坡度12度；五彩龙道岔口右支→紫龙道→隧道桥洞→7索",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1660,
+      "end_elev_m": null,
+      "length_m": 700,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanlong--wucailong"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-7"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://tv.sohu.com/v/dXMvNDM5NDE0OTIwLzY5NjM0MjgxNi5zaHRtbA==.html?channeled=2001040002&vid=696342816"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--wucailong",
+      "resort_id": "wanlong",
+      "name": "五彩龙道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度16度、最大坡度25度 【2026-11核对】大众点评220033500中级道列五彩龙；OSM标advanced疑误（或部分陡段）。维持intermediate。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1978,
+      "end_elev_m": null,
+      "length_m": 1800,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanlong--huanglong",
+        "wanlong--lvlong",
+        "wanlong--zilong"
+      ],
+      "forks": "三条线路：主道岔口左→黄龙道→7索；旁侧绿龙道→底端岔口→7索；岔口右→紫龙道→隧道桥洞→7索",
+      "lift_ids": [
+        "wanlong--lift-7"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://tv.sohu.com/v/dXMvNDM5NDE0OTIwLzY5NjM0MjgxNi5zaHRtbA==.html?channeled=2001040002&vid=696342816",
+        "https://m.dianping.com/ugcdetail/220033500?bizType=29"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--zhonghualong",
+      "resort_id": "wanlong",
+      "name": "中华龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度16度、最大坡度26度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1873,
+      "end_elev_m": null,
+      "length_m": 3000,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--jinlong",
+      "resort_id": "wanlong",
+      "name": "金龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度18度、最大坡度26度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2109,
+      "end_elev_m": null,
+      "length_m": 1900,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanlong--yulong"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-1",
+        "wanlong--lift-2"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://post.smzdm.com/p/a658e96e/",
+        "https://m.dianping.com/ugcdetail/309776696?bizType=29&msource=baiduappugc&sceneType=0"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--konglong",
+      "resort_id": "wanlong",
+      "name": "恐龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度20度、最大坡度25度；攻略列为常保留非机压野雪的道之一",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2100,
+      "end_elev_m": null,
+      "length_m": 1100,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-1",
+        "wanlong--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://post.smzdm.com/p/a2637022/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--xianglong",
+      "resort_id": "wanlong",
+      "name": "翔龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度19度、最大坡度26度；攻略列为常保留非机压野雪的道之一",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 900,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://post.smzdm.com/p/a2637022/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--xuanlong",
+      "resort_id": "wanlong",
+      "name": "炫龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度22度、最大坡度31度；蘑菇混合道，攻大奔头前的热身道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1834,
+      "end_elev_m": null,
+      "length_m": 1900,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanlong--dabentou"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-1",
+        "wanlong--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://post.smzdm.com/p/a2637022/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--menglong",
+      "resort_id": "wanlong",
+      "name": "猛龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度22度、最大坡度30度；攻略列为常保留非机压野雪的道之一",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1830,
+      "end_elev_m": null,
+      "length_m": 1800,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://post.smzdm.com/p/a2637022/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--dabentou",
+      "resort_id": "wanlong",
+      "name": "大奔头",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度24度、最大坡度30度；位于银龙道末端，宽约90米的陡坡蘑菇段",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1908,
+      "end_elev_m": null,
+      "length_m": 400,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 90,
+      "connections": [
+        "wanlong--yinlong",
+        "wanlong--xuanlong"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-1",
+        "wanlong--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://baike.sogou.com/v1812260.htm",
+        "https://post.smzdm.com/p/a2637022/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--weilong",
+      "resort_id": "wanlong",
+      "name": "威龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度18度、最大坡度26度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1663,
+      "end_elev_m": null,
+      "length_m": 2000,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-5",
+        "wanlong--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--tenglong",
+      "resort_id": "wanlong",
+      "name": "腾龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度18度、最大坡度28度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2018,
+      "end_elev_m": null,
+      "length_m": 1900,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-5",
+        "wanlong--lift-6"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://m.dianping.com/ugcdetail/309776696?bizType=29&msource=baiduappugc&sceneType=0"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--yilong",
+      "resort_id": "wanlong",
+      "name": "逸龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 650,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--hailong",
+      "resort_id": "wanlong",
+      "name": "海龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度19度、最大坡度22度 【2026-11核对】大众点评220033500/212488424高级道列海龙道（西坡，坡度不大算简单高级）；OSM标intermediate为体感口径。维持advanced。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2010,
+      "end_elev_m": null,
+      "length_m": 1880,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-5",
+        "wanlong--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://m.dianping.com/ugcdetail/220033500?bizType=29",
+        "https://m.dianping.com/ugcdetail/212488424?bizType=29"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--wulong",
+      "resort_id": "wanlong",
+      "name": "雾龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 400,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--shuanglong",
+      "resort_id": "wanlong",
+      "name": "霜龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度25度、最大坡度30度；6索右侧；攻略列为常保留非机压野雪的道之一",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2015,
+      "end_elev_m": null,
+      "length_m": 650,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-5",
+        "wanlong--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://www.ixigua.com/7340283875618685494",
+        "https://post.smzdm.com/p/a2637022/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--xuelong",
+      "resort_id": "wanlong",
+      "name": "雪龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度19度、最大坡度28度；6索右侧",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1993,
+      "end_elev_m": null,
+      "length_m": 550,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-5",
+        "wanlong--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://www.ixigua.com/7340283875618685494"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--fenglong",
+      "resort_id": "wanlong",
+      "name": "风龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度27度、最大坡度29度；6索右侧；攻略列为常保留非机压野雪的道之一",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1991,
+      "end_elev_m": null,
+      "length_m": 2600,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-5",
+        "wanlong--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://www.ixigua.com/7340283875618685494",
+        "https://post.smzdm.com/p/a2637022/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--yunlong",
+      "resort_id": "wanlong",
+      "name": "云龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度12度、最大坡度25度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2057,
+      "end_elev_m": null,
+      "length_m": 2200,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-5",
+        "wanlong--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--lvlong",
+      "resort_id": "wanlong",
+      "name": "绿龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度18度、最大坡度30度；五彩龙道旁侧线路，底端岔口接7索",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2024,
+      "end_elev_m": null,
+      "length_m": 1800,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanlong--wucailong"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-7"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://tv.sohu.com/v/dXMvNDM5NDE0OTIwLzY5NjM0MjgxNi5zaHRtbA==.html?channeled=2001040002&vid=696342816"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--chilong",
+      "resort_id": "wanlong",
+      "name": "赤龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度20度、最大坡度25度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1699,
+      "end_elev_m": null,
+      "length_m": 200,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--huanglong",
+      "resort_id": "wanlong",
+      "name": "黄龙道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度22度、最大坡度30度；五彩龙道主道岔口左支→黄龙道→7索",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1779,
+      "end_elev_m": null,
+      "length_m": 850,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanlong--wucailong"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-7"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://tv.sohu.com/v/dXMvNDM5NDE0OTIwLzY5NjM0MjgxNi5zaHRtbA==.html?channeled=2001040002&vid=696342816"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--qisuo-lianjie",
+      "resort_id": "wanlong",
+      "name": "七索连接道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；见万龙日场开放雪道清单，连接7索区域",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanlong--lift-7"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://tv.sohu.com/v/dXMvNDM5NDE0OTIwLzY5NjM0MjgxNi5zaHRtbA==.html?channeled=2001040002&vid=696342816"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--3-hubu",
+      "resort_id": "thaiwoo",
+      "name": "狐步",
+      "number": "3",
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均坡度5.2度、最大坡度5.2度；英文名Fox Trot",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1752,
+      "end_elev_m": null,
+      "length_m": 553,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-8"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--8-yebu",
+      "resort_id": "thaiwoo",
+      "name": "曳步",
+      "number": "8",
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均坡度6.8度、最大坡度6.8度；英文名Shuffle；曳步接10索为东→西转场线路；锐舞公园（7公顷，一步团队修建）经8号缆车通达",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1834,
+      "end_elev_m": null,
+      "length_m": 510,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "10索下站（东→西转场）"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-8"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://www.thaiwoo.com/p/huaxueditu2018",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--8a",
+      "resort_id": "thaiwoo",
+      "name": "8A（直达雪滩连接线）",
+      "number": "8A",
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均坡度5.2度、最大坡度5.7度；连接线：9索下站西侧→8索/4索下站，长约600余米、低约50米，中途魔毯可返回9索下站实现西→东转场",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1705,
+      "end_elev_m": null,
+      "length_m": 648,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "thaiwoo--4j-shasa",
+        "9索下站（魔毯返回，西→东转场）"
+      ],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--9d-qiaqia",
+      "resort_id": "thaiwoo",
+      "name": "恰恰",
+      "number": "9D",
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均坡度9.6度、最大坡度9.6度；英文名Cha Cha",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1768,
+      "end_elev_m": null,
+      "length_m": 347,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-9"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--9e-palapala",
+      "resort_id": "thaiwoo",
+      "name": "啪啦啪啦",
+      "number": "9E",
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均坡度9.1度、最大坡度12.4度；英文名Para Para",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1851,
+      "end_elev_m": null,
+      "length_m": 975,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-9"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--4b-boerka",
+      "resort_id": "thaiwoo",
+      "name": "波尔卡",
+      "number": "4B",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度20.8度、最大坡度23.7度；参数表列中级，但多数攻略及FIS资料称高级（FIS认证赛道）；英文名Polka FIS；小舞池地形公园位于4B/4C交接处",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1864,
+      "end_elev_m": null,
+      "length_m": 510,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-4"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://www.thaiwoo.com/p/huaxueditu2018",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--4c-huaerzi",
+      "resort_id": "thaiwoo",
+      "name": "华尔兹",
+      "number": "4C",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度14.6度、最大坡度20.3度；英文名Waltz FIS；下段为FIS大回转场地（猫跳窄道段）；小舞池地形公园位于4B/4C交接处",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1998,
+      "end_elev_m": null,
+      "length_m": 1392,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "thaiwoo--4b-boerka",
+        "thaiwoo--4a-lunba"
+      ],
+      "forks": "4索中站最左岔路=华尔兹下行→三岔口：右为华尔兹下段、中为4B波尔卡、左为4A伦巴；山顶分岔左支为4C华尔兹上段",
+      "lift_ids": [
+        "thaiwoo--lift-4"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://www.thaiwoo.com/p/huaxueditu2018",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--4d-kangkang",
+      "resort_id": "thaiwoo",
+      "name": "康康",
+      "number": "4D",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度17.2度、最大坡度23.7度；英文名Can Can；4索中站右手第三岔口进入；汇入莎萨下段",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1863,
+      "end_elev_m": null,
+      "length_m": 407,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "thaiwoo--4j-shasa"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-4"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--4e-ziyou",
+      "resort_id": "thaiwoo",
+      "name": "自由",
+      "number": "4E",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度18.3度、最大坡度21.3度；英文名Freestyle；康康中途左岔进入；汇入莎萨下段",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2003,
+      "end_elev_m": null,
+      "length_m": 939,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "thaiwoo--4j-shasa"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-4"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--4f-jiteba",
+      "resort_id": "thaiwoo",
+      "name": "吉特巴",
+      "number": "4F",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度20.8度、最大坡度24.2度；英文名Jitterbug；汇入莎萨下段→过10索下站接8A到4索下站",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1923,
+      "end_elev_m": null,
+      "length_m": 512,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "thaiwoo--4j-shasa",
+        "thaiwoo--8a"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-4"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--4i-disike",
+      "resort_id": "thaiwoo",
+      "name": "迪斯科",
+      "number": "4I",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度20.8度、最大坡度24.2度；英文名Disco（部分资料标双黑）；汇入莎萨上段（10索循环） 【2026-11核对】官方22条参数表：4I迪斯科392m/均坡20.8°/最大24.2°中级道（chonglihuaxue.cn id=168）；OSM标expert误。维持intermediate。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2107,
+      "end_elev_m": null,
+      "length_m": 392,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "thaiwoo--4j-shasa"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-4",
+        "thaiwoo--lift-10"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066",
+        "https://www.chonglihuaxue.cn/info.asp?id=168"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--4j-shasa",
+      "resort_id": "thaiwoo",
+      "name": "莎萨",
+      "number": "4J",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度12.4度、最大坡度20.8度；英文名Salsa；FIS追逐场地；官方宣传长约3公里；桑巴/曼波/现代舞/兰巴达/迪斯科/巴洛克汇入其上段，吉特巴/康康/自由汇入其下段",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2157,
+      "end_elev_m": null,
+      "length_m": 2086,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "thaiwoo--10b-sangba",
+        "thaiwoo--10c-manbo",
+        "thaiwoo--10d-xiandaiwu",
+        "thaiwoo--4g-lanbada",
+        "thaiwoo--4i-disike",
+        "thaiwoo--10a-baluoke",
+        "thaiwoo--4f-jiteba",
+        "thaiwoo--4d-kangkang",
+        "thaiwoo--4e-ziyou",
+        "thaiwoo--8a"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-4",
+        "thaiwoo--lift-8",
+        "thaiwoo--lift-10"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://www.thaiwoo.com/p/huaxueditu2018",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--7",
+      "resort_id": "thaiwoo",
+      "name": "7号道",
+      "number": "7",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度5.7度、最大坡度5.7度；8索一站（中站）通达",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1759,
+      "end_elev_m": null,
+      "length_m": 526,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-8"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--9a-yaobai",
+      "resort_id": "thaiwoo",
+      "name": "摇摆",
+      "number": "9A",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度9.1度、最大坡度15.1度；英文名Swing；摇摆舞公园位于9A",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1822,
+      "end_elev_m": null,
+      "length_m": 810,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-9"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://www.thaiwoo.com/p/huaxueditu2018"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--9b-kunbiya",
+      "resort_id": "thaiwoo",
+      "name": "坤比亚",
+      "number": "9B",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度15.1度、最大坡度17.7度；英文名Cumbia",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1797,
+      "end_elev_m": null,
+      "length_m": 203,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-9"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--9c-balei",
+      "resort_id": "thaiwoo",
+      "name": "芭蕾",
+      "number": "9C",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度9.6度、最大坡度14度；英文名Ballet",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1851,
+      "end_elev_m": null,
+      "length_m": 945,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-9"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--4a-lunba",
+      "resort_id": "thaiwoo",
+      "name": "伦巴",
+      "number": "4A",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度11.3度、最大坡度27.9度；英文名Rhumba；华尔兹下行三岔口左支",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1890,
+      "end_elev_m": null,
+      "length_m": 966,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "thaiwoo--4c-huaerzi"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-4"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--4g-lanbada",
+      "resort_id": "thaiwoo",
+      "name": "兰巴达",
+      "number": "4G",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度22.3度、最大坡度27度；英文名Lambada（部分资料标双黑）；官网称最大坡度可达52%；汇入莎萨上段（10索循环） 【2026-11核对】官方参数表：4G兰巴达519m/均坡22.3°/最大27°高级道；2026-01官方活动称非机压、局部41°陡坡\"魔鬼级\"（sohu 981114675），野雪段难度高于机压主体。按官方维持advanced，注意局部expert级陡坡。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 1993,
+      "end_elev_m": null,
+      "length_m": 519,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 52,
+      "width_m": null,
+      "connections": [
+        "thaiwoo--4j-shasa"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-4",
+        "thaiwoo--lift-10"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://www.thaiwoo.com/p/huaxueditu2018",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066",
+        "https://www.chonglihuaxue.cn/info.asp?id=168",
+        "https://m.sohu.com/a/981114675_121124408/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--10a-baluoke",
+      "resort_id": "thaiwoo",
+      "name": "巴洛克",
+      "number": "10A",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度22.8度、最大坡度26.6度；英文名Baroque；汇入莎萨上段（10索循环）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2157,
+      "end_elev_m": null,
+      "length_m": 550,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "thaiwoo--4j-shasa"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-4",
+        "thaiwoo--lift-10"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--10b-sangba",
+      "resort_id": "thaiwoo",
+      "name": "桑巴",
+      "number": "10B",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度20.8度、最大坡度22.8度；英文名Samba；山顶分岔最右支；中途左岔接10C曼波；汇入莎萨上段",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2158,
+      "end_elev_m": null,
+      "length_m": 684,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "thaiwoo--10c-manbo",
+        "thaiwoo--4j-shasa"
+      ],
+      "forks": "中途左岔口接10C曼波",
+      "lift_ids": [
+        "thaiwoo--lift-4",
+        "thaiwoo--lift-10"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--10c-manbo",
+      "resort_id": "thaiwoo",
+      "name": "曼波",
+      "number": "10C",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度20.3度、最大坡度23.7度；英文名Mambo；桑巴中途左岔进入；汇入莎萨上段",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2024,
+      "end_elev_m": null,
+      "length_m": 618,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "thaiwoo--10b-sangba",
+        "thaiwoo--4j-shasa"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-4",
+        "thaiwoo--lift-10"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--10d-xiandaiwu",
+      "resort_id": "thaiwoo",
+      "name": "现代舞",
+      "number": "10D",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度21.3度、最大坡度27度；英文名Modern Dancing（部分资料标双黑）；官网称最大坡度可达52%；桑巴左手边；汇入莎萨上段 【2026-11核对】官方参数表：10D现代舞716m/均坡21.3°/最大27°高级道；官网称现代舞/兰巴达最大坡度52%（27°≈51%，口径一致）。OSM标expert为体感口径，按官方维持advanced。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": 2100,
+      "end_elev_m": null,
+      "length_m": 716,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": 52,
+      "width_m": null,
+      "connections": [
+        "thaiwoo--10b-sangba",
+        "thaiwoo--4j-shasa"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-4",
+        "thaiwoo--lift-10"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104",
+        "https://www.thaiwoo.com/p/huaxueditu2018",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066",
+        "https://www.chonglihuaxue.cn/info.asp?id=168"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--1",
+      "resort_id": "thaiwoo",
+      "name": "1号雪道（练习区）",
+      "number": "1",
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；雪纳瑞3D雪道网数据：坡度4.7度、长162米；魔毯练习区",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 162,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-carpet"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/104"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--2",
+      "resort_id": "thaiwoo",
+      "name": "2号雪道（练习区）",
+      "number": "2",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；雪纳瑞3D雪道网数据：坡度19.5度、长120米；魔毯练习区",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 120,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "thaiwoo--lift-carpet"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/104"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "genting-secret-garden--3a-jindaihua",
+      "resort_id": "genting-secret-garden",
+      "name": "锦带花",
+      "number": "3A",
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均坡度9度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 775,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 16,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-3"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--5a-xueronghua",
+      "resort_id": "genting-secret-garden",
+      "name": "雪绒花",
+      "number": "5A",
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均坡度11度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 631,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 46,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-5"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--22e-fenglingcao",
+      "resort_id": "genting-secret-garden",
+      "name": "风铃草",
+      "number": "22E",
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均坡度5度；太浩岩壁8D下站位于本道中段",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 952,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-22"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--1a-mantuoluo",
+      "resort_id": "genting-secret-garden",
+      "name": "曼陀罗",
+      "number": "1A",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度19度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 2094,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 40,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--1b-yuzhu",
+      "resort_id": "genting-secret-garden",
+      "name": "玉竹",
+      "number": "1B",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度22度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 881,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 41,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--1c-huamao",
+      "resort_id": "genting-secret-garden",
+      "name": "花锚",
+      "number": "1C",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度19度；1区→22区转场：花锚→水杨梅8E→布勒道22G/蓝刺头22A下段→22索",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1296,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 27,
+      "connections": [
+        "genting-secret-garden--8e-shuiyangmei"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169",
+        "https://wk.baidu.com/view/fc11bdb46ddc5022aaea998fcc22bcd126ff42be",
+        "https://zhuanlan.zhihu.com/p/1900872438314688531"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--1f-tianxuanhua",
+      "resort_id": "genting-secret-garden",
+      "name": "田旋花",
+      "number": "1F",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度17度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 749,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 34,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--1g-liulan",
+      "resort_id": "genting-secret-garden",
+      "name": "柳兰",
+      "number": "1G",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 399,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 35,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--2a-jianqiuluo",
+      "resort_id": "genting-secret-garden",
+      "name": "剪秋萝",
+      "number": "2A",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度10度；22区→1区转场节点：铁线莲8A→剪秋萝2A→1索",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 313,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 47,
+      "connections": [
+        "genting-secret-garden--8a-tiexianlian"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169",
+        "https://wk.baidu.com/view/fc11bdb46ddc5022aaea998fcc22bcd126ff42be",
+        "https://zhuanlan.zhihu.com/p/1900872438314688531"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--6a-shaoyaohua",
+      "resort_id": "genting-secret-garden",
+      "name": "芍药花",
+      "number": "6A",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度14度；冬奥障碍追逐赛道（赛事训练期间基本不对外开放）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 2032,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 30,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--6b-xunyicao",
+      "resort_id": "genting-secret-garden",
+      "name": "薰衣草",
+      "number": "6B",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度16度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1721,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 39,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--6c-zidingxiang",
+      "resort_id": "genting-secret-garden",
+      "name": "紫丁香",
+      "number": "6C",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度21度；冬奥平行大回转赛道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 786,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 49,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--6k-cuijuhua",
+      "resort_id": "genting-secret-garden",
+      "name": "翠菊花",
+      "number": "6K",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 396,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 15,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--6l-shandandan",
+      "resort_id": "genting-secret-garden",
+      "name": "山丹丹",
+      "number": "6L",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 602,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 78,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--6o-huamuxu",
+      "resort_id": "genting-secret-garden",
+      "name": "花苜蓿",
+      "number": "6O",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度20度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 489,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 43,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--8c-xiangrikui",
+      "resort_id": "genting-secret-garden",
+      "name": "向日葵",
+      "number": "8C",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度28度；8区为1区与22区间过渡区（无专属缆车）；不能直接乘缆车返回；参数表另列8C空中技巧赛道238米（冬奥训练场地）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 712,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 48,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-1",
+        "genting-secret-garden--lift-22"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169",
+        "https://wk.baidu.com/view/fc11bdb46ddc5022aaea998fcc22bcd126ff42be",
+        "https://zhuanlan.zhihu.com/p/1900872438314688531"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--8e-shuiyangmei",
+      "resort_id": "genting-secret-garden",
+      "name": "水杨梅",
+      "number": "8E",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度12度；8区为1区与22区间过渡区（无专属缆车）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 302,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 34,
+      "connections": [
+        "genting-secret-garden--22g-bule",
+        "genting-secret-garden--22a-lancitou"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-1",
+        "genting-secret-garden--lift-22"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169",
+        "https://wk.baidu.com/view/fc11bdb46ddc5022aaea998fcc22bcd126ff42be",
+        "https://zhuanlan.zhihu.com/p/1900872438314688531"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--22d-bailixiang",
+      "resort_id": "genting-secret-garden",
+      "name": "百里香",
+      "number": "22D",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度20度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1906,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 41,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-22"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--22g-bule",
+      "resort_id": "genting-secret-garden",
+      "name": "布勒道",
+      "number": "22G",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度11度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 505,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "genting-secret-garden--8e-shuiyangmei"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-22"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169",
+        "https://wk.baidu.com/view/fc11bdb46ddc5022aaea998fcc22bcd126ff42be"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--1d-yeyingsu",
+      "resort_id": "genting-secret-garden",
+      "name": "野罂粟",
+      "number": "1D",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度30度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 603,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 37,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--1e-pugongying",
+      "resort_id": "genting-secret-garden",
+      "name": "蒲公英",
+      "number": "1E",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度20度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1524,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 25,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--6d-jinlianhua",
+      "resort_id": "genting-secret-garden",
+      "name": "金莲花",
+      "number": "6D",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度26度；冬奥坡面障碍技巧赛道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 720,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 52,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--6e-yinlianhua",
+      "resort_id": "genting-secret-garden",
+      "name": "银莲花",
+      "number": "6E",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度30度；冬奥U型场地赛道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 670,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 58,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--6f-yemeigui",
+      "resort_id": "genting-secret-garden",
+      "name": "野玫瑰",
+      "number": "6F",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度22度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1321,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 32,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--6g-langduhua",
+      "resort_id": "genting-secret-garden",
+      "name": "狼毒花",
+      "number": "6G",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度29度；不能直接乘缆车返回（需经其他雪道转场）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 473,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 35,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-6"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169",
+        "https://zhuanlan.zhihu.com/p/1900872438314688531"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--8a-tiexianlian",
+      "resort_id": "genting-secret-garden",
+      "name": "铁线莲",
+      "number": "8A",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度37度；冠名\"迪桑特挑战之道\"；8区为1区与22区间过渡区（无专属缆车）；22区→1区转场：铁线莲→剪秋萝2A→1索",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 463,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 44,
+      "connections": [
+        "genting-secret-garden--2a-jianqiuluo"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-1",
+        "genting-secret-garden--lift-22"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169",
+        "https://wk.baidu.com/view/fc11bdb46ddc5022aaea998fcc22bcd126ff42be",
+        "https://zhuanlan.zhihu.com/p/1900872438314688531"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--8b-fengxianhua",
+      "resort_id": "genting-secret-garden",
+      "name": "凤仙花",
+      "number": "8B",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度33度；8区为1区与22区间过渡区（无专属缆车）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 540,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 49,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-1",
+        "genting-secret-garden--lift-22"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169",
+        "https://wk.baidu.com/view/fc11bdb46ddc5022aaea998fcc22bcd126ff42be"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--8d-taihaoyanbi",
+      "resort_id": "genting-secret-garden",
+      "name": "太浩岩壁",
+      "number": "8D",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度23度；原名大丽花，路标\"斯阔谷\"；下站位于风铃草22E中段，返回22索效率较低；不能直接乘缆车返回",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1468,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 39,
+      "connections": [
+        "genting-secret-garden--22e-fenglingcao"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-1",
+        "genting-secret-garden--lift-22"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169",
+        "https://wk.baidu.com/view/fc11bdb46ddc5022aaea998fcc22bcd126ff42be",
+        "https://zhuanlan.zhihu.com/p/1900872438314688531"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--22a-lancitou",
+      "resort_id": "genting-secret-garden",
+      "name": "蓝刺头",
+      "number": "22A",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度37度；冠名\"迪桑特挑战之道\"（转场资料提及）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 465,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 38,
+      "connections": [
+        "genting-secret-garden--8e-shuiyangmei"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-22"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169",
+        "https://wk.baidu.com/view/fc11bdb46ddc5022aaea998fcc22bcd126ff42be"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--22b-yeqiangwei",
+      "resort_id": "genting-secret-garden",
+      "name": "野蔷薇",
+      "number": "22B",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度30度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 906,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 39,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-22"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--22c-tianxianzi",
+      "resort_id": "genting-secret-garden",
+      "name": "天仙子",
+      "number": "22C",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度38度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 474,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 38,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-22"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--22f-baizhihua",
+      "resort_id": "genting-secret-garden",
+      "name": "白芷花",
+      "number": "22F",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度38度；不能直接乘缆车返回（需经其他雪道转场）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 865,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 21,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-22"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169",
+        "https://zhuanlan.zhihu.com/p/1900872438314688531"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--7a-kongzhongjiqiao",
+      "resort_id": "genting-secret-garden",
+      "name": "空中技巧赛道",
+      "number": "7A",
+      "difficulty_official": "park",
+      "difficulty_note": "冬奥空中技巧场地（参数表长238米）；赛事训练用地，大众开放情况未证实",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 238,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "genting-secret-garden--7b-xueshangjiqiao",
+      "resort_id": "genting-secret-garden",
+      "name": "雪上技巧赛道",
+      "number": "7B",
+      "difficulty_official": "moguls",
+      "difficulty_note": "冬奥雪上技巧场地（参数表长463米）；赛事训练用地，大众开放情况未证实",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 463,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "genting-secret-garden--22h-hudielan",
+      "resort_id": "genting-secret-garden",
+      "name": "蝴蝶兰",
+      "number": "22H",
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；见云顶雪道开放清单（参数表未列长度/坡度）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "genting-secret-garden--lift-22"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_3817371563345940431"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "genting-secret-garden--yunlong-lianjiedao",
+      "resort_id": "genting-secret-garden",
+      "name": "云龙连接道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级连接道：万龙↔云顶互通（万龙山顶右侧蓝旗方向进入云顶）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanlong--changlong"
+      ],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_3817371563345940431",
+        "https://www.ixigua.com/7340283875618685494"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "cuiyunshan-galaxy--b5-chunvzuo",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "处女座",
+      "number": "B5",
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均宽度35米、平均坡度9.1度、最大坡度9.3度；唯一从山顶直滑山脚的初级道；与A6摩羯座交叉处设立交桥 【2026-11核对】官方2026-27参数表：B5处女座1860m/均坡9.1°/最大9.3°初级道（chonglihuaxue.cn id=236）；OSM标intermediate且长2076m为众包误标。维持beginner。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1860,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 35,
+      "connections": [],
+      "forks": "与摩羯座交叉处为立交桥（立体交叉，不相通）",
+      "lift_ids": [
+        "cuiyunshan-galaxy--lift-b"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166",
+        "https://m.dianping.com/ugcdetail/151890510?bizType=29",
+        "https://m.dianping.com/ugcdetail/205852129?bizType=29&sceneType=0",
+        "https://www.chonglihuaxue.cn/info.asp?id=236"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuiyunshan-galaxy--b10-shuangzizuo",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "双子座",
+      "number": "B10",
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均宽度100米、平均坡度8度、最大坡度8度；短而宽的初级练习道，推测属魔毯区3条道之一（对应关系待证实） 【2026-11核对】官方参数表：B10双子座235m/8°初级儿童道；OSM匹配到1096m中级way疑为串道。维持beginner。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 235,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 100,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "cuiyunshan-galaxy--lift-carpet"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166",
+        "https://m.dianping.com/ugcdetail/151890510?bizType=29",
+        "https://www.chonglihuaxue.cn/info.asp?id=236"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuiyunshan-galaxy--b11-tianchengzuo",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "天秤座",
+      "number": "B11",
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均宽度100米、平均坡度8度、最大坡度8度；短而宽的初级练习道，推测属魔毯区3条道之一（对应关系待证实） 【2026-11核对】官方参数表：B11天秤座235m/8°初级道；OSM标intermediate/1194m疑为串道。维持beginner。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 235,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 100,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "cuiyunshan-galaxy--lift-carpet"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166",
+        "https://m.dianping.com/ugcdetail/151890510?bizType=29",
+        "https://www.chonglihuaxue.cn/info.asp?id=236"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuiyunshan-galaxy--b12-shuipingzuo",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "水瓶座",
+      "number": "B12",
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均宽度100米、平均坡度8度、最大坡度8度；短而宽的初级练习道，推测属魔毯区3条道之一（对应关系待证实） 【2026-11核对】官方参数表：B12水瓶座235m/8°初级道（百度百科旧口径列中级，以2026-27官方参数表为准）；OSM标advanced/497m误。维持beginner。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 235,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 100,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "cuiyunshan-galaxy--lift-carpet"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166",
+        "https://m.dianping.com/ugcdetail/151890510?bizType=29",
+        "https://www.chonglihuaxue.cn/info.asp?id=236"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuiyunshan-galaxy--b1-tianxiezuo",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "天蝎座",
+      "number": "B1",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均宽度31米、平均坡度10.8度、最大坡度16.2度；前半段与双鱼座相连（旧资料曾编号A1、长1545米，以2026参数表B1为准）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1538,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 31,
+      "connections": [
+        "cuiyunshan-galaxy--b2-shuangyuzuo"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "cuiyunshan-galaxy--lift-b"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166",
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=3501517470",
+        "https://m.dianping.com/ugcdetail/151890510?bizType=29"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuiyunshan-galaxy--b2-shuangyuzuo",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "双鱼座",
+      "number": "B2",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均宽度44米、平均坡度16.7度、最大坡度19.8度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 260,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 44,
+      "connections": [
+        "cuiyunshan-galaxy--b1-tianxiezuo"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "cuiyunshan-galaxy--lift-b"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166",
+        "https://m.dianping.com/ugcdetail/151890510?bizType=29"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuiyunshan-galaxy--b3-juxiezuo",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "巨蟹座",
+      "number": "B3",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均宽度37米、平均坡度16.7度、最大坡度24.7度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 405,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 37,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "cuiyunshan-galaxy--lift-b"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuiyunshan-galaxy--a6-mojiezuo",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "摩羯座",
+      "number": "A6",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均宽度14米、平均坡度16.2度、最大坡度20.8度；与B5处女座交叉处设立交桥；白羊座入口从摩羯座斜下",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 892,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 14,
+      "connections": [
+        "cuiyunshan-galaxy--a8-baiyangzuo"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "cuiyunshan-galaxy--lift-a"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166",
+        "https://m.dianping.com/ugcdetail/151890510?bizType=29",
+        "https://m.dianping.com/ugcdetail/205852129?bizType=29&sceneType=0"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuiyunshan-galaxy--a8-baiyangzuo",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "白羊座",
+      "number": "A8",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均宽度51米、平均坡度15.1度、最大坡度25.6度；入口从摩羯座斜下 【2026-11核对】官方参数表：A8白羊座688m/均坡15.1°/最大25.6°中级道；OSM标advanced/1201m疑误。维持intermediate。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 688,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 51,
+      "connections": [
+        "cuiyunshan-galaxy--a6-mojiezuo"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "cuiyunshan-galaxy--lift-a"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166",
+        "https://m.dianping.com/ugcdetail/151890510?bizType=29",
+        "https://www.chonglihuaxue.cn/info.asp?id=236"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuiyunshan-galaxy--b4-jinniuzuo",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "金牛座",
+      "number": "B4",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均宽度35米、平均坡度22.3度、最大坡度22.3度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 222,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 35,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "cuiyunshan-galaxy--lift-b"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuiyunshan-galaxy--a7-sheshouzuo",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "射手座",
+      "number": "A7",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均宽度40米、平均坡度24.2度、最大坡度26.2度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 166,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 40,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "cuiyunshan-galaxy--lift-a"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuiyunshan-galaxy--a9-shizizuo",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "狮子座",
+      "number": "A9",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均宽度24米、平均坡度16.2度、最大坡度22.8度 【2026-11核对】官方参数表：A9狮子座623m/最大22.8°高级道，百度百科\"狮子座高级雪道坡度达25°\"；OSM标intermediate误。维持advanced。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 623,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 24,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "cuiyunshan-galaxy--lift-a"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166",
+        "https://www.chonglihuaxue.cn/info.asp?id=236"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuiyunshan-galaxy--feimazuo-park",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "飞马座滑雪公园",
+      "number": null,
+      "difficulty_official": "terrain_park",
+      "difficulty_note": "滑雪公园（日本团队修建维护）；长度/坡度未公布",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166",
+        "https://m.dianping.com/ugcdetail/205852129?bizType=29&sceneType=0"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "duolemeidi--a-luoma",
+      "resort_id": "duolemeidi",
+      "name": "罗马",
+      "number": "A",
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均宽度100米、垂直落差40米、平均坡度5度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 500,
+      "vertical_m": 40,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 100,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "duolemeidi--lift-tuqian",
+        "duolemeidi--lift-carpet"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=163"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "duolemeidi--b-milan",
+      "resort_id": "duolemeidi",
+      "name": "米兰",
+      "number": "B",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均宽度50米、垂直落差350米、平均坡度12度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1500,
+      "vertical_m": 350,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 50,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "duolemeidi--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=163"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "duolemeidi--c-boluoniya",
+      "resort_id": "duolemeidi",
+      "name": "博洛尼亚",
+      "number": "C",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均宽度80米、垂直落差350米、平均坡度12度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1500,
+      "vertical_m": 350,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 80,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "duolemeidi--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=163"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "duolemeidi--d-nabulesi",
+      "resort_id": "duolemeidi",
+      "name": "那不勒斯",
+      "number": "D",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均宽度40米、垂直落差300米、平均坡度13度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1100,
+      "vertical_m": 300,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 40,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "duolemeidi--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=163"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "duolemeidi--e-duling",
+      "resort_id": "duolemeidi",
+      "name": "都灵",
+      "number": "E",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均宽度40米、垂直落差300米、平均坡度14度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 900,
+      "vertical_m": 300,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 40,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "duolemeidi--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=163"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "duolemeidi--f-paerma",
+      "resort_id": "duolemeidi",
+      "name": "帕尔玛",
+      "number": "F",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均宽度40米、垂直落差300米、平均坡度11度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1200,
+      "vertical_m": 300,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 40,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "duolemeidi--lift-2"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=163"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "duolemeidi--g-foluolunsa",
+      "resort_id": "duolemeidi",
+      "name": "佛罗伦萨",
+      "number": "G",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均宽度50米、垂直落差300米、平均坡度18度",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 800,
+      "vertical_m": 300,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 50,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "duolemeidi--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=163"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "duolemeidi--j-xuedigongyuan",
+      "resort_id": "duolemeidi",
+      "name": "雪地公园",
+      "number": "J",
+      "difficulty_official": "terrain_park",
+      "difficulty_note": "官方参数表：平均宽度30米；地形公园（参数表未列坡度/落差）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 300,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 30,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=163"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "duolemeidi--i-bisashulin",
+      "resort_id": "duolemeidi",
+      "name": "比萨树林公园",
+      "number": "I",
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均宽度20米；野雪区（树林道）；参数表未列坡度/落差",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 480,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 20,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "duolemeidi--lift-1"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=163"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "greatwall-ridge--muxudi",
+      "resort_id": "greatwall-ridge",
+      "name": "苜蓿地",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "初级道；官方参数表：平均坡度4度；2020-2021雪季起仅对运动员训练开放，不对游客开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 500,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=162"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "greatwall-ridge--xiaonangou",
+      "resort_id": "greatwall-ridge",
+      "name": "小南沟",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "中级道；官方参数表：平均坡度7.5度；2020-2021雪季起仅对运动员训练开放，不对游客开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 800,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=162"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "greatwall-ridge--hongliulin",
+      "resort_id": "greatwall-ridge",
+      "name": "红柳林",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度9度；2020-2021雪季起仅对运动员训练开放，不对游客开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 500,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=162"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "greatwall-ridge--songtaolin",
+      "resort_id": "greatwall-ridge",
+      "name": "松涛林",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "高级道；官方参数表：平均坡度16度；2020-2021雪季起仅对运动员训练开放，不对游客开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1200,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=162"
+      ],
+      "data_quality": "partial"
+    }
+  ],
+  "lifts": [
+    {
+      "id": "wanlong--lift-1",
+      "resort_id": "wanlong",
+      "name": "1索（8人吊箱）",
+      "type": "gondola",
+      "length_m": 1581,
+      "vertical_m": 462.5,
+      "capacity_per_hour": 2400,
+      "served_trails": [
+        "wanlong--changlong",
+        "wanlong--duanlong",
+        "wanlong--youlong",
+        "wanlong--yulong",
+        "wanlong--feilong",
+        "wanlong--xiaolong",
+        "wanlong--yinlong",
+        "wanlong--jinlong",
+        "wanlong--konglong",
+        "wanlong--xuanlong",
+        "wanlong--dabentou"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://www.ixigua.com/7340283875618685494"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "wanlong--lift-2",
+      "resort_id": "wanlong",
+      "name": "2索（6人吊椅）",
+      "type": "detachable_chair",
+      "length_m": 1602,
+      "vertical_m": 462.5,
+      "capacity_per_hour": 1980,
+      "served_trails": [
+        "wanlong--changlong",
+        "wanlong--duanlong",
+        "wanlong--youlong",
+        "wanlong--yulong",
+        "wanlong--feilong",
+        "wanlong--xiaolong",
+        "wanlong--yinlong",
+        "wanlong--jinlong",
+        "wanlong--konglong",
+        "wanlong--xuanlong",
+        "wanlong--dabentou"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "wanlong--lift-4",
+      "resort_id": "wanlong",
+      "name": "4索（4人吊椅）",
+      "type": "fixed_chair",
+      "length_m": 808,
+      "vertical_m": 259.8,
+      "capacity_per_hour": 1145,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://m.maigoo.com/goomai/178085.html?dynamic=1/&page=4"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--lift-5",
+      "resort_id": "wanlong",
+      "name": "5索（8人吊箱）",
+      "type": "gondola",
+      "length_m": 1913,
+      "vertical_m": 526.95,
+      "capacity_per_hour": 2400,
+      "served_trails": [
+        "wanlong--shuanglong",
+        "wanlong--xuelong",
+        "wanlong--fenglong",
+        "wanlong--yunlong",
+        "wanlong--hailong",
+        "wanlong--weilong",
+        "wanlong--tenglong"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--lift-6",
+      "resort_id": "wanlong",
+      "name": "6索（4人吊椅）",
+      "type": "detachable_chair",
+      "length_m": 2028,
+      "vertical_m": 535.1,
+      "capacity_per_hour": 1500,
+      "served_trails": [
+        "wanlong--shuanglong",
+        "wanlong--xuelong",
+        "wanlong--fenglong",
+        "wanlong--yunlong",
+        "wanlong--hailong",
+        "wanlong--weilong",
+        "wanlong--tenglong"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://www.sohu.com/a/436913219_145439",
+        "https://www.ixigua.com/7340283875618685494"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--lift-7",
+      "resort_id": "wanlong",
+      "name": "7索（8人吊箱）",
+      "type": "gondola",
+      "length_m": 2046,
+      "vertical_m": 534,
+      "capacity_per_hour": 2400,
+      "served_trails": [
+        "wanlong--wucailong",
+        "wanlong--huanglong",
+        "wanlong--lvlong",
+        "wanlong--zilong",
+        "wanlong--qisuo-lianjie"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170",
+        "https://tv.sohu.com/v/dXMvNDM5NDE0OTIwLzY5NjM0MjgxNi5zaHRtbA==.html?channeled=2001040002&vid=696342816"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "wanlong--lift-8",
+      "resort_id": "wanlong",
+      "name": "8索（8人吊箱）",
+      "type": "gondola",
+      "length_m": 1907,
+      "vertical_m": 500.5,
+      "capacity_per_hour": 2400,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanlong--lift-carpet-wolong",
+      "resort_id": "wanlong",
+      "name": "卧龙道魔毯",
+      "type": "magic_carpet",
+      "length_m": 285,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "wanlong--wolong"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "wanlong--lift-carpet-board",
+      "resort_id": "wanlong",
+      "name": "单板练习区魔毯",
+      "type": "magic_carpet",
+      "length_m": 100,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=170"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--lift-4",
+      "resort_id": "thaiwoo",
+      "name": "4索（8人吊箱，设中站阿尔卑斯小屋）",
+      "type": "gondola",
+      "length_m": 2160,
+      "vertical_m": null,
+      "capacity_per_hour": 2400,
+      "served_trails": [
+        "thaiwoo--4a-lunba",
+        "thaiwoo--4b-boerka",
+        "thaiwoo--4c-huaerzi",
+        "thaiwoo--4d-kangkang",
+        "thaiwoo--4e-ziyou",
+        "thaiwoo--4f-jiteba",
+        "thaiwoo--4g-lanbada",
+        "thaiwoo--4i-disike",
+        "thaiwoo--4j-shasa",
+        "thaiwoo--10a-baluoke",
+        "thaiwoo--10b-sangba",
+        "thaiwoo--10c-manbo",
+        "thaiwoo--10d-xiandaiwu"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "thaiwoo--lift-8",
+      "resort_id": "thaiwoo",
+      "name": "8索（6人吊椅，两站：一站接7号道，二站接狐步/莎萨下段/10索下站）",
+      "type": "detachable_chair",
+      "length_m": 1175,
+      "vertical_m": null,
+      "capacity_per_hour": 2200,
+      "served_trails": [
+        "thaiwoo--3-hubu",
+        "thaiwoo--8-yebu",
+        "thaiwoo--7",
+        "thaiwoo--4j-shasa"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "thaiwoo--lift-9",
+      "resort_id": "thaiwoo",
+      "name": "9索（4人吊椅）",
+      "type": "detachable_chair",
+      "length_m": 850,
+      "vertical_m": null,
+      "capacity_per_hour": 1800,
+      "served_trails": [
+        "thaiwoo--9a-yaobai",
+        "thaiwoo--9b-kunbiya",
+        "thaiwoo--9c-balei",
+        "thaiwoo--9d-qiaqia",
+        "thaiwoo--9e-palapala"
+      ],
+      "manufacturer": "Poma",
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.thaiwoo.com/p/huaxueditu2018"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--lift-10",
+      "resort_id": "thaiwoo",
+      "name": "10索（6人吊椅）",
+      "type": "detachable_chair",
+      "length_m": 1150,
+      "vertical_m": null,
+      "capacity_per_hour": 1800,
+      "served_trails": [
+        "thaiwoo--10a-baluoke",
+        "thaiwoo--10b-sangba",
+        "thaiwoo--10c-manbo",
+        "thaiwoo--10d-xiandaiwu",
+        "thaiwoo--4g-lanbada",
+        "thaiwoo--4i-disike",
+        "thaiwoo--4j-shasa"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://zhuanlan.zhihu.com/p/1911436829196018066"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "thaiwoo--lift-carpet",
+      "resort_id": "thaiwoo",
+      "name": "魔毯（共13条，其中初学者区10条）",
+      "type": "magic_carpet",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "thaiwoo--1",
+        "thaiwoo--2"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=168",
+        "https://www.xuenarui.com/resorts/104"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "genting-secret-garden--lift-1",
+      "resort_id": "genting-secret-garden",
+      "name": "1号缆车（6人电加热吊箱+6人防风罩吊椅混编）",
+      "type": "gondola",
+      "length_m": 1897,
+      "vertical_m": null,
+      "capacity_per_hour": 2000,
+      "served_trails": [
+        "genting-secret-garden--1a-mantuoluo",
+        "genting-secret-garden--1b-yuzhu",
+        "genting-secret-garden--1c-huamao",
+        "genting-secret-garden--1f-tianxuanhua",
+        "genting-secret-garden--1g-liulan",
+        "genting-secret-garden--1d-yeyingsu",
+        "genting-secret-garden--1e-pugongying",
+        "genting-secret-garden--2a-jianqiuluo",
+        "genting-secret-garden--8c-xiangrikui",
+        "genting-secret-garden--8e-shuiyangmei",
+        "genting-secret-garden--8a-tiexianlian",
+        "genting-secret-garden--8b-fengxianhua",
+        "genting-secret-garden--8d-taihaoyanbi"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169",
+        "https://wk.baidu.com/view/fc11bdb46ddc5022aaea998fcc22bcd126ff42be"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--lift-3",
+      "resort_id": "genting-secret-garden",
+      "name": "3号缆车（4人无罩吊椅）",
+      "type": "fixed_chair",
+      "length_m": 800,
+      "vertical_m": null,
+      "capacity_per_hour": 1200,
+      "served_trails": [
+        "genting-secret-garden--3a-jindaihua"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--lift-5",
+      "resort_id": "genting-secret-garden",
+      "name": "5号缆车（4人防风罩吊椅）",
+      "type": "detachable_chair",
+      "length_m": 548,
+      "vertical_m": null,
+      "capacity_per_hour": 900,
+      "served_trails": [
+        "genting-secret-garden--5a-xueronghua"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--lift-6",
+      "resort_id": "genting-secret-garden",
+      "name": "6号缆车（4人防风罩吊椅）",
+      "type": "detachable_chair",
+      "length_m": 1155,
+      "vertical_m": null,
+      "capacity_per_hour": 2400,
+      "served_trails": [
+        "genting-secret-garden--6a-shaoyaohua",
+        "genting-secret-garden--6b-xunyicao",
+        "genting-secret-garden--6c-zidingxiang",
+        "genting-secret-garden--6k-cuijuhua",
+        "genting-secret-garden--6l-shandandan",
+        "genting-secret-garden--6o-huamuxu",
+        "genting-secret-garden--6d-jinlianhua",
+        "genting-secret-garden--6e-yinlianhua",
+        "genting-secret-garden--6f-yemeigui",
+        "genting-secret-garden--6g-langduhua"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "genting-secret-garden--lift-22",
+      "resort_id": "genting-secret-garden",
+      "name": "22号缆车（6人防风罩吊椅）",
+      "type": "detachable_chair",
+      "length_m": 1400,
+      "vertical_m": null,
+      "capacity_per_hour": 1500,
+      "served_trails": [
+        "genting-secret-garden--22e-fenglingcao",
+        "genting-secret-garden--22d-bailixiang",
+        "genting-secret-garden--22g-bule",
+        "genting-secret-garden--22a-lancitou",
+        "genting-secret-garden--22b-yeqiangwei",
+        "genting-secret-garden--22c-tianxianzi",
+        "genting-secret-garden--22f-baizhihua",
+        "genting-secret-garden--22h-hudielan",
+        "genting-secret-garden--8c-xiangrikui",
+        "genting-secret-garden--8e-shuiyangmei",
+        "genting-secret-garden--8a-tiexianlian",
+        "genting-secret-garden--8b-fengxianhua",
+        "genting-secret-garden--8d-taihaoyanbi"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=169",
+        "https://wk.baidu.com/view/fc11bdb46ddc5022aaea998fcc22bcd126ff42be"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuiyunshan-galaxy--lift-a",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "A索（吊椅+吊厢混编，29+29）",
+      "type": "gondola",
+      "length_m": 1244,
+      "vertical_m": null,
+      "capacity_per_hour": 2400,
+      "served_trails": [
+        "cuiyunshan-galaxy--a6-mojiezuo",
+        "cuiyunshan-galaxy--a7-sheshouzuo",
+        "cuiyunshan-galaxy--a8-baiyangzuo",
+        "cuiyunshan-galaxy--a9-shizizuo"
+      ],
+      "manufacturer": "Poma",
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166",
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=3501517470"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuiyunshan-galaxy--lift-b",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "B索（吊椅+吊厢混编，18+18）",
+      "type": "gondola",
+      "length_m": 955,
+      "vertical_m": null,
+      "capacity_per_hour": 1800,
+      "served_trails": [
+        "cuiyunshan-galaxy--b1-tianxiezuo",
+        "cuiyunshan-galaxy--b2-shuangyuzuo",
+        "cuiyunshan-galaxy--b3-juxiezuo",
+        "cuiyunshan-galaxy--b4-jinniuzuo",
+        "cuiyunshan-galaxy--b5-chunvzuo"
+      ],
+      "manufacturer": "Doppelmayr",
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166",
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=3501517470"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "cuiyunshan-galaxy--lift-carpet",
+      "resort_id": "cuiyunshan-galaxy",
+      "name": "魔毯（共4条，含双人魔毯）",
+      "type": "magic_carpet",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "cuiyunshan-galaxy--b10-shuangzizuo",
+        "cuiyunshan-galaxy--b11-tianchengzuo",
+        "cuiyunshan-galaxy--b12-shuipingzuo"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=166",
+        "https://m.flight.qunar.com/shark/active/cc16868c594f193f4d7f198d810db018?channel=touch&sightId=3501517470",
+        "https://m.dianping.com/ugcdetail/151890510?bizType=29"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "duolemeidi--lift-1",
+      "resort_id": "duolemeidi",
+      "name": "1号缆车",
+      "type": "unknown",
+      "length_m": 1328,
+      "vertical_m": null,
+      "capacity_per_hour": 2000,
+      "served_trails": [
+        "duolemeidi--g-foluolunsa",
+        "duolemeidi--b-milan",
+        "duolemeidi--c-boluoniya",
+        "duolemeidi--i-bisashulin"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=163"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "duolemeidi--lift-2",
+      "resort_id": "duolemeidi",
+      "name": "2号缆车",
+      "type": "unknown",
+      "length_m": 900,
+      "vertical_m": null,
+      "capacity_per_hour": 1800,
+      "served_trails": [
+        "duolemeidi--d-nabulesi",
+        "duolemeidi--e-duling",
+        "duolemeidi--f-paerma"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=163"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "duolemeidi--lift-tuqian",
+      "resort_id": "duolemeidi",
+      "name": "牵拖（拖牵）",
+      "type": "t_bar",
+      "length_m": 700,
+      "vertical_m": null,
+      "capacity_per_hour": 1800,
+      "served_trails": [
+        "duolemeidi--a-luoma"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=163"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "duolemeidi--lift-carpet",
+      "resort_id": "duolemeidi",
+      "name": "魔毯",
+      "type": "magic_carpet",
+      "length_m": 100,
+      "vertical_m": null,
+      "capacity_per_hour": 900,
+      "served_trails": [
+        "duolemeidi--a-luoma"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.chonglihuaxue.com/info.asp?id=163"
+      ],
+      "data_quality": "verified"
+    }
+  ]
+}

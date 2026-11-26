@@ -1,0 +1,4230 @@
+{
+  "trails": [
+    {
+      "id": "beidahu--xingguang",
+      "resort_id": "beidahu",
+      "name": "星光大道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "官方2025-26雪季雪道清单标称初级道；官方公布长2279m，新手入门道，夜场开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 2279,
+      "vertical_m": 329,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-e"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://m.sohu.com/a/1102139207_253235/",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "beidahu--yangguang",
+      "resort_id": "beidahu",
+      "name": "阳光大道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道；官方称最长最宽的初级进阶道，宽约120m；夜场开放；2月赛事期间部分区域作比赛场地",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 969,
+      "vertical_m": 175,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 120,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-c"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU",
+        "https://m.sohu.com/a/1102139207_253235/",
+        "https://www.toutiao.com/article/7441117155321512457/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--h10",
+      "resort_id": "beidahu",
+      "name": "H10追风大道",
+      "number": "H10",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道；山脊-山谷道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 3000,
+      "vertical_m": 708,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-b"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--h6",
+      "resort_id": "beidahu",
+      "name": "H6岗梁道",
+      "number": "H6",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道；山脊风光道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 2269,
+      "vertical_m": 584,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-d"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--lingyun",
+      "resort_id": "beidahu",
+      "name": "凌云大道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "官方2025-26雪季雪道清单标称高级道；山脊道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1155,
+      "vertical_m": 426,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-d"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--h18",
+      "resort_id": "beidahu",
+      "name": "H18南楼大道",
+      "number": "H18",
+      "difficulty_official": "beginner",
+      "difficulty_note": "官方2025-26雪季雪道清单标称初级道（66ski评中级，以官方为准）；4264m超长初级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 4264,
+      "vertical_m": 680,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-b"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d9",
+      "resort_id": "beidahu",
+      "name": "D9",
+      "number": "D9",
+      "difficulty_official": "advanced",
+      "difficulty_note": "官方2025-26雪季雪道清单标称高级道；夜场开放；苗叔攻略称平均坡度26.6%（原文为百分比）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 2018,
+      "vertical_m": 570,
+      "avg_slope_pct": 26.6,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-g"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU",
+        "https://k.sina.cn/article_2731923027_ma2d5d65303301by2o.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d12",
+      "resort_id": "beidahu",
+      "name": "D12",
+      "number": "D12",
+      "difficulty_official": "advanced",
+      "difficulty_note": "官方2025-26雪季雪道清单标称高级道；长度取OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1270,
+      "vertical_m": 570,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-g"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU",
+        "https://www.xuenarui.com/resorts/1"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d14",
+      "resort_id": "beidahu",
+      "name": "D14青云大道",
+      "number": "D14",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道；官方公布长3.2km（66ski实测2823m，以官方为准）；夜场开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 3200,
+      "vertical_m": 668,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-g"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://m.sohu.com/a/1102139207_253235/",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "beidahu--d13",
+      "resort_id": "beidahu",
+      "name": "D13闪电道",
+      "number": "D13",
+      "difficulty_official": "beginner",
+      "difficulty_note": "官方2025-26雪季雪道清单标称初级道；与D15逍遥大道相连，66ski合计4300m/落差668m；长度取OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 2420,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "beidahu--d15"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-g"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/1",
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d15",
+      "resort_id": "beidahu",
+      "name": "D15逍遥大道",
+      "number": "D15",
+      "difficulty_official": "beginner",
+      "difficulty_note": "官方2025-26雪季雪道清单标称初级道；接D13闪电道下段，合计4300m/落差668m；长度取OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1880,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-g"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/1",
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d16",
+      "resort_id": "beidahu",
+      "name": "D16",
+      "number": "D16",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道；训练专用道，仅周末对客开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1484,
+      "vertical_m": 360,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-h"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d17",
+      "resort_id": "beidahu",
+      "name": "D17",
+      "number": "D17",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道；训练专用道，运动员9:00-13:00专属，13:00后对客开放，周六全天开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 881,
+      "vertical_m": 205,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-h"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d18",
+      "resort_id": "beidahu",
+      "name": "D18",
+      "number": "D18",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 524,
+      "vertical_m": 109,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-h"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d19",
+      "resort_id": "beidahu",
+      "name": "D19",
+      "number": "D19",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 929,
+      "vertical_m": 156,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-k"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d20",
+      "resort_id": "beidahu",
+      "name": "D20",
+      "number": "D20",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道；宽直道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 896,
+      "vertical_m": 226,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-j"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d21",
+      "resort_id": "beidahu",
+      "name": "D21",
+      "number": "D21",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道 【2026-11核对】难度intermediate与OSM一致；长度官方清单530m，OSM way/1245451210实测851m（雪纳瑞同851m），差异或含连接段，3D建模以OSM几何为准。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 530,
+      "vertical_m": 149,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-j"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d22",
+      "resort_id": "beidahu",
+      "name": "D22",
+      "number": "D22",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 912,
+      "vertical_m": 178,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-j"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d24",
+      "resort_id": "beidahu",
+      "name": "D24",
+      "number": "D24",
+      "difficulty_official": "beginner",
+      "difficulty_note": "官方2025-26雪季雪道清单标称初级道 【2026-11核对】官方2026-02-06开放计划（凤凰网吉林转载，来源北大湖度假区）列D24为初级道，维持beginner；OSM标intermediate有误。长度官方619m/OSM实测629m一致。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 619,
+      "vertical_m": 121,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-m"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d25",
+      "resort_id": "beidahu",
+      "name": "D25",
+      "number": "D25",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道；训练专用道，仅周末对客开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1211,
+      "vertical_m": 379,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-m"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d26",
+      "resort_id": "beidahu",
+      "name": "D26",
+      "number": "D26",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 827,
+      "vertical_m": 278,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-m"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d27",
+      "resort_id": "beidahu",
+      "name": "D27",
+      "number": "D27",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1553,
+      "vertical_m": 432,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-m"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d28",
+      "resort_id": "beidahu",
+      "name": "D28",
+      "number": "D28",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道；M索/O索（粉色缆车）均可到达",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1678,
+      "vertical_m": 528,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-m",
+        "beidahu--lift-o"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU",
+        "https://k.sina.cn/article_2731923027_ma2d5d65303301by2o.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d29",
+      "resort_id": "beidahu",
+      "name": "D29",
+      "number": "D29",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道 【2026-11核对】官方2026-02-06开放计划列D29为中级道，维持intermediate；OSM两段混合标注（上段intermediate way/1344746375、下段novice way/1363031663），以官方为准。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1405,
+      "vertical_m": 349,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-o"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d30",
+      "resort_id": "beidahu",
+      "name": "D30",
+      "number": "D30",
+      "difficulty_official": "advanced",
+      "difficulty_note": "官方2025-26雪季雪道清单标称高级道 【2026-11核对】官方2026-02-06开放计划列D30为高级道，维持advanced；长度官方410m，OSM两段合计1631m（way/1344746374高级段+way/1564657043 difficulty=undefined段），官方410m或仅计陡坡段，3D建模以OSM几何为准。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 410,
+      "vertical_m": 153,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-o"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--h5",
+      "resort_id": "beidahu",
+      "name": "H5",
+      "number": "H5",
+      "difficulty_official": "advanced",
+      "difficulty_note": "官方2025-26雪季雪道清单标称高级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 531,
+      "vertical_m": 191,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-d"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--h7",
+      "resort_id": "beidahu",
+      "name": "H7",
+      "number": "H7",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 584,
+      "vertical_m": 190,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-d"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--h11",
+      "resort_id": "beidahu",
+      "name": "H11",
+      "number": "H11",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 582,
+      "vertical_m": 212,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-b"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--h12",
+      "resort_id": "beidahu",
+      "name": "H12",
+      "number": "H12",
+      "difficulty_official": "advanced",
+      "difficulty_note": "官方2025-26雪季雪道清单标称高级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 349,
+      "vertical_m": 142,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-d"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--h13",
+      "resort_id": "beidahu",
+      "name": "H13",
+      "number": "H13",
+      "difficulty_official": "advanced",
+      "difficulty_note": "官方2025-26雪季雪道清单标称高级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 980,
+      "vertical_m": 358,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-d"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--h15",
+      "resort_id": "beidahu",
+      "name": "H15",
+      "number": "H15",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 623,
+      "vertical_m": 212,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-d"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--zhuiguang",
+      "resort_id": "beidahu",
+      "name": "追光道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道（66ski评初级，以官方为准）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 840,
+      "vertical_m": 241,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-b"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d3",
+      "resort_id": "beidahu",
+      "name": "D3",
+      "number": "D3",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 708,
+      "vertical_m": 141,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-e"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d5",
+      "resort_id": "beidahu",
+      "name": "D5昆仑大道",
+      "number": "D5",
+      "difficulty_official": "advanced",
+      "difficulty_note": "官方2025-26雪季雪道清单标称高级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 613,
+      "vertical_m": 289,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-g"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d8",
+      "resort_id": "beidahu",
+      "name": "D8",
+      "number": "D8",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道 【2026-11核对】难度intermediate与OSM way/1567009032一致；长度官方清单1507m，OSM实测504m（雪纳瑞同504m），差异或为不同期线路，3D建模以OSM几何为准。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1507,
+      "vertical_m": 296,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-g"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d10",
+      "resort_id": "beidahu",
+      "name": "D10",
+      "number": "D10",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "官方2025-26雪季雪道清单标称中级道；夜场开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 824,
+      "vertical_m": 198,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-g"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d11",
+      "resort_id": "beidahu",
+      "name": "D11",
+      "number": "D11",
+      "difficulty_official": "advanced",
+      "difficulty_note": "官方2025-26雪季雪道清单标称高级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 698,
+      "vertical_m": 216,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-g"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--tiaozhanzhe",
+      "resort_id": "beidahu",
+      "name": "挑战者之路",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "官方2025-26雪季雪道清单标称高级道；短陡坡",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 174,
+      "vertical_m": 70,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-g"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--h16",
+      "resort_id": "beidahu",
+      "name": "H16慕雪道",
+      "number": "H16",
+      "difficulty_official": "beginner",
+      "difficulty_note": "攻略列为初级道（慕雪道）；长度取OSM推导值；夜场开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 692,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-c"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/1",
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?articleId=271527502",
+        "https://www.toutiao.com/article/7441117155321512457/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d4",
+      "resort_id": "beidahu",
+      "name": "D4",
+      "number": "D4",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "OSM推导清单标称高级道；长度/落差为OSM推导值 【2026-11核对】原advanced/1440m来自雪纳瑞坡度推算（其难度标签系统性偏高，不可靠）；官方开放清单未列D4；OSM两段(way/1245451198+way/1354334459)均标intermediate合计2001m，改为intermediate，长度取OSM实测。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 2001,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/1"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--d23",
+      "resort_id": "beidahu",
+      "name": "D23",
+      "number": "D23",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "OSM推导清单标称高级道；长度为OSM推导值 【2026-11核对】原advanced来自雪纳瑞坡度推算（其难度标签系统性偏高，如H18官方初级被标中级），不可靠；官方开放清单未列D23；OSM way/1564657044标intermediate，改为intermediate。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 641,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/1",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--zhi9",
+      "resort_id": "beidahu",
+      "name": "直9",
+      "number": null,
+      "difficulty_official": "expert",
+      "difficulty_note": "OSM推导清单标称双黑道（专家级），最大坡度28°；长度为OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 966,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/1"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--mogu",
+      "resort_id": "beidahu",
+      "name": "蘑菇道",
+      "number": null,
+      "difficulty_official": "moguls",
+      "difficulty_note": "OSM推导清单：蘑菇道（高级，>22°）；长度为OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 541,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/1"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--linhai-xueyuan",
+      "resort_id": "beidahu",
+      "name": "林海雪原",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "OSM推导清单标称中级道；长度为OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 584,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/1"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--lao-shandian",
+      "resort_id": "beidahu",
+      "name": "老闪电道",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "OSM推导清单标称中级道（21.9°）；长度为OSM推导值 【2026-11核对】原intermediate来自雪纳瑞坡度推算（21.9°或为最大坡度，官方初级D13闪电道在该站也标20.4°）；OSM way/1313129890明确标easy；官方开放清单未列老闪电道；改为beginner（OSM）。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 991,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/1",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--e9",
+      "resort_id": "beidahu",
+      "name": "E9",
+      "number": "E9",
+      "difficulty_official": "advanced",
+      "difficulty_note": "FIS认证雪道（OSM推导清单标称高级）；长度未查到",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/1"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "beidahu--h-zhuizhu",
+      "resort_id": "beidahu",
+      "name": "H索回转追逐雪道",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "回转追逐道（OSM推导清单标称追逐道/高级）；长度未查到",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-h"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/1"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "beidahu--yangguang-park",
+      "resort_id": "beidahu",
+      "name": "阳光公园",
+      "number": null,
+      "difficulty_official": "park",
+      "difficulty_note": "官方公告开放的阳光公园（9:00-15:00）；长度取OSM公园雪道推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 715,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "beidahu--lift-c"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://jl.ifeng.com/c/8qVyxGmz8fU",
+        "https://www.xuenarui.com/resorts/1"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--o-park",
+      "resort_id": "beidahu",
+      "name": "O-park地形公园",
+      "number": null,
+      "difficulty_official": "terrain_park",
+      "difficulty_note": "攻略：公园长375m、宽80m、高差86m、最大坡度28°，含跳台/道具",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 375,
+      "vertical_m": 86,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": 80,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "http://www.360doc.com/content/24/0109/08/71278678_1110439916.shtml",
+        "https://www.xuenarui.com/skiresort/1.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--e5",
+      "resort_id": "beidahu",
+      "name": "E5野雪道",
+      "number": "E5",
+      "difficulty_official": "advanced",
+      "difficulty_note": "官方介绍：E5野雪道，长1500m、落差530m、宽45m、平均坡度35%（原文为百分比）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1500,
+      "vertical_m": 530,
+      "avg_slope_pct": 35,
+      "max_slope_pct": null,
+      "width_m": 45,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://news.qq.com/rain/a/20201218A068LZ00"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--e8",
+      "resort_id": "beidahu",
+      "name": "E8雾凇景观带",
+      "number": "E8",
+      "difficulty_official": "unknown",
+      "difficulty_note": "雾凇景观带（OSM推导清单），难度未标称",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/1"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "vanke-songhuahu--a1",
+      "resort_id": "vanke-songhuahu",
+      "name": "A1罗曼蒂克大道",
+      "number": "A1",
+      "difficulty_official": "beginner",
+      "difficulty_note": "官方：中国最长初级雪道，宣称落差600m、总长4km、最大坡度14°、平均坡度8°；吉林文旅称5.21km初中级道（长度取5210m）；坡度字段由官方度数换算(tan)；落差取66ski实测567m（A索工程高差565.3m）",
+      "start_point": "A索上站（站房海拔897.44m）",
+      "end_point": "A索下站（站房海拔330m）",
+      "start_elev_m": 897.44,
+      "end_elev_m": 330,
+      "length_m": 5210,
+      "vertical_m": 567,
+      "avg_slope_pct": 14.1,
+      "max_slope_pct": 24.9,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--a4",
+        "vanke-songhuahu--a6",
+        "vanke-songhuahu--a7",
+        "vanke-songhuahu--a8",
+        "vanke-songhuahu--a9",
+        "vanke-songhuahu--a10",
+        "vanke-songhuahu--a11"
+      ],
+      "forks": "途中分岔可滑入A4/A6/A7/A8/A9，下段接A10/A11（攻略）",
+      "lift_ids": [
+        "vanke-songhuahu--lift-a"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "https://baijiahao.baidu.com/s?id=1818304224903947058",
+        "https://www.toutiao.com/article/7441117155321512457/",
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://m.renrendoc.com/paper/252989876.html"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "vanke-songhuahu--a2",
+      "resort_id": "vanke-songhuahu",
+      "name": "A2",
+      "number": "A2",
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评高级（黑道）；FIS认证雪道（度假区宣传）；夜场开放；smzdm攻略称落差约605m，与66ski实测297m不一致，取实测值待核",
+      "start_point": "A索上半段",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 903.6,
+      "vertical_m": 297,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-a"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://post.smzdm.com/p/anvzl4n3/",
+        "https://news.qq.com/rain/a/20201218A068LZ00"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--a3",
+      "resort_id": "vanke-songhuahu",
+      "name": "A3",
+      "number": "A3",
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评高级；A索上半段 【2026-11核对】smzdm a6z306kz大神路线列A2/A3/G1，属A索高阶区；OSM标intermediate疑误，维持advanced。",
+      "start_point": "A索上半段",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 564,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-a"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://post.smzdm.com/p/a6z306kz/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--a4",
+      "resort_id": "vanke-songhuahu",
+      "name": "A4",
+      "number": "A4",
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评高级；A1途中岔路之一",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 260.8,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--a1"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-a"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://m.toutiao.com/article/7569901397093728802/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--a5",
+      "resort_id": "vanke-songhuahu",
+      "name": "A5",
+      "number": "A5",
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评高级；FIS认证雪道（度假区宣传）；宽直道",
+      "start_point": "A索上半段",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 643.8,
+      "vertical_m": 196,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-a"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://news.qq.com/rain/a/20201218A068LZ00"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--a6",
+      "resort_id": "vanke-songhuahu",
+      "name": "A6",
+      "number": "A6",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "66ski评中级；A1途中岔路之一；宽直道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 645.4,
+      "vertical_m": 187,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--a1"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-a"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://m.toutiao.com/article/7569901397093728802/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--a7",
+      "resort_id": "vanke-songhuahu",
+      "name": "A7",
+      "number": "A7",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "66ski评中级；A1途中岔路之一；练活中级道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1387.7,
+      "vertical_m": 350,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--a1"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-a"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://m.toutiao.com/article/7569901397093728802/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--a8",
+      "resort_id": "vanke-songhuahu",
+      "name": "A8",
+      "number": "A8",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "66ski评中级；A1途中岔路之一",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 847.7,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--a1"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-a"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://m.toutiao.com/article/7569901397093728802/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--a9",
+      "resort_id": "vanke-songhuahu",
+      "name": "A9",
+      "number": "A9",
+      "difficulty_official": "beginner",
+      "difficulty_note": "66ski评初级；什么值得买攻略(2026-03)将A9列为新手入门A1的中途替代岔道（宽度足够、人流少）。A1途中岔路之一，可滑回A1。注意：66ski实测503.6m/落差133m→平均约26.4%，比A1主线（官方平均8°、最大14°）陡，属短陡岔道，新手需谨慎",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 503.6,
+      "vertical_m": 133,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--a1"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-a"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://m.toutiao.com/article/7569901397093728802/",
+        "https://post.smzdm.com/p/anvzl4n3/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--a10",
+      "resort_id": "vanke-songhuahu",
+      "name": "A10",
+      "number": "A10",
+      "difficulty_official": "beginner",
+      "difficulty_note": "66ski评中级；A索下半段；夜场开放 【2026-11核对】改判beginner：smzdm双板新手攻略(2026-02)定位A10为偏初级的中级道、最大坡度仅14°；B站总攻略S20E01将A10列入初级道；OSM标easy。66ski原评中级。A索中站出发，教学常用道。长度66ski 622m，OSM实测925m（或含至A1连接段）。",
+      "start_point": "A索中站（下半段）",
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 622.1,
+      "vertical_m": 149,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--a1"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-a"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://post.smzdm.com/p/anvzl4n3/",
+        "https://post.m.smzdm.com/p/awm424qk/",
+        "https://m.bilibili.com/opus/326884398922145937"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--a11",
+      "resort_id": "vanke-songhuahu",
+      "name": "A11",
+      "number": "A11",
+      "difficulty_official": "beginner",
+      "difficulty_note": "OSM推导清单标称中级；A1下段可转入；长度为OSM推导值 【2026-11核对】smzdm anvzl4n3：A1罗曼蒂克大道中途可转A9或A11，\"宽度足够且人流较少\"，作为A1（最长初级道）的替代练习道；OSM标easy。intermediate→beginner。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 662,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "vanke-songhuahu--a1"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-a"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/2",
+        "https://post.smzdm.com/p/anvzl4n3/",
+        "https://post.m.smzdm.com/p/anvzl4n3/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--b1",
+      "resort_id": "vanke-songhuahu",
+      "name": "B1",
+      "number": "B1",
+      "difficulty_official": "beginner",
+      "difficulty_note": "官方：B索只对应B1雪道，新手起步区，带防风罩电加热吊椅；66ski评初级；夜场开放；攻略称平均坡度<10°",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 785.7,
+      "vertical_m": 96,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-b"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://baijiahao.baidu.com/s?id=1818304224903947058",
+        "https://post.smzdm.com/p/alpz2l0e"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--c1",
+      "resort_id": "vanke-songhuahu",
+      "name": "C1",
+      "number": "C1",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "66ski评中级；山脊道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1419,
+      "vertical_m": 389,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-c"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--c2",
+      "resort_id": "vanke-songhuahu",
+      "name": "C2",
+      "number": "C2",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "66ski评中级",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 424.3,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-c"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--c3",
+      "resort_id": "vanke-songhuahu",
+      "name": "C3",
+      "number": "C3",
+      "difficulty_official": "beginner",
+      "difficulty_note": "66ski评初级（平均6°）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 582.3,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-c"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--d1",
+      "resort_id": "vanke-songhuahu",
+      "name": "D1",
+      "number": "D1",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "66ski评中级；宽直道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1078.8,
+      "vertical_m": 391,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-d"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--d2",
+      "resort_id": "vanke-songhuahu",
+      "name": "D2",
+      "number": "D2",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "66ski评中级",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1162.9,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-d"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--d3",
+      "resort_id": "vanke-songhuahu",
+      "name": "D3",
+      "number": "D3",
+      "difficulty_official": "unknown",
+      "difficulty_note": "OSM推导清单，难度未标称；长度为OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 943,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-d"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/2"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--d4",
+      "resort_id": "vanke-songhuahu",
+      "name": "D4(FIS)",
+      "number": "D4",
+      "difficulty_official": "unknown",
+      "difficulty_note": "OSM推导清单标注FIS雪道，难度未标称；长度为OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1560,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-d"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/2"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--d5",
+      "resort_id": "vanke-songhuahu",
+      "name": "D5",
+      "number": "D5",
+      "difficulty_official": "unknown",
+      "difficulty_note": "OSM推导清单，难度未标称；长度为OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 481,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-d"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/2"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--d6",
+      "resort_id": "vanke-songhuahu",
+      "name": "D6",
+      "number": "D6",
+      "difficulty_official": "unknown",
+      "difficulty_note": "OSM推导清单，难度未标称；长度为OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 510,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-d"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/2"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--d7",
+      "resort_id": "vanke-songhuahu",
+      "name": "D7",
+      "number": "D7",
+      "difficulty_official": "unknown",
+      "difficulty_note": "OSM推导清单，难度未标称；长度为OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 592,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-d"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/2"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--d8",
+      "resort_id": "vanke-songhuahu",
+      "name": "D8日落大道",
+      "number": "D8",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "日落大道（smzdm分区攻略列中级）；长度为OSM推导值 【2026-11核对】D8日落大道为中级进阶区（smzdm anvzl4n3\"中级进阶：C区与D8日落大道\"）；OSM标easy疑误，维持intermediate。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 790,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-d"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/2",
+        "https://post.smzdm.com/p/anvzl4n3/",
+        "https://post.m.smzdm.com/p/anvzl4n3/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--e1",
+      "resort_id": "vanke-songhuahu",
+      "name": "E1",
+      "number": "E1",
+      "difficulty_official": "unknown",
+      "difficulty_note": "OSM推导清单，难度未标称；长度为OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 456,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-motan"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/2"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--e2",
+      "resort_id": "vanke-songhuahu",
+      "name": "E2",
+      "number": "E2",
+      "difficulty_official": "beginner",
+      "difficulty_note": "OSM推导清单标称初级；长度为OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 332,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-motan"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/2"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--e3",
+      "resort_id": "vanke-songhuahu",
+      "name": "E3",
+      "number": "E3",
+      "difficulty_official": "beginner",
+      "difficulty_note": "OSM推导清单标称初级；长度为OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 388,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-motan"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/2"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--f1",
+      "resort_id": "vanke-songhuahu",
+      "name": "F1地形公园",
+      "number": "F1",
+      "difficulty_official": "terrain_park",
+      "difficulty_note": "66ski评中级，大跳台/公园道具道（地形公园）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 938.3,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-f"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--f2",
+      "resort_id": "vanke-songhuahu",
+      "name": "F2",
+      "number": "F2",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "66ski评中级；宽直道 【2026-11核对】长度66ski 508.7m，OSM实测1253m（或含F区连接段），3D建模以OSM几何为准。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 508.7,
+      "vertical_m": 204,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-f"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--f3",
+      "resort_id": "vanke-songhuahu",
+      "name": "F3障碍追逐",
+      "number": "F3",
+      "difficulty_official": "unknown",
+      "difficulty_note": "66ski标注障碍追逐道，难度未标称；长度未查到",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-f"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "vanke-songhuahu--g1",
+      "resort_id": "vanke-songhuahu",
+      "name": "G1",
+      "number": "G1",
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评高级；FIS认证雪道（度假区宣传）；山脊-山谷风光道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1883.4,
+      "vertical_m": 513,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-g"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://news.qq.com/rain/a/20201218A068LZ00"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--g2",
+      "resort_id": "vanke-songhuahu",
+      "name": "G2",
+      "number": "G2",
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评高级；G区最大坡度32°（66ski实测，度数未换算）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1131.9,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-g"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://post.smzdm.com/p/anvzl4n3/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--g3",
+      "resort_id": "vanke-songhuahu",
+      "name": "G3",
+      "number": "G3",
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评高级；FIS认证雪道（度假区宣传）；山脊道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1362.3,
+      "vertical_m": 513,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-g"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://news.qq.com/rain/a/20201218A068LZ00"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--g4",
+      "resort_id": "vanke-songhuahu",
+      "name": "G4",
+      "number": "G4",
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评高级",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 440.8,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-g"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--m1",
+      "resort_id": "vanke-songhuahu",
+      "name": "M1魔毯道",
+      "number": "M1",
+      "difficulty_official": "beginner",
+      "difficulty_note": "魔毯教学区雪道（OSM推导清单标称初级）；夜场开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "vanke-songhuahu--lift-motan"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/2",
+        "https://post.smzdm.com/p/anvzl4n3/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--xiaoshenshi",
+      "resort_id": "wanda-changbaishan",
+      "name": "小绅士",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "66ski评初级；吉林文旅称全长约1.3km；双板新手入门道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1276,
+      "vertical_m": 110,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-shenshi"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html",
+        "https://www.toutiao.com/article/7441117155321512457/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--shenshi",
+      "resort_id": "wanda-changbaishan",
+      "name": "绅士",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "66ski评初级；宽直道；夜场开放 【2026-11核对】官方蓝道（中级）：大众点评246373147列\"中级道（蓝道）：绅士\"，smzdm/百家号口径\"绅士(蓝)\"；约10°缓坡、新手友好但非绿道。OSM标intermediate正确，原beginner误。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1218,
+      "vertical_m": 110,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-shenshi"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html",
+        "https://m.dianping.com/ugcdetail/246373147?bizType=29",
+        "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_5141633525749062364",
+        "https://www.xinfinite.net/t/topic/13723"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--dashenshi",
+      "resort_id": "wanda-changbaishan",
+      "name": "大绅士",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "官方2026-27雪季PR确认存在，本雪季下段至平地区域拓宽；官方难度未标称",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://cnmobile.prnasia.com/story/556412-1.shtml",
+        "https://m.sohu.com/a/1102287315_393368/",
+        "http://cj.sina.cn/articles/1824588015/6cc100ef00101ard0"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "wanda-changbaishan--xiaobaihu",
+      "resort_id": "wanda-changbaishan",
+      "name": "小白虎",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "66ski评中级；宽直道；白虎索区域经隧道通小绅士",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1393,
+      "vertical_m": 180,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--xiaoshenshi"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-baihu"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--baihu",
+      "resort_id": "wanda-changbaishan",
+      "name": "白虎",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评中级；宽直道 【2026-11核对】多数口径黑道（大众点评246373147高级道列白虎、百家号\"白虎(黑)\"、smzdm黑道组），xinfinite单独称蓝道，存冲突；上半段陡、终点接新手村需注意鱼雷。按多数口径advanced。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1136,
+      "vertical_m": 180,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-baihu"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html",
+        "https://m.dianping.com/ugcdetail/246373147?bizType=29",
+        "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_5141633525749062364",
+        "https://post.smzdm.com/p/a0vw0opw/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--xiaojiangjun",
+      "resort_id": "wanda-changbaishan",
+      "name": "小将军",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "66ski评中级；沿山脊向绅士道方向；夜场开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1893,
+      "vertical_m": 335,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--shenshi"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-jiangjun"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--dajiangjun",
+      "resort_id": "wanda-changbaishan",
+      "name": "大将军",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评高级；起始段30°坡度（66ski攻略，度数未换算）；夜场开放",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1585,
+      "vertical_m": 335,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-jiangjun"
+      ],
+      "lighting": true,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--erjiangjun",
+      "resort_id": "wanda-changbaishan",
+      "name": "二将军",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评高级；坡面道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1647,
+      "vertical_m": 335,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-jiangjun"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--sanjiangjun",
+      "resort_id": "wanda-changbaishan",
+      "name": "三将军",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评高级；坡面道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1777,
+      "vertical_m": 335,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-jiangjun"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--sijiangjun",
+      "resort_id": "wanda-changbaishan",
+      "name": "四将军",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "66ski攻略挑战顺序列于二/三将军之后（高级道序列）；具体参数未查到 【2026-11核对】官方蓝道：xinfinite\"将军索前三条黑道、后两条（四将军/小将军）蓝道\"，百家号\"四将军/小将军(蓝)\"。OSM标intermediate正确，advanced→intermediate。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-jiangjun"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/guides/changbaishanguide.html",
+        "https://www.xinfinite.net/t/topic/13723",
+        "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_5141633525749062364"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "wanda-changbaishan--tongshuai",
+      "resort_id": "wanda-changbaishan",
+      "name": "统帅",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "66ski评初级；盘山公路改建的绿道，弯多道窄坡缓，S形下山，单板需具备放直板与基本换刃能力。原记录落差369m有误：那是帅索全山落差（万达全山落差仅约340m），统帅自小帅中途岔出、实际落差远小于此，置null待实测。组合路线：小帅上段+统帅+小绅士/淑女，山顶到山底约3km",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1200,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--xiaoshuai",
+        "wanda-changbaishan--xiaoshenshi",
+        "wanda-changbaishan--shenshi",
+        "wanda-changbaishan--shunv"
+      ],
+      "forks": "小帅末段岔路口向后转弯进入统帅（有工作人员值守），直行继续小帅",
+      "lift_ids": [
+        "wanda-changbaishan--lift-shuai"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html",
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?allianceid=1072015&articleId=121880263",
+        "https://m.dianping.com/ugcdetail/246373147",
+        "https://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_5125408693987235101"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--xiaoshuai",
+      "resort_id": "wanda-changbaishan",
+      "name": "小帅",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评中级；沿山脊而下 【2026-11核对】官方蓝道但2025-26雪季升级为黑道（smzdm ak866489\"小帅今年升级为黑道，但实际难度友好\"）；实测坡度27°/长2.2km、中部陡段冰面多（百家号避坑指南），攻略称\"假中级真高级\"。按升级后黑道记advanced。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 2109,
+      "vertical_m": 369,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-shuai"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html",
+        "https://post.m.smzdm.com/p/ak866489/",
+        "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_4942316802123192965",
+        "https://m.dianping.com/ugcdetail/246373147?bizType=29"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--dashuai",
+      "resort_id": "wanda-changbaishan",
+      "name": "大帅",
+      "number": null,
+      "difficulty_official": "expert",
+      "difficulty_note": "66ski评高级；野雪道，需降雪量足够时开放 【2026-11核对】帅索乃至全雪场最难野雪道，中部最大坡度38.9°、雪面崎岖（smzdm a0vw0opw）；大/次/三/四帅均为非机压野雪（xinfinite/百家号）。OSM标expert，advanced→expert。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1929,
+      "vertical_m": 369,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-shuai"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html",
+        "https://post.smzdm.com/p/a0vw0opw/",
+        "https://www.xinfinite.net/t/topic/13723"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--cishuai",
+      "resort_id": "wanda-changbaishan",
+      "name": "次帅",
+      "number": null,
+      "difficulty_official": "expert",
+      "difficulty_note": "66ski评高级；野雪道，需降雪量足够时开放 【2026-11核对】非机压野雪道，帅索野雪组整体难度很大（xinfinite\"大帅、次帅、三帅、四帅都是野雪，整体难度很大\"）。OSM标expert，advanced→expert。",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1911,
+      "vertical_m": 369,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-shuai"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html",
+        "https://www.xinfinite.net/t/topic/13723",
+        "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_5141633525749062364"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--heilong",
+      "resort_id": "wanda-changbaishan",
+      "name": "黑龙",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评高级；度假区最陡雪道，起点处31°（66ski攻略，度数未换算），陡峭段长度有限",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1458,
+      "vertical_m": 319,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-long"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--qinglong",
+      "resort_id": "wanda-changbaishan",
+      "name": "青龙",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评高级；与白龙/小龙组成与黑龙并行的雪道",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1495,
+      "vertical_m": 319,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--bailong",
+        "wanda-changbaishan--xiaolong"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-long"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--bailong",
+      "resort_id": "wanda-changbaishan",
+      "name": "白龙",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski评高级；官方2026-27雪季调整造雪设备位置（造雪覆盖）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1693,
+      "vertical_m": 319,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--qinglong",
+        "wanda-changbaishan--xiaolong"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-long"
+      ],
+      "lighting": false,
+      "snowmaking": true,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html",
+        "https://cnmobile.prnasia.com/story/556412-1.shtml"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--xiaolong",
+      "resort_id": "wanda-changbaishan",
+      "name": "小龙",
+      "number": null,
+      "difficulty_official": "advanced",
+      "difficulty_note": "66ski攻略：龙索另有白龙/青龙/小龙道，共同组成与黑龙并行的雪道；具体参数未查到",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--bailong",
+        "wanda-changbaishan--qinglong"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-long"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/guides/changbaishanguide.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "wanda-changbaishan--shunv",
+      "resort_id": "wanda-changbaishan",
+      "name": "淑女",
+      "number": null,
+      "difficulty_official": "beginner",
+      "difficulty_note": "66ski评初级；绅士索正对面通往帅索的初级道；淑女索未开通时无法滑回绅士区",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 1397,
+      "vertical_m": 141,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [
+        "wanda-changbaishan--shenshi"
+      ],
+      "forks": null,
+      "lift_ids": [
+        "wanda-changbaishan--lift-shunv",
+        "wanda-changbaishan--lift-shenshi"
+      ],
+      "lighting": false,
+      "snowmaking": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "http://www.66ski.com/pages/guides/changbaishanguide.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--shenshi-shulin",
+      "resort_id": "wanda-changbaishan",
+      "name": "绅士树林道",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "官方2026-27雪季PR新开放树林道；难度/参数未标称",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://cnmobile.prnasia.com/story/556412-1.shtml",
+        "https://m.sohu.com/a/1102287315_393368/"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "wanda-changbaishan--dajiangjun-shulin",
+      "resort_id": "wanda-changbaishan",
+      "name": "大将军树林道",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "官方2026-27雪季PR新开放树林道；难度/参数未标称",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://cnmobile.prnasia.com/story/556412-1.shtml",
+        "https://m.sohu.com/a/1102287315_393368/"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "wanda-changbaishan--ucao-shulin",
+      "resort_id": "wanda-changbaishan",
+      "name": "U槽树林道",
+      "number": null,
+      "difficulty_official": "unknown",
+      "difficulty_note": "官方2026-27雪季PR新开放树林道；难度/参数未标称",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://cnmobile.prnasia.com/story/556412-1.shtml",
+        "https://m.sohu.com/a/1102287315_393368/"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "wanda-changbaishan--taigeling-park",
+      "resort_id": "wanda-changbaishan",
+      "name": "泰格岭滑雪地形公园",
+      "number": null,
+      "difficulty_official": "terrain_park",
+      "difficulty_note": "吉林文旅推荐：泰格岭滑雪地形公园；参数未查到",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.toutiao.com/article/7441117155321512457/",
+        "https://new.qq.com/rain/a/20241125A05CWD00"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "wanda-changbaishan--ucao",
+      "resort_id": "wanda-changbaishan",
+      "name": "U槽（单板U型场地）",
+      "number": null,
+      "difficulty_official": "park",
+      "difficulty_note": "度假区介绍：国际标准单板U型滑雪场地；参数未查到",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.8264.com/xuechang-1575652-3",
+        "https://baike.sogou.com/v63435491.htm"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "wanda-changbaishan--mogul",
+      "resort_id": "wanda-changbaishan",
+      "name": "MOGUL场地",
+      "number": null,
+      "difficulty_official": "moguls",
+      "difficulty_note": "度假区介绍：MOGUL场地；参数未查到",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.8264.com/xuechang-1575652-3",
+        "https://baike.sogou.com/v63435491.htm"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "luneng-changbaishan--a1",
+      "resort_id": "luneng-changbaishan",
+      "name": "A1",
+      "number": "A1",
+      "difficulty_official": "beginner",
+      "difficulty_note": "25-26开板公告：A1儿童教学区；OSM标称初级；长度为OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 237,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "luneng-changbaishan--lift-motan"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/4",
+        "http://cj.sina.cn/articles/1824588015/6cc100ef00101ard0"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "luneng-changbaishan--a2",
+      "resort_id": "luneng-changbaishan",
+      "name": "A2",
+      "number": "A2",
+      "difficulty_official": "beginner",
+      "difficulty_note": "25-26开板公告：A2成人教学区；OSM标称初级；长度为OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 249,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "luneng-changbaishan--lift-motan"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/4",
+        "http://cj.sina.cn/articles/1824588015/6cc100ef00101ard0"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "luneng-changbaishan--a3",
+      "resort_id": "luneng-changbaishan",
+      "name": "A3",
+      "number": "A3",
+      "difficulty_official": "beginner",
+      "difficulty_note": "25-26开板公告：A3魔毯练习区；OSM标称初级；长度为OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 262,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [
+        "luneng-changbaishan--lift-motan"
+      ],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/4",
+        "http://cj.sina.cn/articles/1824588015/6cc100ef00101ard0"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "luneng-changbaishan--c3",
+      "resort_id": "luneng-changbaishan",
+      "name": "C3",
+      "number": "C3",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "OSM推导清单（xuenarui）；长度为OSM推导值；官方攻略：C3设微地形公园",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 792,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/4",
+        "https://k.sina.cn/article_1174692545_460462c104001xp3s.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "luneng-changbaishan--c4",
+      "resort_id": "luneng-changbaishan",
+      "name": "C4",
+      "number": "C4",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "OSM推导清单（xuenarui）；长度为OSM推导值；官方攻略称C4为儿童滑雪道（OSM标称中级）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 464,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/4",
+        "https://k.sina.cn/article_1174692545_460462c104001xp3s.html"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "luneng-changbaishan--c5",
+      "resort_id": "luneng-changbaishan",
+      "name": "C5",
+      "number": "C5",
+      "difficulty_official": "beginner",
+      "difficulty_note": "OSM推导清单（xuenarui）；长度为OSM推导值；OSM标称初级",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 847,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/4"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "luneng-changbaishan--c6",
+      "resort_id": "luneng-changbaishan",
+      "name": "C6",
+      "number": "C6",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "OSM推导清单（xuenarui）；长度为OSM推导值；OSM标称中级",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 153,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/4"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "luneng-changbaishan--d1",
+      "resort_id": "luneng-changbaishan",
+      "name": "D1卧虎道",
+      "number": "D1",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "25-26开板公告开放D1卧虎道；官方攻略：D1设微地形公园；长度为OSM推导值",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 834,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/4",
+        "https://k.sina.cn/article_1174692545_460462c104001xp3s.html",
+        "http://cj.sina.cn/articles/1824588015/6cc100ef00101ard0"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "luneng-changbaishan--d2",
+      "resort_id": "luneng-changbaishan",
+      "name": "D2",
+      "number": "D2",
+      "difficulty_official": "intermediate",
+      "difficulty_note": "OSM推导清单（xuenarui）；长度为OSM推导值；OSM标称中级",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 668,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/4"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "luneng-changbaishan--d4",
+      "resort_id": "luneng-changbaishan",
+      "name": "D4（U池+旗门计时道）",
+      "number": "D4",
+      "difficulty_official": "terrain_park",
+      "difficulty_note": "官方攻略：D4设U池+旗门计时道+微地形；长度未查到",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://k.sina.cn/article_1174692545_460462c104001xp3s.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "luneng-changbaishan--d5",
+      "resort_id": "luneng-changbaishan",
+      "name": "D5单板公园",
+      "number": "D5",
+      "difficulty_official": "terrain_park",
+      "difficulty_note": "官方攻略：D5单板公园（30余种地形障碍道具）；长度未查到",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://k.sina.cn/article_1174692545_460462c104001xp3s.html",
+        "https://gs.ctrip.com/html5/you/sight/daantown2097626/2002739.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "luneng-changbaishan--d6",
+      "resort_id": "luneng-changbaishan",
+      "name": "D6超级雪圈道",
+      "number": "D6",
+      "difficulty_official": "unknown",
+      "difficulty_note": "官方攻略：D6超级雪圈道，宣传近1km长/百米落差（雪圈娱乐道，非滑雪难度分级）；参数未核实",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": null,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://k.sina.cn/article_1174692545_460462c104001xp3s.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "luneng-changbaishan--1hao",
+      "resort_id": "luneng-changbaishan",
+      "name": "1号雪道",
+      "number": null,
+      "difficulty_official": "intermediate",
+      "difficulty_note": "OSM推导清单（xuenarui）；长度为OSM推导值；OSM标称中级（与A1长度相近，待核实是否同一雪道）",
+      "start_point": null,
+      "end_point": null,
+      "start_elev_m": null,
+      "end_elev_m": null,
+      "length_m": 237,
+      "vertical_m": null,
+      "avg_slope_pct": null,
+      "max_slope_pct": null,
+      "width_m": null,
+      "connections": [],
+      "forks": null,
+      "lift_ids": [],
+      "lighting": null,
+      "snowmaking": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/4"
+      ],
+      "data_quality": "partial"
+    }
+  ],
+  "lifts": [
+    {
+      "id": "beidahu--lift-a",
+      "resort_id": "beidahu",
+      "name": "A索（8人吊厢，2025-26雪季新建）",
+      "type": "gondola",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": 2025,
+      "sources": [
+        "https://m.sohu.com/a/1102139207_253235/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--lift-b",
+      "resort_id": "beidahu",
+      "name": "B索（山顶敞篷吊椅）",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "beidahu--h18",
+        "beidahu--h10",
+        "beidahu--h11",
+        "beidahu--zhuiguang"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?articleId=271527502",
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--lift-c",
+      "resort_id": "beidahu",
+      "name": "C索",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "beidahu--yangguang",
+        "beidahu--h16",
+        "beidahu--yangguang-park"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?articleId=271527502",
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--lift-d",
+      "resort_id": "beidahu",
+      "name": "D索（吊厢）",
+      "type": "gondola",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "beidahu--h6",
+        "beidahu--lingyun",
+        "beidahu--h5",
+        "beidahu--h7",
+        "beidahu--h12",
+        "beidahu--h13",
+        "beidahu--h15"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?articleId=271527502",
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--lift-e",
+      "resort_id": "beidahu",
+      "name": "E索（吊厢，新手区，HH方向）",
+      "type": "gondola",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "beidahu--xingguang",
+        "beidahu--d3"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://mp.weixin.qq.com/s?__biz=MzUyMDg4MTU2NQ==&mid=2247497137&idx=1&sn=fd53b2ffa0a98621956446552818c3cf",
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?articleId=271527502",
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--lift-g",
+      "resort_id": "beidahu",
+      "name": "G索（大G，吊厢）",
+      "type": "gondola",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "beidahu--d9",
+        "beidahu--d12",
+        "beidahu--d14",
+        "beidahu--d13",
+        "beidahu--d15",
+        "beidahu--d5",
+        "beidahu--d8",
+        "beidahu--d10",
+        "beidahu--d11",
+        "beidahu--tiaozhanzhe"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?articleId=271527502",
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--lift-h",
+      "resort_id": "beidahu",
+      "name": "H索（吊椅）",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "beidahu--d16",
+        "beidahu--d17",
+        "beidahu--d18",
+        "beidahu--h-zhuizhu"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?articleId=271527502",
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://www.xuenarui.com/resorts/1"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--lift-j",
+      "resort_id": "beidahu",
+      "name": "J索（山湖居，吊厢）",
+      "type": "gondola",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "beidahu--d20",
+        "beidahu--d21",
+        "beidahu--d22"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://k.sina.cn/article_2731923027_ma2d5d65303301by2o.html",
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?articleId=271527502",
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--lift-k",
+      "resort_id": "beidahu",
+      "name": "K索（吊厢）",
+      "type": "gondola",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "beidahu--d19"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?articleId=271527502",
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--lift-m",
+      "resort_id": "beidahu",
+      "name": "M索（吊厢）",
+      "type": "gondola",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "beidahu--d28",
+        "beidahu--d24",
+        "beidahu--d25",
+        "beidahu--d26",
+        "beidahu--d27"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://k.sina.cn/article_2731923027_ma2d5d65303301by2o.html",
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?articleId=271527502",
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--lift-o",
+      "resort_id": "beidahu",
+      "name": "O索（粉色缆车，吊厢）",
+      "type": "gondola",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "beidahu--d28",
+        "beidahu--d29",
+        "beidahu--d30"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://k.sina.cn/article_2731923027_ma2d5d65303301by2o.html",
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?articleId=271527502",
+        "http://www.66ski.com/pages/trails/trails.json"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--lift-uu",
+      "resort_id": "beidahu",
+      "name": "UU索（吊椅，新手区）",
+      "type": "fixed_chair",
+      "length_m": 800,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://mp.weixin.qq.com/s?__biz=MzUyMDg4MTU2NQ==&mid=2247497137&idx=1&sn=fd53b2ffa0a98621956446552818c3cf",
+        "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?articleId=271527502",
+        "https://jl.ifeng.com/c/8qVyxGmz8fU"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--lift-uu-new",
+      "resort_id": "beidahu",
+      "name": "新UU索（2025-26雪季新建吊厢）",
+      "type": "gondola",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": 2025,
+      "sources": [
+        "https://m.sohu.com/a/1102139207_253235/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "beidahu--lift-motan",
+      "resort_id": "beidahu",
+      "name": "魔毯群（约7条，新手教学区）",
+      "type": "magic_carpet",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.xuenarui.com/skiresort/1.html",
+        "https://m.sohu.com/a/1102139207_253235/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--lift-a",
+      "resort_id": "vanke-songhuahu",
+      "name": "A索（脱挂8人吊厢）",
+      "type": "gondola",
+      "length_m": null,
+      "vertical_m": 565.3,
+      "capacity_per_hour": 2400,
+      "served_trails": [
+        "vanke-songhuahu--a1",
+        "vanke-songhuahu--a2",
+        "vanke-songhuahu--a3",
+        "vanke-songhuahu--a4",
+        "vanke-songhuahu--a5",
+        "vanke-songhuahu--a6",
+        "vanke-songhuahu--a7",
+        "vanke-songhuahu--a8",
+        "vanke-songhuahu--a9",
+        "vanke-songhuahu--a10",
+        "vanke-songhuahu--a11"
+      ],
+      "manufacturer": "Doppelmayr",
+      "year_built": null,
+      "sources": [
+        "https://m.renrendoc.com/paper/252989876.html",
+        "https://baijiahao.baidu.com/s?id=1818304224903947058"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "vanke-songhuahu--lift-b",
+      "resort_id": "vanke-songhuahu",
+      "name": "B索（脱挂4人吊椅，防风罩电加热）",
+      "type": "detachable_chair",
+      "length_m": null,
+      "vertical_m": 108.7,
+      "capacity_per_hour": 2400,
+      "served_trails": [
+        "vanke-songhuahu--b1"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://m.renrendoc.com/paper/252989876.html",
+        "https://baijiahao.baidu.com/s?id=1818304224903947058",
+        "https://post.smzdm.com/p/alpz2l0e"
+      ],
+      "data_quality": "verified"
+    },
+    {
+      "id": "vanke-songhuahu--lift-c",
+      "resort_id": "vanke-songhuahu",
+      "name": "C索",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "vanke-songhuahu--c1",
+        "vanke-songhuahu--c2",
+        "vanke-songhuahu--c3"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://post.smzdm.com/p/anvzl4n3/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--lift-d",
+      "resort_id": "vanke-songhuahu",
+      "name": "D索",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "vanke-songhuahu--d1",
+        "vanke-songhuahu--d2",
+        "vanke-songhuahu--d3",
+        "vanke-songhuahu--d4",
+        "vanke-songhuahu--d5",
+        "vanke-songhuahu--d6",
+        "vanke-songhuahu--d7",
+        "vanke-songhuahu--d8"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://post.smzdm.com/p/anvzl4n3/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--lift-f",
+      "resort_id": "vanke-songhuahu",
+      "name": "F索",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "vanke-songhuahu--f1",
+        "vanke-songhuahu--f2",
+        "vanke-songhuahu--f3"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://post.smzdm.com/p/anvzl4n3/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--lift-g",
+      "resort_id": "vanke-songhuahu",
+      "name": "G索",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "vanke-songhuahu--g1",
+        "vanke-songhuahu--g2",
+        "vanke-songhuahu--g3",
+        "vanke-songhuahu--g4"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "http://www.66ski.com/pages/trails/trails.json",
+        "https://post.smzdm.com/p/anvzl4n3/"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "vanke-songhuahu--lift-motan",
+      "resort_id": "vanke-songhuahu",
+      "name": "魔毯群（约8条，含M1/E区教学区）",
+      "type": "magic_carpet",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "vanke-songhuahu--m1",
+        "vanke-songhuahu--e1",
+        "vanke-songhuahu--e2",
+        "vanke-songhuahu--e3"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://post.smzdm.com/p/anvzl4n3/",
+        "https://www.xuenarui.com/resorts/2"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--lift-jiangjun",
+      "resort_id": "wanda-changbaishan",
+      "name": "将军索（6人脱挂吊椅，北区大厅外直通山顶）",
+      "type": "detachable_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "wanda-changbaishan--xiaojiangjun",
+        "wanda-changbaishan--dajiangjun",
+        "wanda-changbaishan--erjiangjun",
+        "wanda-changbaishan--sanjiangjun",
+        "wanda-changbaishan--sijiangjun"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "http://www.66ski.com/pages/guides/changbaishanguide.html",
+        "https://news.qq.com/rain/a/20201218A068LZ00"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--lift-baihu",
+      "resort_id": "wanda-changbaishan",
+      "name": "白虎索（6人脱挂吊椅）",
+      "type": "detachable_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "wanda-changbaishan--xiaobaihu",
+        "wanda-changbaishan--baihu"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "http://www.66ski.com/pages/guides/changbaishanguide.html",
+        "https://news.qq.com/rain/a/20201218A068LZ00"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--lift-long",
+      "resort_id": "wanda-changbaishan",
+      "name": "龙索（6人脱挂吊椅，山顶，南区）",
+      "type": "detachable_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "wanda-changbaishan--heilong",
+        "wanda-changbaishan--qinglong",
+        "wanda-changbaishan--bailong",
+        "wanda-changbaishan--xiaolong"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "http://www.66ski.com/pages/guides/changbaishanguide.html",
+        "https://news.qq.com/rain/a/20201218A068LZ00"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--lift-shuai",
+      "resort_id": "wanda-changbaishan",
+      "name": "帅索（8人吊厢，山顶，12月中下旬开放）",
+      "type": "gondola",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "wanda-changbaishan--tongshuai",
+        "wanda-changbaishan--xiaoshuai",
+        "wanda-changbaishan--dashuai",
+        "wanda-changbaishan--cishuai"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "http://www.66ski.com/pages/guides/changbaishanguide.html",
+        "https://news.qq.com/rain/a/20201218A068LZ00"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--lift-shenshi",
+      "resort_id": "wanda-changbaishan",
+      "name": "绅士索（4人固定吊椅，北区雪具大厅旁）",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "wanda-changbaishan--shenshi",
+        "wanda-changbaishan--xiaoshenshi",
+        "wanda-changbaishan--shunv"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "http://www.66ski.com/pages/guides/changbaishanguide.html",
+        "https://news.qq.com/rain/a/20201218A068LZ00"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--lift-shunv",
+      "resort_id": "wanda-changbaishan",
+      "name": "淑女索（4人固定吊椅）",
+      "type": "fixed_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "wanda-changbaishan--shunv"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "http://www.66ski.com/pages/guides/changbaishanguide.html",
+        "https://news.qq.com/rain/a/20201218A068LZ00"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--lift-motan",
+      "resort_id": "wanda-changbaishan",
+      "name": "魔毯群（10条，含400m小镇魔毯/帅区魔毯）",
+      "type": "magic_carpet",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://news.qq.com/rain/a/20201218A068LZ00",
+        "https://www.toutiao.com/article/7441117155321512457/",
+        "https://cnmobile.prnasia.com/story/556412-1.shtml"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "wanda-changbaishan--lift-tuoqian",
+      "resort_id": "wanda-changbaishan",
+      "name": "拖牵群（2条）",
+      "type": "t_bar",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://news.qq.com/rain/a/20201218A068LZ00"
+      ],
+      "data_quality": "partial"
+    },
+    {
+      "id": "luneng-changbaishan--lift-1",
+      "resort_id": "luneng-changbaishan",
+      "name": "通顶吊椅索道（官方名称未确认，法国进口拖挂式）",
+      "type": "detachable_chair",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://gs.ctrip.com/html5/you/sight/daantown2097626/2002739.html",
+        "https://www.xuenarui.com/resorts/4",
+        "https://k.sina.cn/article_1174692545_460462c104001xp3s.html"
+      ],
+      "data_quality": "stub"
+    },
+    {
+      "id": "luneng-changbaishan--lift-motan",
+      "resort_id": "luneng-changbaishan",
+      "name": "魔毯群（3条，A区教学区）",
+      "type": "magic_carpet",
+      "length_m": null,
+      "vertical_m": null,
+      "capacity_per_hour": null,
+      "served_trails": [
+        "luneng-changbaishan--a1",
+        "luneng-changbaishan--a2",
+        "luneng-changbaishan--a3"
+      ],
+      "manufacturer": null,
+      "year_built": null,
+      "sources": [
+        "https://www.xuenarui.com/resorts/4",
+        "https://k.sina.cn/article_1174692545_460462c104001xp3s.html",
+        "http://cj.sina.cn/articles/1824588015/6cc100ef00101ard0"
+      ],
+      "data_quality": "partial"
+    }
+  ]
+}

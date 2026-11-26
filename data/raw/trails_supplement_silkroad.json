@@ -1,0 +1,64 @@
+{
+  "trails": [],
+  "lifts": [
+    {
+      "id": "silk-road--lift-1",
+      "resort_id": "silk-road",
+      "type": "chair_lift",
+      "note": "【2026-11核对】OSM way/1020111405 实测长792米，吊椅。",
+      "sources": [
+        "https://www.openstreetmap.org/way/1020111405"
+      ]
+    },
+    {
+      "id": "silk-road--lift-2",
+      "resort_id": "silk-road",
+      "type": "chair_lift",
+      "note": "【2026-11核对】OSM way/1020111404 实测长1324米，吊椅。",
+      "sources": [
+        "https://www.openstreetmap.org/way/1020111404"
+      ]
+    },
+    {
+      "id": "silk-road--lift-3",
+      "resort_id": "silk-road",
+      "note": "【2026-11核对】OSM way/1020111403 实测长1717米（官方标称1780米）。",
+      "sources": [
+        "https://www.openstreetmap.org/way/1020111403"
+      ]
+    },
+    {
+      "id": "silk-road--lift-4",
+      "resort_id": "silk-road",
+      "note": "【2026-11核对】OSM way/1020146555 实测长791米，吊椅。",
+      "sources": [
+        "https://www.openstreetmap.org/way/1020146555"
+      ]
+    },
+    {
+      "id": "silk-road--lift-5",
+      "resort_id": "silk-road",
+      "note": "【2026-11核对】OSM way/1020111406 实测长1211米（6人高速吊椅）。",
+      "sources": [
+        "https://www.openstreetmap.org/way/1020111406"
+      ]
+    },
+    {
+      "id": "silk-road--lift-6",
+      "resort_id": "silk-road",
+      "note": "【2026-11核对】OSM way/1020111402 实测长2603米（官方标称2750米）。",
+      "sources": [
+        "https://www.openstreetmap.org/way/1020111402"
+      ]
+    },
+    {
+      "id": "silk-road--lift-motan",
+      "resort_id": "silk-road",
+      "note": "【2026-11核对】OSM way/1020111407（493米）/1020111408（298米）两条魔毯，西区初级区。",
+      "sources": [
+        "https://www.openstreetmap.org/way/1020111407",
+        "https://www.openstreetmap.org/way/1020111408"
+      ]
+    }
+  ]
+}

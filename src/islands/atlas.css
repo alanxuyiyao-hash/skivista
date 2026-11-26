@@ -1,0 +1,383 @@
+*{box-sizing:border-box}
+:root{
+  --ink:#f4efe4;--muted:#adaea4;--paper:#191b19;--line:#c4c5ad35;--signal:#ed8a64;
+  --side:clamp(25px,4.9vw,100px);--serif:"Songti SC","STSong","Noto Serif CJK SC",serif;
+  --display:"Skivista Display","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --cond:"Barlow Condensed","Avenir Next Condensed","Bahnschrift SemiCondensed","DIN Condensed","Arial Narrow",sans-serif;
+  color:var(--ink);background:var(--paper);font:15px/1.45 "Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;
+}
+body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 72% 37%,#30332f 0,#222522 32%,#191b19 65%,#191a18 100%);overflow-x:clip}
+button,input,select,a{font:inherit;color:inherit}
+button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{border:0;background:none;cursor:pointer}a{text-decoration:none}
+button:focus-visible,a:focus-visible,canvas:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--signal);outline-offset:4px}
+button:disabled{opacity:.5;cursor:default}[hidden]{display:none!important}
+.atlas-head,.island-spread,.shelf{max-width:2200px;margin-inline:auto;padding-inline:var(--side)}
+.atlas-head{height:clamp(62px,8.5svh,94px);display:flex;align-items:center;gap:26px;position:relative;z-index:6}
+.atlas-head:after,.shelf:before{content:"";position:absolute;left:var(--side);right:var(--side);bottom:0;border-bottom:1px solid var(--line)}
+.wordmark,.index-link{display:inline-flex;align-items:center}
+.wordmark{gap:10px}.wordmark svg{width:40px;height:31px;color:var(--signal)}.wordmark b{font-size:25px;letter-spacing:-.07em}
+.wordmark span,.edition,.index-link,.location,.plate-scale,.fleet-hint,.region-tools,.wordmark small,.match-count{font-size:11px;letter-spacing:.1em}
+.wordmark span{font:650 11px/1.1 "Helvetica Neue",sans-serif;letter-spacing:.15em;margin:5px 0 0 2px}
+.edition{color:var(--muted);border-left:1px solid var(--line);padding-left:26px}
+.atlas-head nav{margin-left:auto}.index-link{gap:10px;min-height:44px;padding:0}
+.index-link i{width:15px;height:10px;background:repeating-linear-gradient(to bottom,currentColor 0 1px,transparent 1px 4px)}
+.index-link span{font:11px/1 ui-monospace,monospace;color:var(--signal);padding-left:3px}
+.index-link:hover,.shelf button:hover,.sheet button:hover{color:var(--signal)}
+
+.island-spread{position:relative;isolation:isolate;overflow-x:clip;display:grid;grid-template-columns:minmax(270px,32%) minmax(0,1fr);align-items:center;height:clamp(510px,68svh,900px)}
+/* Title block. The name is sized by glyph count so every destination fills one measure
+   (--measure); its right end runs under the island, which stands in front of its own name. */
+.cover-copy{--measure:min(38vw,800px);position:relative;pointer-events:none;padding:0 0 5px}
+.cover-copy>*{position:relative;z-index:3}
+.cover-copy a{pointer-events:auto}.location{display:flex;align-items:center;gap:12px;color:#d6b99c;font-weight:550;letter-spacing:.22em}
+.location:before{content:"";width:26px;height:1px;background:var(--signal)}
+.cover-copy h1{z-index:1;font-family:var(--display);font-weight:400;font-size:clamp(58px,calc(var(--measure) / var(--n,3)),13.2vw);letter-spacing:-.025em;line-height:.98;margin:.3em 0 0 -.07em;white-space:nowrap;color:#f6f1e6;font-feature-settings:"palt";text-rendering:geometricPrecision}
+.cover-copy[data-long] h1{white-space:normal;max-width:var(--measure);line-height:1.08;word-break:break-all}
+.roman{font:600 clamp(13px,calc(var(--measure) / var(--n,3) * .15),30px)/1 var(--cond);text-transform:uppercase;color:#cfc8b6;margin:.95em 0 0;white-space:nowrap}
+.place-facts{display:flex;gap:clamp(18px,2.1vw,40px);margin:clamp(20px,3.1svh,38px) 0 0;padding-top:12px;border-top:1px solid #f1eadb2e;width:fit-content;min-width:min(100%,330px)}
+.place-facts:empty{display:none}
+.place-facts div{display:grid;gap:4px}
+.place-facts dt{font-size:11px;letter-spacing:.12em;color:#a6a89c}
+.place-facts dd{margin:0;font:600 clamp(24px,1.9vw,36px)/1 var(--cond);letter-spacing:.01em;color:#f2ede1;font-variant-numeric:tabular-nums}
+.place-facts small{font:500 11px/1 var(--cond);margin-left:3px;color:#b7b4a6;letter-spacing:.04em}
+.cover-note{max-width:31em;margin:clamp(14px,2.2svh,26px) 0 0;color:#b9b9ae;font-size:clamp(12px,.88vw,16px);line-height:1.8;letter-spacing:.025em}
+.enter-island{display:inline-flex;align-items:center;gap:25px;margin-top:clamp(21px,3.7svh,45px);min-height:44px;padding:8px 9px 8px 18px;background:#efe8d8;color:#222520;border-radius:2px;font-weight:650;font-size:14px;letter-spacing:.03em;transition:background .2s,transform .2s}
+.enter-island i{display:grid;place-items:center;width:28px;height:28px;background:#242823;color:#f2e9d7;border-radius:50%;font:18px/1 Arial,sans-serif}
+.enter-island:hover{background:#f9d8b8;transform:translateY(-2px)}
+.specimen{position:relative;z-index:2;min-width:0;isolation:isolate;height:100%;width:105%;margin-left:-3%}
+.specimen canvas,.fleet-labels{position:absolute;inset:0;width:100%;height:100%}
+.specimen canvas{z-index:1;touch-action:pan-y;cursor:grab}.specimen canvas:active{cursor:grabbing}
+.print-contours,.buddy{display:none}
+.plate-art{position:absolute;left:-1%;top:4%;width:103%;height:89%;z-index:2;display:block;padding:0;cursor:zoom-in;touch-action:pan-y;transform:translateZ(0);transition:transform .6s cubic-bezier(.2,.65,.2,1),opacity .35s}
+.plate-art img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;user-select:none;filter:drop-shadow(0 26px 21px #05070594)}
+@media(min-width:1200px){.plate-art img{transform:scale(1.10)}}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){.plate-art img{translate:var(--art-x,0px) var(--art-y,0px);transition:translate .28s ease-out}}
+@media (hover:hover){.plate-art:hover{transform:translateY(-3px) scale(1.012)}}
+.plate-art.depart{opacity:0;pointer-events:none}
+.specimen.departing .plate-art:not(.depart){opacity:1;pointer-events:none;transform:scale(1.075) translateY(.4%);transition:transform .76s cubic-bezier(.22,.60,.26,1)}
+.fleet-nav,.fleet-tools,.fleet-hint,.spin-island,.plate-scale{position:absolute;z-index:3;display:flex;align-items:center}
+.fleet-nav{right:1%;top:18px;gap:17px}
+.fleet-nav button,.spin-island{min-height:38px;padding:2px 0;font-size:11px;letter-spacing:.08em;color:var(--muted)}
+.fleet-nav button{position:relative}.fleet-nav [aria-pressed=true]{color:var(--ink)}
+.fleet-nav [aria-pressed=true]:after{content:"";position:absolute;left:0;right:0;bottom:5px;height:1px;background:var(--signal)}
+.spin-island{gap:7px;bottom:8px;left:2%}.spin-island span{color:var(--signal);font:20px/1 Georgia,serif}.spin-island b{font-weight:500}
+.plate-scale{bottom:19px;right:1%;font-size:10px;color:#a3a79d;letter-spacing:.04em;line-height:1.4}
+.fleet-labels{z-index:2;pointer-events:none;overflow:hidden}
+.fleet-label,.fleet-area{position:absolute;left:0;top:0;pointer-events:auto;white-space:nowrap;font-size:11px;color:#e4e5d9;text-shadow:0 1px 3px #0f1711,0 0 5px #152218;line-height:1.35;padding:2px 4px}
+.fleet-label.chosen{color:#ffd3a8;border-bottom:1px solid var(--signal)}.fleet-label:hover,.fleet-area:hover{color:#ffd3a8}
+.fleet-area{font-size:10px;background:#141b15ba;border-left:2px solid #899b83;padding:2px 6px}
+.fleet-view .island-spread :is(.plate-art,.spin-island,.plate-scale){display:none}.fleet-view #islandsCanvas{touch-action:none}
+.fleet-tools{right:1%;bottom:9px;background:#191d19;outline:1px solid var(--line)}.fleet-tools button{width:36px;height:34px;font:20px/1 Georgia,serif}.fleet-tools button+button{border-left:1px solid var(--line)}
+.fleet-tools #fleetMotion{font:13px/1 Arial,sans-serif}.fleet-hint{bottom:17px;left:2%;font-size:10px;color:var(--muted)}
+.shelf{position:relative;padding-top:19px;padding-bottom:25px}.shelf:before{top:0;bottom:auto}
+.shelf-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.shelf h2{display:flex;align-items:baseline;gap:14px;margin:0;font-size:17px;font-weight:600;letter-spacing:.025em}.shelf h2 b{font:inherit}
+.shelf h2 span{font:italic 17px/1.15 Baskerville,Georgia,serif;color:#91968b}
+.browse{display:flex;align-items:center;gap:8px}.browse>span{color:var(--muted);font:10px/1 ui-monospace,monospace;letter-spacing:.05em;margin-right:9px}.browse button{width:32px;height:30px;font:20px/1 Georgia,serif}
+.places-rail,.regions-rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(112px,1fr);gap:clamp(10px,1.8vw,35px);max-width:100%;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
+.places-rail::-webkit-scrollbar,.regions-rail::-webkit-scrollbar{display:none}
+.place-ticket,.region-chip{position:relative;border-top:1px solid var(--line);min-width:0;text-align:left;scroll-snap-align:start}
+.place-ticket{display:grid;align-content:center;gap:3px;height:65px;padding:7px 0}.place-ticket b,.region-chip b{font-weight:560;font-size:clamp(15px,1.05vw,20px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.place-ticket em,.region-chip span{color:#989d92;font:10px/1.6 ui-monospace,"PingFang SC",sans-serif;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.place-ticket[aria-current=true]:before,.region-chip[aria-pressed=true]:before{content:"";position:absolute;top:-1px;left:0;width:42px;height:2px;background:var(--signal)}
+.place-ticket[aria-current=true] b,.region-chip[aria-pressed=true] b{color:#eeb791}
+.region-chip{min-height:56px;display:flex;gap:8px;align-items:center;justify-content:space-between;padding:5px 1px 5px 0}
+.region-chip b{font-size:15px}
+
+dialog{padding:0;width:min(680px,calc(100vw - 32px));max-height:min(85svh,830px);border:1px solid #63675b;background:#252924;color:var(--ink);box-shadow:0 30px 90px #080a08a6}
+dialog::backdrop{background:#121510ae;backdrop-filter:blur(5px)}
+.sheet{padding:24px 28px}.sheet header{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:18px}
+.sheet header small,.match-count{font-size:11px;letter-spacing:.09em;color:var(--muted)}.sheet h2{font:600 clamp(27px,3vw,46px)/1.2 var(--serif);margin:4px 0}
+.sheet header button{width:42px;height:42px;font-size:28px}
+.find{display:flex;gap:8px;margin-top:16px}.find input,.find select{padding:10px 12px;background:#1b201b;color:var(--ink);border:1px solid #626a5d;border-radius:0;font-size:14px}.find input{min-width:0;flex:1}.find select{max-width:39%}
+.match-count{margin:12px 0 6px}.index-results{max-height:min(54svh,480px);overflow:auto;overscroll-behavior:contain}
+.index-row{width:100%;min-height:46px;padding:10px 2px;border-top:1px solid var(--line);text-align:left;display:flex;align-items:center;justify-content:space-between;gap:12px}.index-row b{font-size:15px}.index-row span,.detail-body>p{font-size:12px;color:var(--muted);line-height:1.6}
+#placeDialog{width:min(1100px,calc(100vw - 46px));max-height:90svh}.regional-spread{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(235px,1fr);gap:24px;margin-top:16px}
+.regional-topo,.detail-body{min-width:0}.regional-topo{position:relative;min-height:320px;background:#333a32;overflow:hidden}#regionStage{height:100%;min-height:320px;position:relative}
+#regionStage .specimen{position:absolute;inset:0;height:100%;width:100%;margin:0}#regionStage canvas{touch-action:none}#regionStage :is(.plate-art,.spin-island,.plate-scale,.fleet-nav,.fleet-hint,.fleet-tools){display:none}
+.region-tools{pointer-events:none;bottom:9px;left:13px;right:12px;justify-content:space-between;gap:9px;font-size:10px;background:#252924c9}.region-tools div{pointer-events:auto;display:flex;gap:3px}
+.region-tools button{width:36px;height:34px;border:1px solid var(--line);font:20px Georgia,serif}
+.detail-body>p{margin:0 0 14px}.detail-body h3{font-size:15px}.detail-body #detailsStats{display:flex;gap:18px;flex-wrap:wrap;padding:12px 0;border-block:1px solid var(--line)}
+#detailsStats strong{display:block;font:24px Georgia,"PingFang SC",sans-serif}#detailsStats small,.region-credit,#detailTrails i{font-size:10px;color:var(--muted)}
+#detailTrails{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 14px;max-height:27svh;overflow:auto;font-size:13px}#detailTrails span{padding:6px 0;border-bottom:1px solid var(--line)}#detailTrails i{float:right;font-style:normal}
+.detail-turn{margin:13px 0 0;color:var(--signal);border-bottom:1px solid currentColor;padding:4px 0}
+.region-credit{display:block;margin-top:13px}.region-credit:hover,.plate-scale a:hover{text-decoration:underline}.no-model .regional-topo{display:none}.no-model .regional-spread{display:block}
+#arrivalFade{position:fixed;z-index:20;inset:0;pointer-events:none;background:#191b19;opacity:0;transition:opacity .26s ease-out}
+.entering #arrivalFade{opacity:1}
+
+@media(max-width:1150px) and (min-width:761px){
+  .island-spread{grid-template-columns:30% minmax(0,1fr);height:clamp(474px,67svh,690px)}
+  .cover-copy{--measure:33vw}
+  .cover-note{width:32vw;max-width:32vw}.places-rail{grid-auto-columns:minmax(117px,1fr)}
+}
+@media(max-width:760px){
+  :root{--side:clamp(19px,5.4vw,35px)}
+  .atlas-head{height:58px;gap:10px}.wordmark{gap:6px}.wordmark svg{width:30px;height:24px}.wordmark b{font-size:20px}.wordmark span{font-size:9px;margin-left:3px}.edition{display:none}.index-link{font-size:10px;gap:7px}
+  .island-spread{grid-template-columns:1fr;height:auto;min-height:0;padding-top:21px}
+  .cover-copy{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:10px;padding:0;z-index:2}
+  .location{grid-column:1/-1;font-size:10px;gap:7px}.location:before{width:20px}
+  .cover-copy{--measure:62vw}.cover-copy h1{font-size:clamp(34px,calc(var(--measure) / var(--n,3)),26vw);margin:.16em 0 0 -.06em;grid-column:1}
+  .roman{grid-column:1;margin-top:.7em}.place-facts{grid-column:1/-1;margin-top:12px;padding-top:9px;gap:18px}.place-facts dd{font-size:22px}
+  .cover-note{grid-column:1/-1;font-size:12px;margin:12px 0 0;line-height:1.5}
+  .enter-island{grid-column:2;grid-row:2 / span 2;gap:9px;font-size:12px;min-height:38px;margin:0;padding:5px 6px 5px 11px}.enter-island i{width:23px;height:23px;font-size:15px}
+  .specimen{height:clamp(260px,39svh,425px);width:calc(100% + var(--side) * 2);margin:4px calc(-1 * var(--side)) 0}
+  .plate-art{top:5%;left:0;width:100%;height:86%}.plate-art img{filter:drop-shadow(0 15px 11px #0407049e)}
+  .fleet-nav{right:var(--side);top:0;gap:13px}.fleet-nav button{font-size:10px;min-height:29px}.fleet-nav [aria-pressed=true]:after{bottom:2px}
+  .spin-island,.fleet-hint{left:var(--side);bottom:1px}.spin-island{height:30px;min-height:30px;font-size:10px}.plate-scale{right:var(--side);bottom:9px;font-size:9px}
+  .fleet-tools{right:var(--side);bottom:0}.fleet-hint{bottom:10px}
+  .shelf{margin-top:10px;padding-top:11px;padding-bottom:16px}.shelf-head{margin-bottom:7px}.shelf h2{gap:8px;font-size:15px}.shelf h2 span{font-size:13px}
+  .browse{gap:2px}.browse button{width:26px;height:28px}.browse>span{margin-right:4px;font-size:9px}
+  .places-rail,.regions-rail{grid-auto-columns:minmax(91px,30%);gap:12px}.place-ticket{height:53px}.place-ticket b{font-size:14px}.place-ticket em{font-size:9px}
+  .sheet{padding:16px}.regional-spread{display:block}.regional-topo,#regionStage{min-height:0;height:clamp(220px,33svh,340px)}
+  .detail-body{padding-top:14px}.detail-body #detailTrails{max-height:22svh}.region-tools{left:8px;right:8px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.001s!important;animation-duration:.001s!important}}
+/* The national index is an inventory. Each printed point is one archive record,
+   four records per row in a province, so the skyline shows relative coverage. */
+.national-band{
+  max-width:2200px;margin:0 auto;padding:14px var(--side) 15px;
+  display:grid;grid-template-columns:clamp(190px,20vw,310px) minmax(0,1fr);align-items:end;gap:clamp(24px,4vw,82px);
+  position:relative
+}
+.national-band::before{content:"";position:absolute;top:0;left:var(--side);right:var(--side);height:1px;background:var(--line)}
+.census-all{display:grid;justify-items:start;gap:1px;width:fit-content;padding:0;text-align:left}
+.census-eyebrow,.census-caption,.census-label{font-size:11px;line-height:1.35;color:#c7c8ba;letter-spacing:.085em}
+.census-eyebrow{display:flex;gap:12px;align-items:center}
+.census-eyebrow i{font:14px/1 Georgia,serif;color:var(--signal)}
+.census-total{display:flex;align-items:baseline;gap:9px}
+.census-total strong{font:500 clamp(49px,4.6vw,83px)/.98 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.082em;color:#f4efe2;font-variant-numeric:tabular-nums}
+.census-total>span{font-size:12px;color:#dbd7c8;letter-spacing:.08em}
+.census-all:hover .census-total strong{color:#efb596}
+.census-body{min-width:0}
+.census-caption{display:flex;align-items:center;justify-content:space-between;margin:0 0 5px;color:#a9aea3;font-size:10px}
+.census-regions{display:flex;align-items:end;gap:clamp(8px,1.5vw,25px);min-width:0}
+.census-region{position:relative;min-width:0;flex:var(--columns) 1 0;display:grid;gap:4px;align-content:end;justify-items:stretch;padding:0;text-align:left}
+.census-dots{display:block;width:100%;height:50px;overflow:visible;fill:#b3b7a9;transition:fill .2s}
+.census-dots .census-featured{fill:#ffa579}
+.census-region:is(:hover,:focus-visible) .census-dots{fill:#f7b292}
+.census-regions:has(.census-region:hover) .census-region:not(:hover) .census-dots{fill:#858e83}
+.census-label{padding-top:5px;border-top:1px solid #bac0ac3b;display:flex;align-items:baseline;gap:6px;white-space:nowrap}
+.census-label b{font-size:11px;font-weight:560}.census-label i{font:10px/1 ui-monospace,monospace;letter-spacing:-.045em;color:#a9ada0}
+#nationalBand:not([hidden])+.shelf{padding-top:10px}
+.index-areas{display:flex;flex-wrap:wrap;gap:3px 15px;margin-top:14px}
+.index-areas button{min-height:32px;border-bottom:1px solid transparent;padding:2px 1px;font-size:12px;color:var(--muted)}
+.index-areas [aria-pressed=true]{border-color:var(--signal);color:#ffe0c0}
+.index-areas+.find{margin-top:10px}.index-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:44px}
+.index-meta .match-count{margin:0}.index-featured{font:500 11px/1.5 "PingFang SC",sans-serif;color:#eeb48e;padding:8px 0}
+#indexDialog .index-results{max-height:min(47svh,440px)}
+@media(min-width:761px) and (max-height:850px){.island-spread{height:clamp(445px,64.5svh,570px)}}
+@media(max-width:760px){
+ .national-band{grid-template-columns:1fr;gap:10px;margin-top:10px;padding-block:11px 12px}
+ .census-all{display:flex;align-items:center;gap:11px}.census-eyebrow{font-size:10px;gap:3px}.census-total strong{font-size:35px}.census-total>span{font-size:10px}.census-total{gap:5px}
+ .census-caption{position:absolute;right:var(--side);top:17px;display:grid;justify-items:end;gap:1px;font-size:8px;letter-spacing:.035em}
+ .census-regions{gap:6px}.census-region{flex:calc(var(--columns) + 3) 1 0;gap:1px}.census-dots{height:33px}
+ .census-label{display:grid;gap:2px;padding-top:3px}.census-label b{font-size:10px;line-height:1.2;letter-spacing:0}.census-label i{font-size:8px}
+ #nationalBand:not([hidden])+.shelf{margin-top:0;padding-top:9px}
+ .index-areas{gap:1px 10px}.index-areas button{min-height:33px;font-size:11px}
+ .index-featured{font-size:10px}.index-meta .match-count{font-size:10px}
+}
+
+#indexDialog{width:min(1090px,calc(100vw - 40px));background:linear-gradient(112deg,#272b26,#1e231f 90%);border-color:#656b60}
+.index-layout{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:clamp(24px,3vw,55px)}
+.index-figure{align-self:center;min-width:0;display:grid;justify-items:center;margin:0;padding:8px 0 15px}
+.dial-stage{width:100%;max-width:455px;position:relative}
+#indexDial{display:block;width:100%;overflow:visible;user-select:none;isolation:isolate}
+.dial-rim,.dial-divide{fill:none;stroke:#c2cbbc;stroke-opacity:.22;stroke-width:.62}
+.dial-region{font:600 8px "PingFang SC",sans-serif;letter-spacing:.06em;fill:#d0d2c5;cursor:pointer}
+.dial-region:hover{fill:var(--signal)}
+.dial-star{fill:#d3d5c6;stroke:transparent;stroke-width:3.8;cursor:pointer;transition:fill .22s,opacity .22s}
+.dial-star.flagship{fill:#ffa175}.is-filtered .dial-star:not(.unmatched){fill:#eda77f}
+.dial-star.unmatched{opacity:.12;pointer-events:none}
+.dial-star:not(.unmatched):hover{fill:#ffc193;stroke:#ed9b6666}
+.dial-key{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;gap:5px}
+.dial-key strong{font:450 clamp(44px,5vw,74px)/.97 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.08em;font-variant-numeric:tabular-nums;color:#f7f0e0}
+.dial-key span,.index-figure figcaption{font-size:11px;letter-spacing:.10em;color:#c1c6b8}
+.index-figure figcaption{height:22px;font-size:11px;letter-spacing:.045em;color:#afbdaf;text-align:center}
+.index-directory{min-width:0}.index-layout .index-areas{gap:0 12px}
+@media(min-width:761px){#indexDialog .index-results{height:min(43svh,440px);max-height:none}}
+@media(max-width:760px){
+ #indexDialog{width:calc(100vw - 22px);max-height:92svh}
+ .index-layout{display:flex;flex-direction:column;gap:0}.index-layout .index-areas{margin-top:2px}
+ .index-figure{justify-self:center;margin:0;width:100%;padding:3px 0 0}
+ .dial-stage{width:min(53vw,22svh,200px)}.dial-key strong{font-size:31px}.dial-key span{font-size:8px}
+ .index-figure figcaption{height:15px;font-size:9px}.index-layout .index-results{max-height:30svh!important}
+}
+@media(max-width:760px) and (max-height:680px){.dial-stage{width:112px}.index-figure figcaption{display:none}}
+@media(prefers-reduced-motion:no-preference){.national-band:not([hidden]) .census-dots{animation:census-show .9s cubic-bezier(.22,.65,.24,1) both}.census-region:nth-child(2n) .census-dots{animation-delay:.08s}@keyframes census-show{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}}
+
+
+@media(prefers-reduced-motion:no-preference){
+ #indexDialog[open] .dial-sector{animation:light-district .44s ease-out both;animation-delay:var(--sector-delay)}
+ @keyframes light-district{from{opacity:.12}45%{opacity:.7}to{opacity:1}}
+}
+
+/* ======================================================================
+   整站统一 · 全国（夜）
+   One button grammar, one numeral face, one signal colour. Square corners,
+   hairlines, condensed figures with small muted units.
+   ====================================================================== */
+:root{--signal:#ee6a3a;--snow:#f4efe4;--night:#141614;--hair:#f1eadb2b}
+body{background:radial-gradient(ellipse at 70% 36%,#2b2e2a 0,#1d201d 34%,#151715 68%,#121412 100%)}
+button:focus-visible,a:focus-visible,canvas:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--snow);outline-offset:3px}
+.wordmark svg{color:var(--signal)}
+.index-link span{font:600 13px/1 var(--cond);color:var(--signal);letter-spacing:.02em}
+.location{color:#d9c6ad}.location:before{background:var(--signal)}
+
+/* Primary button: a snow slab with a signal arrow tile. */
+.enter-island{gap:0;padding:0 0 0 20px;min-height:50px;border-radius:0;background:var(--snow);color:#141614;font-weight:600;font-size:14px;letter-spacing:.12em}
+.enter-island i{width:50px;height:50px;border-radius:0;background:var(--signal);color:#fff;margin-left:26px;font-size:20px;transition:width .2s}
+.enter-island:hover{background:#fff;transform:none}.enter-island:hover i{width:62px}
+
+/* Census band: the 457 is the loudest number on the page after the name. */
+.census-total strong{font:600 clamp(54px,4.9vw,92px)/.9 var(--cond);letter-spacing:-.01em}
+.census-total>span{font-size:12px;letter-spacing:.14em;color:#cfcabb}
+.census-eyebrow{letter-spacing:.14em}.census-eyebrow i{color:var(--signal)}
+.census-label b{font-size:12px}.census-label i{font:600 12px/1 var(--cond);letter-spacing:.02em;color:#c4c2b6}
+.census-dots .census-featured{fill:var(--signal)}
+.census-region:is(:hover,:focus-visible) .census-dots{fill:#f6b391}
+
+/* Shelf: destination tickets read like a start list. */
+.shelf h2 b{font-weight:600}.shelf h2 span{font:600 12px/1 var(--cond);letter-spacing:.2em;text-transform:uppercase;color:#8f948a}
+.browse>span{font:600 13px/1 var(--cond);letter-spacing:.06em;color:#b1b2a7}
+.place-ticket b,.region-chip b{font-weight:600;letter-spacing:-.01em}
+.place-ticket em{font:500 11px/1.5 "PingFang SC",sans-serif;letter-spacing:.06em}
+.region-chip span{font:600 13px/1 var(--cond);letter-spacing:.02em}
+.place-ticket[aria-current=true]:before,.region-chip[aria-pressed=true]:before{height:3px;background:var(--signal)}
+.place-ticket[aria-current=true] b,.region-chip[aria-pressed=true] b{color:var(--snow)}
+.place-ticket:hover b,.region-chip:hover b{color:#fff}
+.spin-island span,.fleet-nav [aria-pressed=true]:after{color:var(--signal);background:var(--signal)}
+.spin-island span{background:none}
+.fleet-nav button,.spin-island{font-size:12px;letter-spacing:.1em}
+
+/* Archipelago labels: small square chips; the chosen island gets the signal bar. */
+.fleet-label{font-size:12px;font-weight:600;color:#f1ece0;text-shadow:0 1px 6px #080a08;padding:3px 6px}
+.fleet-label.chosen{color:#141614;background:var(--snow);text-shadow:none;border:0;border-left:3px solid var(--signal)}
+.fleet-area{font:600 11px/1.2 "PingFang SC",sans-serif;letter-spacing:.12em;background:#141614d9;border-left:2px solid var(--signal);padding:3px 7px}
+.fleet-tools{background:#161816;outline-color:var(--hair)}
+
+/* Dialog sheets: graphite, square, hairline. */
+dialog{border:1px solid #4a4e46;background:#191b19;border-radius:0}
+dialog::backdrop{background:#0d0f0dc4;backdrop-filter:blur(6px)}
+.sheet header{border-bottom:1px solid var(--hair)}
+.sheet h2{font:600 clamp(28px,2.7vw,44px)/1.15 var(--display);letter-spacing:-.03em}
+.sheet header small{letter-spacing:.14em}
+.sheet header button{width:44px;height:44px;border:1px solid #f1eadb40;font:300 24px/1 Arial,sans-serif}
+.sheet header button:hover{border-color:var(--snow);color:var(--snow)}
+#indexDialog{background:#171917;border-color:#4a4e46}
+@media(prefers-reduced-motion:no-preference){dialog[open] .sheet{animation:sheet-in .32s cubic-bezier(.2,.7,.25,1) both}@keyframes sheet-in{from{opacity:0;translate:0 10px}to{opacity:1;translate:0 0}}}
+
+/* Dial. Names are legible, counts in race figures; the active region lights,
+   the rest step back; a ring names what is under the pointer; a signal ring marks
+   the destination already on the cover. */
+.dial-rim,.dial-divide{stroke:#efe8d8;stroke-opacity:.18}
+.dial-region{font:600 9.6px "PingFang SC",sans-serif;letter-spacing:.08em;fill:#d8d4c6;transition:fill .2s,opacity .2s}
+.dial-region .dial-count{font:600 9px "Avenir Next Condensed","Bahnschrift SemiCondensed",sans-serif;fill:#a3a397}
+.dial-region:hover,.dial-region.is-area,.dial-region.is-area .dial-count{fill:var(--signal)}
+.has-area .dial-region:not(.is-area){opacity:.45}
+.dial-star{fill:#d9d6c8}.dial-star.flagship{fill:var(--signal)}
+.is-filtered .dial-star:not(.unmatched){fill:#f4b48f}
+.has-area .dial-sector:not(.is-area) .dial-star{opacity:.16}
+.dial-star:not(.unmatched):hover{fill:#fff;stroke:#ffffff33}
+.dial-ring{fill:none;stroke:#fff;stroke-width:1.1;opacity:0;pointer-events:none;transition:opacity .15s,cx .12s,cy .12s}
+#indexDial.is-hovering .dial-ring{opacity:1}
+.dial-here{fill:none;stroke:var(--signal);stroke-width:1.3;stroke-dasharray:2 1.6;pointer-events:none}
+.dial-key strong{font:600 clamp(48px,5.2vw,80px)/.9 var(--cond);letter-spacing:-.01em}
+.dial-key span{letter-spacing:.16em}
+.index-figure figcaption{font-size:12px;color:#d0cdbf;letter-spacing:.06em;min-height:22px;height:auto}
+.index-areas button{font-size:13px;color:#b6b6aa}.index-areas [aria-pressed=true]{color:var(--snow);border-bottom:2px solid var(--signal)}
+.find input,.find select{background:#111311;border-color:#4d5249;font-size:14px;min-height:44px}
+.find input:focus,.find select:focus{border-color:var(--snow);outline:none}
+.match-count{font:600 12px/1 "PingFang SC",sans-serif;letter-spacing:.08em;color:#c9c6b8}
+.index-featured{color:var(--signal);font-size:12px}
+.index-row{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:baseline}
+.index-row b{font-weight:500}.index-row em{font:600 11px/1 var(--cond);font-style:normal;letter-spacing:.06em;color:#a9a99c;border:1px solid #f1eadb30;padding:3px 6px}
+.index-row[data-prime] b{color:var(--snow);font-weight:600}.index-row[data-prime] em{color:#141614;background:var(--signal);border-color:var(--signal)}
+.index-row:hover{background:#f1eadb0d}.index-row:hover b{color:#fff}
+.index-empty{padding:28px 4px;border-top:1px solid var(--hair);display:grid;gap:8px;justify-items:start}
+.index-empty strong{font-size:18px;font-weight:600}.index-empty p{margin:0;font-size:13px;color:#aeaea2;line-height:1.7}
+.index-empty button{margin-top:6px;min-height:44px;padding:0 16px;border:1px solid var(--snow);font-size:13px;letter-spacing:.06em}
+.index-empty button:hover{background:var(--snow);color:#141614}
+
+/* Place detail: the terrain sits on a daylight snow plate, a preview of the next distance. */
+#placeDialog{background:#171917}
+.regional-topo{background:radial-gradient(ellipse at 58% 42%,#f6f7f4 0,#e3e8e9 46%,#c7d1d6 100%)}
+.region-tools{background:#f6f7f4e6;color:#2b3438;font-size:11px;letter-spacing:.06em}
+.region-tools button{border-color:#0f191e40;color:#0f191e;border-radius:0}
+.region-tools a,.plate-scale a{color:inherit}
+.detail-body>p{font-size:12px;letter-spacing:.06em;color:#c9c6b8}
+.detail-body #detailsStats{gap:28px;border-block-color:var(--hair);padding:16px 0}
+#detailsStats strong{font:600 34px/1 var(--cond);letter-spacing:0}
+#detailsStats small{font-size:11px;letter-spacing:.1em;color:#a9a99c;margin-top:5px;display:block}
+.detail-body h3{font-size:13px;font-weight:600;letter-spacing:.12em;color:#d6d2c4;margin:18px 0 6px}
+#detailTrails span{border-bottom-color:var(--hair);font-size:13px}
+#detailTrails i{font:600 11px/1.4 "PingFang SC",sans-serif;color:#a9a99c}
+.detail-turn{color:var(--snow);border:1px solid #f1eadb55;padding:10px 14px;min-height:44px;font-size:13px;letter-spacing:.06em}
+.detail-turn:hover{background:var(--snow);color:#141614}
+@media(max-width:760px){
+ .enter-island{min-height:42px;padding-left:12px;font-size:12px;letter-spacing:.08em}.enter-island i{width:42px;height:42px;margin-left:12px}
+ .census-total strong{font-size:38px}
+ .dial-region{font-size:11px}
+ .index-row{grid-template-columns:1fr auto}.index-row span{display:none}
+}
+#detailsStats strong em{font:500 13px/1 var(--cond);font-style:normal;color:#a9a99c;margin-left:3px;letter-spacing:.04em}
+@media(max-width:760px){.shelf h2 span{display:none}.shelf h2 b,.browse>span{white-space:nowrap}}
+
+/* ======================================================================
+   动效层 · 全国
+   ====================================================================== */
+.snowfx{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,.atlas-head{position:relative;z-index:1}
+/* The island is an object in the hand: perspective tilt, shadow swings away from the light. */
+.plate-art{perspective:1400px}
+.plate-art img{transform:rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1),filter .5s,translate .28s ease-out;filter:drop-shadow(var(--shade-x,0px) var(--shade-y,30px) 28px #04060494)}
+@media(min-width:1200px){.plate-art img{transform:rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)) scale(1.10)}}
+@media (hover:hover){.plate-art:hover{transform:translateY(-6px)}}
+/* Name letters, roman flicker and race figures. */
+.cover-copy h1.fx-split{display:block}
+.roman{font-variant-numeric:tabular-nums}
+.place-facts dd .odo,.census-total strong.odo,.dial-key strong.odo{line-height:.95}
+/* The dive into the island. */
+@media(prefers-reduced-motion:no-preference){
+  .diving .plate-art img{transform:rotateX(18deg) scale(3.6) translateY(4%)!important;filter:blur(3px) drop-shadow(0 30px 28px #0000)!important;transition:transform .74s cubic-bezier(.7,0,.3,1),filter .74s ease-in!important}
+  .diving .cover-copy h1 .ch{animation:fx-fly .6s cubic-bezier(.6,0,.8,.2) both!important}
+  .diving .cover-copy h1 .ch:nth-child(2){animation-delay:.05s!important}.diving .cover-copy h1 .ch:nth-child(3){animation-delay:.1s!important}
+  .diving :is(.roman,.place-facts,.cover-note,.enter-island,.location,.national-band,.shelf,.atlas-head){opacity:0;transform:translateY(-14px);transition:opacity .35s,transform .45s}
+  @keyframes fx-fly{to{opacity:0;transform:translateY(-1.1em) scale(1.25);filter:blur(12px)}}
+}
+#arrivalFade{background:#eef1ef;transition:opacity .22s ease-in}
+/* One take: burn out to the dusk of the selection page instead of snow white. */
+html.take #arrivalFade{background:radial-gradient(ellipse 80% 60% at 64% 62%,#7a3a20 0%,#2a1c26 45%,#070a16 100%);transition:opacity .34s ease-in}
+/* Dial: stars fly home on open; a ripple marks the pick. */
+.dial-star{transform-box:fill-box;transform-origin:center}
+@media(prefers-reduced-motion:no-preference){
+  #indexDial.assemble .dial-star{animation:star-home 1s cubic-bezier(.16,.84,.24,1) both;animation-delay:var(--sd,0ms)}
+  @keyframes star-home{from{opacity:0;transform:translate(var(--fx),var(--fy)) scale(.3)}to{transform:none}}
+  .dial-star{transition:r .18s ease-out,fill .22s,opacity .22s}
+}
+.dial-wave{fill:none;stroke:var(--signal);stroke-width:1.6;pointer-events:none;animation:dial-wave .42s ease-out forwards}
+@keyframes dial-wave{to{r:60;opacity:0;stroke-width:.3}}
+
+/* Extra layers on the cover island (hook light sweep, snow scratch). They copy the img's tilt,
+   parallax and scale so they stay glued to the picture. */
+.plate-art .art-layer{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;object-fit:contain;
+  transform:rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1),translate .28s ease-out;
+  -webkit-mask:var(--art-mask) center/contain no-repeat;mask:var(--art-mask) center/contain no-repeat}
+@media(min-width:1200px){.plate-art .art-layer{transform:rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)) scale(1.10)}}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){.plate-art .art-layer{translate:var(--art-x,0px) var(--art-y,0px)}}
+.plate-art img.hook-dark{-webkit-mask:none;mask:none;filter:brightness(.3) saturate(.2) contrast(1.15) hue-rotate(185deg) drop-shadow(0 26px 21px #05070594);transition:none}
+/* The real picture is revealed left to right behind a soft edge; a warm glint rides that edge. */
+.plate-art.hooking img:not(.art-layer):not(.hook-dark){-webkit-mask:linear-gradient(100deg,#000 0 42%,transparent 58%) 100% 0/260% 100% no-repeat;mask:linear-gradient(100deg,#000 0 42%,transparent 58%) 100% 0/260% 100% no-repeat;animation:hook-reveal 1.7s .45s cubic-bezier(.55,0,.25,1) both}
+.plate-art .hook-glint{background:linear-gradient(100deg,transparent 0 45%,rgba(255,226,180,.55) 49%,rgba(255,250,236,.95) 50%,rgba(255,226,180,.5) 51.5%,transparent 56%) 100% 0/260% 100% no-repeat;mix-blend-mode:plus-lighter;animation:hook-glint 1.7s .45s cubic-bezier(.55,0,.25,1) both}
+@keyframes hook-reveal{from{-webkit-mask-position:100% 0;mask-position:100% 0}to{-webkit-mask-position:0 0;mask-position:0 0}}
+@keyframes hook-glint{0%{background-position:100% 0;opacity:1}88%{opacity:1}to{background-position:0 0;opacity:0}}
+.cover-copy.hook-wait>*{opacity:0}
+.cover-copy.hook-in>*{animation:hook-copy .9s cubic-bezier(.2,.8,.2,1) both}
+.cover-copy.hook-in>:nth-child(2){animation-delay:.08s}.cover-copy.hook-in>:nth-child(3){animation-delay:.16s}.cover-copy.hook-in>:nth-child(4){animation-delay:.24s}.cover-copy.hook-in>:nth-child(n+5){animation-delay:.32s}
+@keyframes hook-copy{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+/* Snow scratch: the pointer carves a fading groove into the island. */
+.plate-art canvas.scratch{mix-blend-mode:normal}
+@media (prefers-reduced-motion:reduce){.plate-art .hook-glint,.plate-art img.hook-dark{display:none}.plate-art.hooking img{animation:none;-webkit-mask:none;mask:none}}
+/* Dial spin */
+#indexDial{touch-action:pan-y;cursor:grab}#indexDial.is-spinning{cursor:grabbing}
+#indexDial.is-spinning .dial-ring{opacity:0}

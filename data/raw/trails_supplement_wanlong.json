@@ -1,0 +1,18 @@
+{
+  "trails": [
+    {
+      "id": "wanlong--xianglong",
+      "resort_id": "wanlong",
+      "name": "翔龙道",
+      "length_m": 900,
+      "avg_slope_pct": 19,
+      "max_slope_pct": 26,
+      "difficulty_note": "【2026-11核对】官方2026-27雪道表（崇礼滑雪接待中心id=170）：翔龙道900米/平均19°/最大26°，高级道。OSM way/639930438 名\"9 祥龙道\"为同音错字（祥→翔），实测743米为部分路段。",
+      "sources": [
+        "https://www.chonglihuaxue.cn/info.asp?id=170",
+        "https://www.openstreetmap.org/way/639930438"
+      ]
+    }
+  ],
+  "lifts": []
+}

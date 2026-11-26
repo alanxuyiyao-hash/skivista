@@ -1,0 +1,3043 @@
+{
+  "duplicates_merged": [
+    {
+      "id": "jinxiangshan",
+      "names": [
+        null,
+        "济南金象山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "wohushan",
+      "names": [
+        null,
+        "济南卧虎山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "jiudingta",
+      "names": [
+        null,
+        "九顶塔滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "panlongshan-jinan",
+      "names": [
+        null,
+        "蟠龙山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "jinshan-qingdao",
+      "names": [
+        null,
+        "青岛金山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "zangmashan",
+      "names": [
+        null,
+        "青岛融创藏马山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "laoshan-beizhai",
+      "names": [
+        null,
+        "崂山北宅滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "linshan-haiyang",
+      "names": [
+        null,
+        "海阳市林山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "nanshan-longkou",
+      "names": [
+        null,
+        "山东南山国际滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "nanli-bijie",
+      "names": [
+        null,
+        "烟台南里必捷滑雪公园"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "bolang-yantai",
+      "names": [
+        null,
+        "烟台勃朗滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "luoshan-bijie",
+      "names": [
+        null,
+        "招远罗山必捷滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "tashan-yantai",
+      "names": [
+        null,
+        "烟台塔山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "tuoshan",
+      "names": [
+        null,
+        "青州驼山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "wulianshan",
+      "names": [
+        null,
+        "五莲山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "xueye",
+      "names": [
+        null,
+        "莱芜雪野滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "lianqingshan",
+      "names": [
+        null,
+        "莲青山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "baoshan-zibo",
+      "names": [
+        null,
+        "淄博宝山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "shimenshan-qufu",
+      "names": [
+        null,
+        "曲阜石门山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "wenwangshan-bijie",
+      "names": [
+        null,
+        "平度文王山必捷滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "songding",
+      "names": [
+        null,
+        "中岳嵩顶滑雪度假区"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "songshan-dengfeng",
+      "names": [
+        null,
+        "嵩山滑雪滑草场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "taohuayu",
+      "names": [
+        null,
+        "郑州桃花峪滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "funiushan",
+      "names": [
+        null,
+        "洛阳伏牛山滑雪度假乐园"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "baiyunshan-songxian",
+      "names": [
+        null,
+        "洛阳白云山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "laojieling",
+      "names": [
+        null,
+        "南阳老界岭滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "qifengshan",
+      "names": [
+        null,
+        "七峰山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "yuanrenshan",
+      "names": [
+        null,
+        "猿人山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "yaoshan",
+      "names": [
+        null,
+        "尧山滑雪乐园"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "tianlongchi",
+      "names": [
+        null,
+        "鲁山天龙池滑雪世界"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "ganshan",
+      "names": [
+        null,
+        "三门峡甘山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "wangwushan",
+      "names": [
+        null,
+        "济源王屋山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "taihangshan-linzhou",
+      "names": [
+        null,
+        "林州太行山国际滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "wulongshan",
+      "names": [
+        null,
+        "新乡五龙山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "wanxianshan",
+      "names": [
+        null,
+        "新乡万仙山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "zhuyushan",
+      "names": [
+        null,
+        "茱萸山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "quanshan-xuzhou",
+      "names": [
+        null,
+        "徐州泉山森林公园滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "jiagushan",
+      "names": [
+        null,
+        "连云港夹谷山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "tashanhu",
+      "names": [
+        null,
+        "连云港塔山湖滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "yilushan-xiabo",
+      "names": [
+        null,
+        "连云港伊芦山霞波滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "bailongtan",
+      "names": [
+        null,
+        "连云港白龙潭滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "guyunhe",
+      "names": [
+        null,
+        "淮安古运河滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "tieshansi",
+      "names": [
+        null,
+        "盱眙铁山寺滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "diyishan-xuyi",
+      "names": [
+        null,
+        "盱眙第一山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "jinshahu",
+      "names": [
+        null,
+        "阜宁金沙湖滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "yuanboyuan-xuzhou",
+      "names": [
+        null,
+        "徐州园博园滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "dabieshan",
+      "names": [
+        null,
+        "安徽大别山滑雪乐园"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "tianzhushan",
+      "names": [
+        null,
+        "天柱山滑雪胜地"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "lianhuashan-jinzhai",
+      "names": [
+        null,
+        "金寨莲花山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "damingshan",
+      "names": [
+        null,
+        "大明山万松岭滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "shanglianggang",
+      "names": [
+        null,
+        "宁波商量岗滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "yunshang-caoyuan",
+      "names": [
+        null,
+        "安吉云上草原星空滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "shengxianli",
+      "names": [
+        null,
+        "桐庐生仙里国际滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "jiangnan-tianchi",
+      "names": [
+        null,
+        "安吉江南天池滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "guanyintang",
+      "names": [
+        null,
+        "安吉观音堂滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "zhedong-diyijian",
+      "names": [
+        null,
+        "宁海浙东第一尖滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "mingyueshan",
+      "names": [
+        null,
+        "明月山冰雪体验中心"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "jingan-international",
+      "names": [
+        null,
+        "靖安国际滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "lushan",
+      "names": [
+        null,
+        "庐山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "jinraoshan",
+      "names": [
+        null,
+        "建宁金铙山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "hubei-ningde",
+      "names": [
+        null,
+        "宁德虎贝滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "shennongjia-international",
+      "names": [
+        null,
+        "神农架国际滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "shennongjia-tianyan",
+      "names": [
+        null,
+        "神农架天燕滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "shennongjia-zhonghe",
+      "names": [
+        null,
+        "神农架中和国际滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "bailihuang",
+      "names": [
+        null,
+        "宜昌百里荒滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "wufeng-international",
+      "names": [
+        null,
+        "五峰国际滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "lvcongp",
+      "names": [
+        null,
+        "恩施绿葱坡滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "chunmuying",
+      "names": [
+        null,
+        "恩施椿木营滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "wudang-international",
+      "names": [
+        null,
+        "武当国际滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "meihuazhai",
+      "names": [
+        null,
+        "襄阳梅花寨云海滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "hengchong",
+      "names": [
+        null,
+        "襄阳横冲滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "taohuachong",
+      "names": [
+        null,
+        "英山桃花冲滑雪世界"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "honghuajian",
+      "names": [
+        null,
+        "罗田红花尖滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "nanwudang",
+      "names": [
+        null,
+        "大别山南武当滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "jiugongshan",
+      "names": [
+        null,
+        "咸宁九宫山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "daweishan",
+      "names": [
+        null,
+        "浏阳大围山滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "dongshanfeng",
+      "names": [
+        null,
+        "湖南东山峰云顶滑雪度假区"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "wugaishan",
+      "names": [
+        null,
+        "郴州五盖山野外滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "tianhu",
+      "names": [
+        null,
+        "桂林全州天湖滑雪场"
+      ],
+      "files": "resorts_east_south.json"
+    },
+    {
+      "id": "xiling-snowmountain",
+      "names": [
+        null,
+        "西岭雪山滑雪场"
+      ],
+      "files": "resorts_fixes.json"
+    },
+    {
+      "id": "yanan-guoji",
+      "names": [
+        null,
+        "延安国际滑雪场"
+      ],
+      "files": "resorts_fixes.json"
+    },
+    {
+      "id": "jinyanan",
+      "names": [
+        null,
+        "金延安滑雪场"
+      ],
+      "files": "resorts_fixes.json"
+    },
+    {
+      "id": "guangzhou-hotsnow",
+      "names": [
+        null,
+        "广州热雪奇迹"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "shenzhen-qianhai-huafa",
+      "names": [
+        null,
+        "深圳前海华发冰雪世界"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "shenzhen-alps",
+      "names": [
+        null,
+        "世界之窗阿尔卑斯冰雪世界"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "wuxi-hotsnow",
+      "names": [
+        null,
+        "无锡热雪奇迹"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "suzhou-hotsnow",
+      "names": [
+        null,
+        "苏州热雪奇迹"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "taicang-alps",
+      "names": [
+        null,
+        "太仓阿尔卑斯雪世界"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "chengdu-hotsnow",
+      "names": [
+        null,
+        "成都热雪奇迹"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "chongqing-hotsnow",
+      "names": [
+        null,
+        "重庆热雪奇迹"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "kunming-hotsnow",
+      "names": [
+        null,
+        "昆明热雪奇迹"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "shilin-bingxue",
+      "names": [
+        null,
+        "石林冰雪海洋世界"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "harbin-hotsnow",
+      "names": [
+        null,
+        "哈尔滨热雪奇迹"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "xian-hotsnow",
+      "names": [
+        null,
+        "西安热雪奇迹"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "wuhan-chengjian-hotsnow",
+      "names": [
+        null,
+        "武汉城建热雪奇迹"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "wuhan-ws-hotsnow",
+      "names": [
+        null,
+        "WS热雪奇迹"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "zhengding-hotsnow",
+      "names": [
+        null,
+        "正定热雪奇迹"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "shanghai-lplus-snow",
+      "names": [
+        null,
+        "上海耀雪冰雪世界"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "shanghai-songjiang-hotsnow",
+      "names": [
+        null,
+        "上海松江冰雪运动综合体（热雪奇迹）"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "shaoxing-qiaobo",
+      "names": [
+        null,
+        "绍兴乔波冰雪世界"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "hangzhou-hotsnow",
+      "names": [
+        null,
+        "杭州热雪奇迹（在建）"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "wencheng-tianebao",
+      "names": [
+        null,
+        "文成天鹅堡室内滑雪场"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "qingtian-leyuan",
+      "names": [
+        null,
+        "青田乐园室内滑雪场"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "taizhou-hotsnow",
+      "names": [
+        null,
+        "台州黄金海岸TOD冰雪运动中心（热雪奇迹）"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "changsha-xiangjiang",
+      "names": [
+        null,
+        "湘江欢乐城·欢乐雪域"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "changsha-sanzhixiong",
+      "names": [
+        null,
+        "三只熊冰雪王国"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "changchun-wanda",
+      "names": [
+        null,
+        "长春万达滑雪场"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "nanning-wanda-milun",
+      "names": [
+        null,
+        "南宁万达米伦滑雪场"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "wuzhou-xuelifang",
+      "names": [
+        null,
+        "启迪鸿星梧州雪立方冰雪世界"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "yulin-xueleyuan",
+      "names": [
+        null,
+        "大容山·雪乐源滑雪馆"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "fushun-guanxiang",
+      "names": [
+        null,
+        "辽宁冠翔冰雪大世界"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "funiushan",
+      "names": [
+        "洛阳伏牛山滑雪度假乐园",
+        "洛阳伏牛山滑雪度假乐园"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "hefei-hotsnow",
+      "names": [
+        null,
+        "合肥热雪奇迹（在建）"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "jinan-qibu-hotsnow",
+      "names": [
+        null,
+        "济南起步区室内滑雪场（热雪奇迹）"
+      ],
+      "files": "resorts_indoor.json"
+    },
+    {
+      "id": "lianhuashan-shunyi",
+      "names": [
+        null,
+        "北京莲花山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "shijinglong",
+      "names": [
+        null,
+        "万科石京龙滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "yunfoshan",
+      "names": [
+        null,
+        "云佛山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "yunju",
+      "names": [
+        null,
+        "云居滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "badaling",
+      "names": [
+        null,
+        "八达岭滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "xishan",
+      "names": [
+        null,
+        "西山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "jingzhihu",
+      "names": [
+        null,
+        "静之湖滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "guojia-gaoshan",
+      "names": [
+        null,
+        "国家高山滑雪中心"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "jizhou-international",
+      "names": [
+        null,
+        "蓟州国际滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "saibei",
+      "names": [
+        null,
+        "塞北滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "xibu-changqing",
+      "names": [
+        null,
+        "西部长青滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "qingliangshan-jingxing",
+      "names": [
+        null,
+        "清凉山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "xibaipo-wenquan",
+      "names": [
+        null,
+        "西柏坡温泉滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "taipinghe",
+      "names": [
+        null,
+        "太平河滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "wandashan",
+      "names": [
+        null,
+        "弯道山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "yanshan",
+      "names": [
+        null,
+        "滦州研山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "ziyunshan",
+      "names": [
+        null,
+        "紫云山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "qishan",
+      "names": [
+        null,
+        "七山滑雪度假区"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "langyashan",
+      "names": [
+        null,
+        "狼牙山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "yuanbaoshan",
+      "names": [
+        null,
+        "承德元宝山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "jinshanling",
+      "names": [
+        null,
+        "金山岭国际滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "foshan-yongnian",
+      "names": [
+        null,
+        "佛山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "xiling",
+      "names": [
+        null,
+        "曦岭滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "jiulong",
+      "names": [
+        null,
+        "九龙国际滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "jinci-longshan",
+      "names": [
+        null,
+        "太原晋祠龙山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "wanlong-baideng",
+      "names": [
+        null,
+        "大同万龙白登山国际滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "guangwu",
+      "names": [
+        null,
+        "广武国际滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "qingliangshan-shuozhou",
+      "names": [
+        null,
+        "山西清凉山冰雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "qiannian",
+      "names": [
+        null,
+        "吕梁千年景区滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "wujinshan",
+      "names": [
+        null,
+        "李宁乌金山国际滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "meiyuan-nanshan",
+      "names": [
+        null,
+        "梅苑南山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "shigaoshan",
+      "names": [
+        null,
+        "石膏山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "taolingou",
+      "names": [
+        null,
+        "桃林沟滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "xinanshan",
+      "names": [
+        null,
+        "长治西南山高山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "shennong",
+      "names": [
+        null,
+        "神农滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "changping",
+      "names": [
+        null,
+        "常平滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "qicai-taihang",
+      "names": [
+        null,
+        "七彩太行云上滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "wolongwan",
+      "names": [
+        null,
+        "卧龙湾滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "yunqiushan",
+      "names": [
+        null,
+        "云丘山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "mijiagou",
+      "names": [
+        null,
+        "米家沟滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "dongling",
+      "names": [
+        null,
+        "东岭滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "qiliyu",
+      "names": [
+        null,
+        "七里峪滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "jiulongshan-linfen",
+      "names": [
+        null,
+        "临汾九龙山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "nanshan-xinjing",
+      "names": [
+        null,
+        "南山新境滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "wulaofeng",
+      "names": [
+        null,
+        "永济五老峰滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "gufengshan",
+      "names": [
+        null,
+        "孤峰山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "xiyaogou",
+      "names": [
+        null,
+        "西窑沟滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "yongji-nanshan",
+      "names": [
+        null,
+        "永济市南山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "donghuashan",
+      "names": [
+        null,
+        "东华山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "fengkou-pinglu",
+      "names": [
+        null,
+        "运城平陆风口滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "sijiao",
+      "names": [
+        null,
+        "运城泗交国际滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "arxan",
+      "names": [
+        null,
+        "阿尔山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "taiwei",
+      "names": [
+        null,
+        "大青山太伟滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "daogu-nanshan",
+      "names": [
+        null,
+        "道谷南山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "fenghuangshan-yakeshi",
+      "names": [
+        null,
+        "牙克石凤凰山滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "daihai",
+      "names": [
+        null,
+        "岱海国际滑雪场"
+      ],
+      "files": "resorts_northchina.json"
+    },
+    {
+      "id": "yabuli-sun-mountain",
+      "names": [
+        null,
+        "亚布力阳光度假村滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "yabuli-xintiwei",
+      "names": [
+        null,
+        "亚布力新体委滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "xin-yabuli",
+      "names": [
+        null,
+        "黑龙江新亚布力滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "yabuli-yawangsi",
+      "names": [
+        null,
+        "亚布力雅旺斯滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "yabuli-haohanpo",
+      "names": [
+        null,
+        "好汉坡滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "maoershan",
+      "names": [
+        null,
+        "帽儿山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "jihua-changshoushan",
+      "names": [
+        null,
+        "吉华长寿山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "longzhu-erlongshan",
+      "names": [
+        null,
+        "龙珠二龙山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "huatian-wujimi",
+      "names": [
+        null,
+        "哈尔滨华天乌吉密滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "pingshan-shenlu",
+      "names": [
+        null,
+        "平山神鹿滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "aoyue-nianzishan",
+      "names": [
+        null,
+        "奥悦碾子山国际滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "mingdu",
+      "names": [
+        null,
+        "哈尔滨名都滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "guangdian",
+      "names": [
+        null,
+        "广电滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "xianglushan",
+      "names": [
+        null,
+        "香炉山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "tianhengshan",
+      "names": [
+        null,
+        "天恒山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "bingxue-dashijie",
+      "names": [
+        null,
+        "哈尔滨冰雪大世界滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "yueliangwan",
+      "names": [
+        null,
+        "哈尔滨月亮湾滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "shoushan",
+      "names": [
+        null,
+        "大庆寿山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "weihushan-hengdao",
+      "names": [
+        null,
+        "威虎山横道滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "mudanfeng",
+      "names": [
+        null,
+        "牡丹江牡丹峰滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "suifenhe-senlin",
+      "names": [
+        null,
+        "牡丹江绥芬河国家森林公园滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "linkou",
+      "names": [
+        null,
+        "牡丹江林口滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "riyuexia",
+      "names": [
+        null,
+        "伊春市铁力日月峡滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "taoshan",
+      "names": [
+        null,
+        "伊春铁力桃山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "meihuashan",
+      "names": [
+        null,
+        "伊春梅花山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "aoqiwan",
+      "names": [
+        null,
+        "敖其湾滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "woniuhu",
+      "names": [
+        null,
+        "黑河卧牛湖滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "honghegu",
+      "names": [
+        null,
+        "红河谷国际滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "sunwu-yilong",
+      "names": [
+        null,
+        "孙吴亿龙滑雪度假区"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "wanbaoshan",
+      "names": [
+        null,
+        "万宝山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "shengjie-yaolanshan",
+      "names": [
+        null,
+        "圣洁摇篮山滑雪旅游度假地"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "bachagou",
+      "names": [
+        null,
+        "兰西八岔沟滑雪度假小镇"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "jixi-dongzhiwuyuan",
+      "names": [
+        null,
+        "鸡西动植物园滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "huaguoshan",
+      "names": [
+        null,
+        "花果山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "xudong",
+      "names": [
+        null,
+        "旭东滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "shangjing-guoji",
+      "names": [
+        null,
+        "上京国际滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "zhongguo-xuegu",
+      "names": [
+        null,
+        "中国雪谷"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "beidahu",
+      "names": [
+        null,
+        "北大湖滑雪度假区"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "vanke-songhuahu",
+      "names": [
+        null,
+        "中旅松花湖度假区"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "wanda-changbaishan",
+      "names": [
+        null,
+        "长白山万达国际度假区"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "luneng-changbaishan",
+      "names": [
+        null,
+        "长白山华美胜地旅游度假区"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "wanfeng-tonghua",
+      "names": [
+        null,
+        "万峰通化滑雪度假区"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "changbaishan-heping",
+      "names": [
+        null,
+        "长白山和平滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "changbaishan-hongsongwang",
+      "names": [
+        null,
+        "长白山红松王滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "mengdumei",
+      "names": [
+        null,
+        "梦都美滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "miaoxiangshan",
+      "names": [
+        null,
+        "长春庙香山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "lianhuashan-changchun",
+      "names": [
+        null,
+        "长春莲花山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "tiandingshan",
+      "names": [
+        null,
+        "长春天定山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "jingyuetan",
+      "names": [
+        null,
+        "净月潭滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "jixue",
+      "names": [
+        null,
+        "吉雪滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "zhuqueshan",
+      "names": [
+        null,
+        "朱雀山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "mingshan-lvzhou",
+      "names": [
+        null,
+        "鸣山绿洲滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "beishan-siji",
+      "names": [
+        null,
+        "北山四季越野滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "qianyehu",
+      "names": [
+        null,
+        "通化千叶湖滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "panshi-lianhuashan",
+      "names": [
+        null,
+        "磐石莲花山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "wujiashan",
+      "names": [
+        null,
+        "五家山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "manjiang",
+      "names": [
+        null,
+        "漫江滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "changbaishan-nanshan",
+      "names": [
+        null,
+        "长白山南山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "dongbeiya",
+      "names": [
+        null,
+        "沈阳东北亚滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "baiqingzhai",
+      "names": [
+        null,
+        "沈阳白清寨滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "guaipo",
+      "names": [
+        null,
+        "沈阳怪坡国际滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "qipanshan",
+      "names": [
+        null,
+        "沈阳棋盘山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "gongchangling",
+      "names": [
+        null,
+        "辽阳弓长岭温泉滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "minghu",
+      "names": [
+        null,
+        "大连铭湖国际温泉滑雪度假区"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "linhai",
+      "names": [
+        null,
+        "大连林海滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "huanle-xueshijie",
+      "names": [
+        null,
+        "大连欢乐雪世界滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "anbo",
+      "names": [
+        null,
+        "大连安波温泉滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "tianqiaogou",
+      "names": [
+        null,
+        "丹东天桥沟滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "qianshan",
+      "names": [
+        null,
+        "鞍山千山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "hejiagou",
+      "names": [
+        null,
+        "营口何家沟滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "huangjiagou",
+      "names": [
+        null,
+        "阜新黄家沟滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "jiangjunshi",
+      "names": [
+        null,
+        "大连将军石海景滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "wulong",
+      "names": [
+        "五龙滑雪场",
+        "丹东五龙滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "yunshan",
+      "names": [
+        null,
+        "本溪云山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "longgangshan",
+      "names": [
+        null,
+        "龙岗山滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "zihualing",
+      "names": [
+        null,
+        "紫花岭滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "longwan-haibin",
+      "names": [
+        null,
+        "葫芦岛龙湾海滨滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "dongfenghu",
+      "names": [
+        null,
+        "本溪东风湖滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "jinshi-tangfeng",
+      "names": [
+        null,
+        "金石唐风滑雪场"
+      ],
+      "files": "resorts_northeast.json"
+    },
+    {
+      "id": "baiyun",
+      "names": [
+        null,
+        null
+      ],
+      "files": "resorts_supplement_baiyun.json"
+    },
+    {
+      "id": "jizhou-international",
+      "names": [
+        "蓟州国际滑雪场",
+        null
+      ],
+      "files": "resorts_supplement_geometry_gaps.json"
+    },
+    {
+      "id": "greatwall-ridge",
+      "names": [
+        "长城岭滑雪场",
+        null
+      ],
+      "files": "resorts_supplement_geometry_gaps.json"
+    },
+    {
+      "id": "panshan",
+      "names": [
+        "天津盘山滑雪场",
+        null
+      ],
+      "files": "resorts_supplement_geometry_gaps.json"
+    },
+    {
+      "id": "silk-road",
+      "names": [
+        null,
+        "丝绸之路国际度假区"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "tianshan-tianchi",
+      "names": [
+        null,
+        "天山天池国际滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "jiangjunshan",
+      "names": [
+        null,
+        "将军山国际滑雪度假区"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "kekutuohai",
+      "names": [
+        null,
+        "可可托海国际滑雪度假区"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "jikepulin",
+      "names": [
+        null,
+        "吉克普林国际滑雪度假区"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "yekaxia",
+      "names": [
+        null,
+        "野卡峡野雪公园"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "qinggeli-langshan",
+      "names": [
+        null,
+        "青格里狼山国际滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "baiyun",
+      "names": [
+        null,
+        "白云国际滑雪场度假区"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "yangguang",
+      "names": [
+        null,
+        "阳光滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "wukesong",
+      "names": [
+        null,
+        "五棵松滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "dujia-nanshan",
+      "names": [
+        null,
+        "度假南山大众滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "nalati",
+      "names": [
+        null,
+        "那拉提国际滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "nalati-hayinsai",
+      "names": [
+        null,
+        "那拉提哈茵赛滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "xinglongshan",
+      "names": [
+        null,
+        "兰州兴隆山滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "daqingshan",
+      "names": [
+        null,
+        "兰州安宁大青山滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "longshan",
+      "names": [
+        null,
+        "龙山国际滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "songmingyan",
+      "names": [
+        null,
+        "松鸣岩国际滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "qilianshan",
+      "names": [
+        null,
+        "张掖祁连山国际滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "taerwan",
+      "names": [
+        null,
+        "武威塔儿湾滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "wushaoling",
+      "names": [
+        null,
+        "天祝乌鞘岭国际滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "xuanbi",
+      "names": [
+        null,
+        "嘉峪关悬壁长城四季滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "kangle",
+      "names": [
+        null,
+        "大通康乐滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "jindishun",
+      "names": [
+        null,
+        "大通金帝顺滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "laoyeshan",
+      "names": [
+        null,
+        "大通老爷山滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "qutan",
+      "names": [
+        null,
+        "乐都瞿昙国际滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "caihong-buluo",
+      "names": [
+        null,
+        "互助彩虹部落土族园滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "aositai",
+      "names": [
+        null,
+        "西宁奥斯陆滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "suyukou",
+      "names": [
+        null,
+        "苏峪口滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "liupanshan",
+      "names": [
+        null,
+        "六盘山国际滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "shahu",
+      "names": [
+        null,
+        "沙湖滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "yuehai",
+      "names": [
+        null,
+        "宁夏阅海滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "xixia-fengqing",
+      "names": [
+        null,
+        "宁夏西夏风情园滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "aoshan",
+      "names": [
+        null,
+        "鳌山滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "cuihuashan",
+      "names": [
+        null,
+        "西安翠华山滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "bailuyuan",
+      "names": [
+        null,
+        "白鹿原滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "zhulinpan",
+      "names": [
+        null,
+        "竹林畔滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "zhaojin",
+      "names": [
+        null,
+        "照金国际滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "yuhuagong",
+      "names": [
+        null,
+        "玉华宫滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "taibaishan",
+      "names": [
+        null,
+        "太白山滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "longtoushan",
+      "names": [
+        null,
+        "龙头山国际旅游度假区滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "yanan-guoji",
+      "names": [
+        "延安国际滑雪场",
+        "延安国际滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "jinyanan",
+      "names": [
+        "金延安滑雪场",
+        "金延安滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "yuanjiacun",
+      "names": [
+        null,
+        "袁家村必捷滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "muhuguan",
+      "names": [
+        null,
+        "牧护关滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "longweipo",
+      "names": [
+        null,
+        "渭南龙尾坡必捷滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "jingongshan",
+      "names": [
+        null,
+        "韩城晋公山滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "fuxiling",
+      "names": [
+        null,
+        "蓝田簸箕掌伏羲岭滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "baoji-bijie",
+      "names": [
+        null,
+        "宝鸡必捷滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "xiling",
+      "names": [
+        "曦岭滑雪场",
+        "西岭雪山滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "taiziling",
+      "names": [
+        null,
+        "九鼎山太子岭滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "qiangrengu",
+      "names": [
+        null,
+        "羌人谷滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "zhegushan",
+      "names": [
+        null,
+        "鹧鸪山自然公园滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "bipenggou",
+      "names": [
+        null,
+        "毕棚沟滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "mengtun",
+      "names": [
+        null,
+        "孟屯河谷滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "jiuhuangshan",
+      "names": [
+        null,
+        "九皇山滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "qixiagou",
+      "names": [
+        null,
+        "奇峡沟冰雪欢乐谷"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "gukede",
+      "names": [
+        null,
+        "谷克德滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "micangshan",
+      "names": [
+        null,
+        "米仓山国家森林公园滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "bashan-luopanding",
+      "names": [
+        null,
+        "巴山大峡谷罗盘顶滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "bataishan",
+      "names": [
+        null,
+        "八台山滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "wanggangping",
+      "names": [
+        null,
+        "王岗坪滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "zengjiashan",
+      "names": [
+        null,
+        "曾家山国际滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "emeishan",
+      "names": [
+        null,
+        "峨眉山滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "hongchiba",
+      "names": [
+        null,
+        "红池坝国际滑雪度假村"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "nantianhu",
+      "names": [
+        null,
+        "南天湖国际滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "jinfoshan",
+      "names": [
+        null,
+        "金佛山滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "xiannvshan",
+      "names": [
+        null,
+        "仙女山滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "maocaoba",
+      "names": [
+        null,
+        "茅草坝滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "yunyang-longgang",
+      "names": [
+        null,
+        "云阳龙缸滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "dahai-caoshan",
+      "names": [
+        null,
+        "会泽大海草山国际滑雪度假区"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "jiaozi",
+      "names": [
+        null,
+        "轿子雪山国际滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "yushe",
+      "names": [
+        null,
+        "玉舍雪山滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "meihuashan",
+      "names": [
+        "伊春梅花山滑雪场",
+        "梅花山国际滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "wumeng",
+      "names": [
+        null,
+        "乌蒙滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "id": "daloushan",
+      "names": [
+        null,
+        "大娄山滑雪场"
+      ],
+      "files": "resorts_west.json"
+    },
+    {
+      "type": "lift",
+      "id": "silk-road--lift-1",
+      "file": "trails_supplement_silkroad.json"
+    },
+    {
+      "type": "lift",
+      "id": "silk-road--lift-2",
+      "file": "trails_supplement_silkroad.json"
+    },
+    {
+      "type": "lift",
+      "id": "silk-road--lift-3",
+      "file": "trails_supplement_silkroad.json"
+    },
+    {
+      "type": "lift",
+      "id": "silk-road--lift-4",
+      "file": "trails_supplement_silkroad.json"
+    },
+    {
+      "type": "lift",
+      "id": "silk-road--lift-5",
+      "file": "trails_supplement_silkroad.json"
+    },
+    {
+      "type": "lift",
+      "id": "silk-road--lift-6",
+      "file": "trails_supplement_silkroad.json"
+    },
+    {
+      "type": "lift",
+      "id": "silk-road--lift-motan",
+      "file": "trails_supplement_silkroad.json"
+    },
+    {
+      "type": "trail",
+      "id": "wanlong--xianglong",
+      "file": "trails_supplement_wanlong.json"
+    },
+    {
+      "type": "trail",
+      "id": "yabuli-sun-mountain--a1",
+      "file": "trails_supplement_yabuli.json"
+    },
+    {
+      "type": "trail",
+      "id": "yabuli-sun-mountain--a2",
+      "file": "trails_supplement_yabuli.json"
+    },
+    {
+      "type": "trail",
+      "id": "yabuli-sun-mountain--a3",
+      "file": "trails_supplement_yabuli.json"
+    },
+    {
+      "type": "trail",
+      "id": "yabuli-sun-mountain--a4",
+      "file": "trails_supplement_yabuli.json"
+    },
+    {
+      "type": "trail",
+      "id": "yabuli-sun-mountain--a5",
+      "file": "trails_supplement_yabuli.json"
+    },
+    {
+      "type": "trail",
+      "id": "yabuli-sun-mountain--b1",
+      "file": "trails_supplement_yabuli.json"
+    },
+    {
+      "type": "trail",
+      "id": "yabuli-sun-mountain--b2",
+      "file": "trails_supplement_yabuli.json"
+    },
+    {
+      "type": "trail",
+      "id": "yabuli-sun-mountain--b3",
+      "file": "trails_supplement_yabuli.json"
+    },
+    {
+      "type": "trail",
+      "id": "yabuli-sun-mountain--b4",
+      "file": "trails_supplement_yabuli.json"
+    },
+    {
+      "type": "trail",
+      "id": "yabuli-sun-mountain--b5",
+      "file": "trails_supplement_yabuli.json"
+    }
+  ],
+  "possible_duplicates": [
+    {
+      "province": "甘肃省",
+      "a": {
+        "id": "longshan",
+        "name": "龙山国际滑雪场"
+      },
+      "b": {
+        "id": "baolongshan-fenghuangling",
+        "name": "抱龙山凤凰岭滑雪场"
+      }
+    },
+    {
+      "province": "黑龙江省",
+      "a": {
+        "id": "jihua-changshoushan",
+        "name": "吉华长寿山滑雪场"
+      },
+      "b": {
+        "id": "shoushan",
+        "name": "大庆寿山滑雪场"
+      }
+    },
+    {
+      "province": "黑龙江省",
+      "a": {
+        "id": "linkou",
+        "name": "牡丹江林口滑雪场"
+      },
+      "b": {
+        "id": "linkou-feiyan",
+        "name": "林口飞燕山庄滑雪场"
+      }
+    },
+    {
+      "province": "黑龙江省",
+      "a": {
+        "id": "xin-yabuli",
+        "name": "黑龙江新亚布力滑雪场"
+      },
+      "b": {
+        "id": "yabuli-xintiwei",
+        "name": "亚布力新体委滑雪场"
+      }
+    },
+    {
+      "province": "黑龙江省",
+      "a": {
+        "id": "yabuli-xintiwei",
+        "name": "亚布力新体委滑雪场"
+      },
+      "b": {
+        "id": "yabuli-yawangsi",
+        "name": "亚布力雅旺斯滑雪场"
+      }
+    },
+    {
+      "province": "黑龙江省",
+      "a": {
+        "id": "yabuli-xintiwei",
+        "name": "亚布力新体委滑雪场"
+      },
+      "b": {
+        "id": "yabuli-sun-mountain",
+        "name": "亚布力阳光度假村滑雪场"
+      }
+    },
+    {
+      "province": "黑龙江省",
+      "a": {
+        "id": "yabuli-xintiwei",
+        "name": "亚布力新体委滑雪场"
+      },
+      "b": {
+        "id": "yabuli-xuedu",
+        "name": "亚布力雪都滑雪场"
+      }
+    },
+    {
+      "province": "湖北省",
+      "a": {
+        "id": "nanwudang",
+        "name": "大别山南武当滑雪场"
+      },
+      "b": {
+        "id": "wudang-international",
+        "name": "武当国际滑雪场"
+      }
+    },
+    {
+      "province": "湖北省",
+      "a": {
+        "id": "shennongjia-international",
+        "name": "神农架国际滑雪场"
+      },
+      "b": {
+        "id": "shennongjia-tianyan",
+        "name": "神农架天燕滑雪场"
+      }
+    },
+    {
+      "province": "湖北省",
+      "a": {
+        "id": "shennongjia-international",
+        "name": "神农架国际滑雪场"
+      },
+      "b": {
+        "id": "shennongjia-zhonghe",
+        "name": "神农架中和国际滑雪场"
+      }
+    },
+    {
+      "province": "湖北省",
+      "a": {
+        "id": "shennongjia-international",
+        "name": "神农架国际滑雪场"
+      },
+      "b": {
+        "id": "shennongjia-longjiangping",
+        "name": "神农架龙降坪国际滑雪场"
+      }
+    },
+    {
+      "province": "吉林省",
+      "a": {
+        "id": "lianhuashan-changchun",
+        "name": "长春莲花山滑雪场"
+      },
+      "b": {
+        "id": "panshi-lianhuashan",
+        "name": "磐石莲花山滑雪场"
+      }
+    },
+    {
+      "province": "吉林省",
+      "a": {
+        "id": "wanfeng-tonghua",
+        "name": "万峰通化滑雪度假区"
+      },
+      "b": {
+        "id": "qianyehu",
+        "name": "通化千叶湖滑雪场"
+      }
+    },
+    {
+      "province": "山东省",
+      "a": {
+        "id": "bolang-yantai",
+        "name": "烟台勃朗滑雪场"
+      },
+      "b": {
+        "id": "linshan-haiyang",
+        "name": "海阳市林山滑雪场"
+      }
+    },
+    {
+      "province": "山西省",
+      "a": {
+        "id": "jiulong",
+        "name": "九龙国际滑雪场"
+      },
+      "b": {
+        "id": "jiulongshan-linfen",
+        "name": "临汾九龙山滑雪场"
+      }
+    },
+    {
+      "province": "陕西省",
+      "a": {
+        "id": "yanan-guoji",
+        "name": "延安国际滑雪场"
+      },
+      "b": {
+        "id": "jinyanan",
+        "name": "金延安滑雪场"
+      }
+    },
+    {
+      "province": "天津市",
+      "a": {
+        "id": "jizhou-international",
+        "name": "蓟州国际滑雪场"
+      },
+      "b": {
+        "id": "yulong",
+        "name": "玉龙滑雪场"
+      }
+    },
+    {
+      "province": "新疆维吾尔自治区",
+      "a": {
+        "id": "nalati",
+        "name": "那拉提国际滑雪场"
+      },
+      "b": {
+        "id": "nalati-hayinsai",
+        "name": "那拉提哈茵赛滑雪场"
+      }
+    },
+    {
+      "province": "内蒙古自治区",
+      "a": {
+        "id": "arxan",
+        "name": "阿尔山滑雪场"
+      },
+      "b": {
+        "id": "taiwei",
+        "name": "大青山太伟滑雪场"
+      }
+    }
+  ],
+  "unresolved_refs": [],
+  "enum_errors": [],
+  "stats": {
+    "resorts_total": 457,
+    "resorts_by_province": {
+      "安徽省": 5,
+      "北京市": 16,
+      "重庆市": 8,
+      "福建省": 5,
+      "甘肃省": 12,
+      "广东省": 6,
+      "广西壮族自治区": 5,
+      "贵州省": 6,
+      "河北省": 31,
+      "河南省": 17,
+      "黑龙江省": 55,
+      "湖北省": 19,
+      "湖南省": 8,
+      "吉林省": 27,
+      "江苏省": 18,
+      "江西省": 5,
+      "辽宁省": 25,
+      "内蒙古自治区": 13,
+      "宁夏回族自治区": 8,
+      "青海省": 8,
+      "山东省": 26,
+      "山西省": 40,
+      "陕西省": 21,
+      "上海市": 3,
+      "四川省": 19,
+      "天津市": 3,
+      "西藏自治区": 1,
+      "新疆维吾尔自治区": 24,
+      "云南省": 5,
+      "浙江省": 18
+    },
+    "resorts_by_type": {
+      "outdoor": 402,
+      "indoor": 52,
+      "indoor_outdoor": 3
+    },
+    "resorts_by_status": {
+      "operating": 289,
+      "closed_permanently": 3,
+      "under_construction": 9,
+      "intermittent": 2,
+      "unknown": 154
+    },
+    "resorts_by_quality": {
+      "verified": 39,
+      "partial": 191,
+      "stub": 227
+    },
+    "resort_field_fill": {
+      "coordinates": "338/457 (74%)",
+      "website": "8/457 (2%)",
+      "wechat": "24/457 (5%)",
+      "trails_count": "164/457 (36%)",
+      "vertical_m": "72/457 (16%)"
+    },
+    "trails_total": 657,
+    "lifts_total": 136,
+    "trails_by_resort": {
+      "wanlong": 33,
+      "thaiwoo": 24,
+      "genting-secret-garden": 38,
+      "cuiyunshan-galaxy": 13,
+      "duolemeidi": 10,
+      "greatwall-ridge": 4,
+      "yabuli-sun-mountain": 23,
+      "silk-road": 15,
+      "jiangjunshan": 57,
+      "kekutuohai": 36,
+      "tianshan-tianchi": 8,
+      "jikepulin": 97,
+      "beidahu": 54,
+      "vanke-songhuahu": 46,
+      "wanda-changbaishan": 46,
+      "luneng-changbaishan": 13,
+      "nanshan": 35,
+      "jundushan": 13,
+      "yuyang": 17,
+      "huaibei-lianhuashan": 14,
+      "jizhou-international": 9,
+      "baiyun": 8,
+      "fulong": 33,
+      "panshan": 1,
+      "shixuechuan": 10
+    },
+    "trail_field_fill": {
+      "length_m": "518/657 (79%)",
+      "vertical_m": "102/657 (16%)",
+      "difficulty_known": "587/657",
+      "avg_slope_pct": "39/657 (6%)",
+      "lift_link": "370/657 (56%)"
+    },
+    "media_total": 60,
+    "media_by_type": {
+      "dem_data": 4,
+      "satellite_image": 4,
+      "osm_data": 3,
+      "other": 5,
+      "summit_photo": 7,
+      "aerial_photo": 4,
+      "slope_photo": 2,
+      "aerial_video": 3,
+      "official_video": 1,
+      "official_trail_map": 27
+    },
+    "media_resorts_covered": 24,
+    "bad_lift_refs": 0,
+    "bad_trail_refs_in_lifts": 0
+  },
+  "possible_duplicates_note": "以下疑似重复对已人工复核(2026-11-17)：均为不同雪场(同名不同地/相邻不同场/名称包含关系误报)，不合并。亚布力新体委/阳光/新亚布力经哈尔滨文旅官方指南确认为三家；延安国际与金延安经百科及市政府稿确认为两家。"
+}

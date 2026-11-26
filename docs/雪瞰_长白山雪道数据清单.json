@@ -1,0 +1,1025 @@
+{
+  "resort_id": "wanda-changbaishan",
+  "name": "长白山万达国际度假区",
+  "source_date": "2026-11-18",
+  "generated": "2026-11-18",
+  "note": "坡度均为基于高程剖面的估算；道宽、缆车接驳、换道关系缺证据，统一标「待核」。in_scene 为本轮白模样板已入景的两条雪道。",
+  "sources": [
+    "docs/雪瞰_数据交接/首发数据/wanda-changbaishan/index.json",
+    "docs/雪瞰_数据交接/首发数据/wanda-changbaishan/terrain.grid.json",
+    "docs/雪瞰_数据交接/首发数据/wanda-changbaishan/lines.geojson",
+    "docs/雪瞰_数据交接/首发数据/wanda-changbaishan/profiles.json"
+  ],
+  "summary": {
+    "total": 46,
+    "in_scene": 2,
+    "complete": 22,
+    "missing_line": 22,
+    "missing_elevation": 22,
+    "missing_difficulty_source": 22
+  },
+  "trails": [
+    {
+      "trail_id": "wanda-changbaishan--xiaoshenshi",
+      "name": "小绅士",
+      "number_operator": "F2",
+      "number_qoder": null,
+      "difficulty_recorded": "beginner",
+      "difficulty_operator": "★初级道",
+      "in_scene": true,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669443687"
+      ],
+      "length_m": 1276,
+      "vertical_m": 110,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--shenshi",
+      "name": "绅士",
+      "number_operator": "F1",
+      "number_qoder": null,
+      "difficulty_recorded": "intermediate",
+      "difficulty_operator": "★★中级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669443699"
+      ],
+      "length_m": 1218,
+      "vertical_m": 110,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--dashenshi",
+      "name": "大绅士",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "unknown",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--xiaobaihu",
+      "name": "小白虎",
+      "number_operator": "E2",
+      "number_qoder": null,
+      "difficulty_recorded": "intermediate",
+      "difficulty_operator": "★★中级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669443684"
+      ],
+      "length_m": 1393,
+      "vertical_m": 180,
+      "review_codes": [
+        "length_mismatch"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--baihu",
+      "name": "白虎",
+      "number_operator": "E1",
+      "number_qoder": null,
+      "difficulty_recorded": "advanced",
+      "difficulty_operator": "★★★高级道",
+      "in_scene": true,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669443670"
+      ],
+      "length_m": 1136,
+      "vertical_m": 180,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--xiaojiangjun",
+      "name": "小将军",
+      "number_operator": "G5",
+      "number_qoder": null,
+      "difficulty_recorded": "intermediate",
+      "difficulty_operator": "★★中级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669503571"
+      ],
+      "length_m": 1893,
+      "vertical_m": 335,
+      "review_codes": [
+        "length_mismatch"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--dajiangjun",
+      "name": "大将军",
+      "number_operator": "G1",
+      "number_qoder": null,
+      "difficulty_recorded": "advanced",
+      "difficulty_operator": "★★★高级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669443691"
+      ],
+      "length_m": 1585,
+      "vertical_m": 335,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--erjiangjun",
+      "name": "二将军",
+      "number_operator": "G2",
+      "number_qoder": null,
+      "difficulty_recorded": "advanced",
+      "difficulty_operator": "★★★高级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669503557"
+      ],
+      "length_m": 1647,
+      "vertical_m": 335,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--sanjiangjun",
+      "name": "三将军",
+      "number_operator": "G3",
+      "number_qoder": null,
+      "difficulty_recorded": "advanced",
+      "difficulty_operator": "★★★高级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-1246264854"
+      ],
+      "length_m": 1777,
+      "vertical_m": 335,
+      "review_codes": [
+        "length_mismatch"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--sijiangjun",
+      "name": "四将军",
+      "number_operator": "G4",
+      "number_qoder": null,
+      "difficulty_recorded": "intermediate",
+      "difficulty_operator": "★★中级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669453941"
+      ],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--tongshuai",
+      "name": "统帅",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "beginner",
+      "difficulty_operator": "★初级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669443747"
+      ],
+      "length_m": 1200,
+      "vertical_m": null,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--xiaoshuai",
+      "name": "小帅",
+      "number_operator": "S6",
+      "number_qoder": null,
+      "difficulty_recorded": "advanced",
+      "difficulty_operator": "★★中级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669443671"
+      ],
+      "length_m": 2109,
+      "vertical_m": 369,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--dashuai",
+      "name": "大帅",
+      "number_operator": "S1",
+      "number_qoder": null,
+      "difficulty_recorded": "expert",
+      "difficulty_operator": "★★★高级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669453940"
+      ],
+      "length_m": 1929,
+      "vertical_m": 369,
+      "review_codes": [
+        "length_mismatch"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--cishuai",
+      "name": "次帅",
+      "number_operator": "S2",
+      "number_qoder": null,
+      "difficulty_recorded": "expert",
+      "difficulty_operator": "★★★高级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669443690"
+      ],
+      "length_m": 1911,
+      "vertical_m": 369,
+      "review_codes": [
+        "length_mismatch"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--heilong",
+      "name": "黑龙",
+      "number_operator": "L1",
+      "number_qoder": null,
+      "difficulty_recorded": "advanced",
+      "difficulty_operator": "★★★高级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669443673"
+      ],
+      "length_m": 1458,
+      "vertical_m": 319,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--qinglong",
+      "name": "青龙",
+      "number_operator": "L2",
+      "number_qoder": null,
+      "difficulty_recorded": "advanced",
+      "difficulty_operator": "★★★高级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669443697"
+      ],
+      "length_m": 1495,
+      "vertical_m": 319,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--bailong",
+      "name": "白龙",
+      "number_operator": "L3",
+      "number_qoder": null,
+      "difficulty_recorded": "advanced",
+      "difficulty_operator": "★★★高级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669503558"
+      ],
+      "length_m": 1693,
+      "vertical_m": 319,
+      "review_codes": [
+        "length_mismatch"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--xiaolong",
+      "name": "小龙",
+      "number_operator": "L4",
+      "number_qoder": null,
+      "difficulty_recorded": "advanced",
+      "difficulty_operator": "★★★高级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-1092453757"
+      ],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--shunv",
+      "name": "淑女",
+      "number_operator": "M1",
+      "number_qoder": null,
+      "difficulty_recorded": "beginner",
+      "difficulty_operator": "★★中级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669443688"
+      ],
+      "length_m": 1397,
+      "vertical_m": 141,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--shenshi-shulin",
+      "name": "绅士树林道",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "unknown",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--dajiangjun-shulin",
+      "name": "大将军树林道",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "unknown",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--ucao-shulin",
+      "name": "U槽树林道",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "unknown",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--taigeling-park",
+      "name": "泰格岭滑雪地形公园",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "terrain_park",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--ucao",
+      "name": "U槽（单板U型场地）",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "park",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--mogul",
+      "name": "MOGUL场地",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "moguls",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--xiaozhen-chujiqu",
+      "name": "小镇初级区",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "beginner",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--gelasi-chujiqu",
+      "name": "格蕾丝初级区",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "beginner",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--bake-chujiqu",
+      "name": "巴克初级区",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "beginner",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--wanhao-chujiqu",
+      "name": "万豪初级区",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "beginner",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--guosong-motanqu",
+      "name": "果松魔毯区",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "beginner",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--sanshuai",
+      "name": "三帅",
+      "number_operator": "S3",
+      "number_qoder": "S5",
+      "difficulty_recorded": "expert",
+      "difficulty_operator": "★★★高级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-1092453761"
+      ],
+      "length_m": 628,
+      "vertical_m": null,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--sishuai",
+      "name": "四帅",
+      "number_operator": "S4",
+      "number_qoder": "S6",
+      "difficulty_recorded": "expert",
+      "difficulty_operator": "★★★高级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-1092453762"
+      ],
+      "length_m": 589,
+      "vertical_m": null,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--jiangshuai",
+      "name": "将帅",
+      "number_operator": "S5",
+      "number_qoder": null,
+      "difficulty_recorded": "unknown",
+      "difficulty_operator": "★★中级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669503570"
+      ],
+      "length_m": 501,
+      "vertical_m": null,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--suidao",
+      "name": "隧道",
+      "number_operator": "E3",
+      "number_qoder": "E1",
+      "difficulty_recorded": "unknown",
+      "difficulty_operator": "★★中级道",
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": true,
+      "missing": [],
+      "line_ids": [
+        "osm-way-669453942"
+      ],
+      "length_m": 435,
+      "vertical_m": null,
+      "review_codes": []
+    },
+    {
+      "trail_id": "wanda-changbaishan--shenshi-baihu-lianjie",
+      "name": "绅士白虎连接道",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "beginner",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺难度出处"
+      ],
+      "line_ids": [
+        "osm-way-1567009028"
+      ],
+      "length_m": 409,
+      "vertical_m": null,
+      "review_codes": [
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--junzi",
+      "name": "君子道",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "unknown",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--xiha-park",
+      "name": "嘻哈公园（君子）",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "park",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--momo-shulin",
+      "name": "MOMO树林道",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "beginner",
+      "difficulty_operator": "★初级道",
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": true,
+      "missing": [
+        "缺线位",
+        "缺高程"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--sanjiangjun-shulin",
+      "name": "三将军树林道",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "unknown",
+      "difficulty_operator": "★★中级道",
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": true,
+      "missing": [
+        "缺线位",
+        "缺高程"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--weisiting-shulin",
+      "name": "威斯汀树林道",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "unknown",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--chuji-park",
+      "name": "初级公园（魔毯区）",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "park",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--quwei-park",
+      "name": "趣味公园（三将军）",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "park",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--gaoji-park",
+      "name": "高级公园（黑龙）",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "park",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": null,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--chuji-xunliandao",
+      "name": "初级训练道",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "beginner",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": true,
+      "has_elevation": true,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺难度出处"
+      ],
+      "line_ids": [
+        "osm-way-1092500619",
+        "osm-way-1092500637"
+      ],
+      "length_m": 294,
+      "vertical_m": null,
+      "review_codes": [
+        "multiple_segments_do_not_autojoin",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--xuedao-1",
+      "name": "1号雪道",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "beginner",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": 222,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    },
+    {
+      "trail_id": "wanda-changbaishan--xuedao-2",
+      "name": "2号雪道",
+      "number_operator": null,
+      "number_qoder": null,
+      "difficulty_recorded": "intermediate",
+      "difficulty_operator": null,
+      "in_scene": false,
+      "has_line": false,
+      "has_elevation": false,
+      "has_difficulty_source": false,
+      "missing": [
+        "缺线位",
+        "缺高程",
+        "缺难度出处"
+      ],
+      "line_ids": [],
+      "length_m": 103,
+      "vertical_m": null,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ]
+    }
+  ]
+}
