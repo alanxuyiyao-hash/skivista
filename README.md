@@ -5,7 +5,7 @@
 - **全国雪岛图鉴**（`index.html`）：把全国 457 家雪场做成悬浮的“雪岛”，可以拖动旋转、按地区浏览、搜索目的地索引。
 - **长白山万达 3D 雪场**（`validate.html`）：用真实地形（Copernicus DEM）、卫星影像（Sentinel‑2）和 OpenStreetMap 雪道线做的整座山。可以选雪道、看坡度剖面、坐缆车、第一人称滑下去，也可以把两条雪道放在同一里程上比坡。
 
-> 在线体验：部署到 GitHub Pages 以后，地址是 `https://<你的用户名>.github.io/<仓库名>/`
+> 在线体验：<https://alanxuyiyao-hash.github.io/skivista/>
 
 ## 本地运行
 
