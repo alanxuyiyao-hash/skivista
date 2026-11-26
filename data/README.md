@@ -26,3 +26,5 @@
 - `audit_data.mjs` / `compare_osm.mjs`：校验与 OSM 对照
 - `prepare_island_atlas.py`：生成首页雪岛用的 `public/islands/` 数据
 - `capture-*.cjs`：网站截图和录屏（需要本机安装 Chrome，录屏还需要 ffmpeg）
+
+长白山万达近景的地形网格、雪道线和剖面在 `wanda-changbaishan/`，由 `src/validate/resort.js` 直接引用。

@@ -1,7 +1,7 @@
-import resortIndex from '../../docs/雪瞰_数据交接/首发数据/wanda-changbaishan/index.json';
-import grid from '../../docs/雪瞰_数据交接/首发数据/wanda-changbaishan/terrain.grid.json';
-import profiles from '../../docs/雪瞰_数据交接/首发数据/wanda-changbaishan/profiles.json';
-import linesRaw from '../../docs/雪瞰_数据交接/首发数据/wanda-changbaishan/lines.geojson?raw';
+import resortIndex from '../../data/wanda-changbaishan/index.json';
+import grid from '../../data/wanda-changbaishan/terrain.grid.json';
+import profiles from '../../data/wanda-changbaishan/profiles.json';
+import linesRaw from '../../data/wanda-changbaishan/lines.geojson?raw';
 
 const lines = JSON.parse(linesRaw);
 
@@ -196,10 +196,10 @@ export const resort = {
   name: resortIndex.name,
   source_date: resortIndex.source_date,
   sources: [
-    'docs/雪瞰_数据交接/首发数据/wanda-changbaishan/index.json',
-    'docs/雪瞰_数据交接/首发数据/wanda-changbaishan/terrain.grid.json',
-    'docs/雪瞰_数据交接/首发数据/wanda-changbaishan/lines.geojson',
-    'docs/雪瞰_数据交接/首发数据/wanda-changbaishan/profiles.json',
+    'data/wanda-changbaishan/index.json',
+    'data/wanda-changbaishan/terrain.grid.json',
+    'data/wanda-changbaishan/lines.geojson',
+    'data/wanda-changbaishan/profiles.json',
   ],
   terrain,
   trails,

@@ -1,0 +1,3002 @@
+{
+  "resort_id": "wanda-changbaishan",
+  "name": "长白山万达国际度假区",
+  "source_date": "2026-11-18",
+  "sources_from_project": {
+    "master_trails": "data/trails_lifts.json",
+    "master_resorts": "data/resorts.json",
+    "matches": "data/osm_crosscheck.json"
+  },
+  "linework": "lines.geojson",
+  "elevation_grid": "terrain.grid.json",
+  "profiles": "profiles.json",
+  "trails": [
+    {
+      "trail_id": "wanda-changbaishan--xiaoshenshi",
+      "name": "小绅士",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "beginner",
+        "length_m": 1276,
+        "vertical_m": 110,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html",
+          "https://www.toutiao.com/article/7441117155321512457/"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-shenshi"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "小绅士道",
+        "number": "F2",
+        "label": "★初级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "beginner"
+        ],
+        "website_code": "F2",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669443687"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669443687"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--shenshi",
+      "name": "绅士",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "intermediate",
+        "length_m": 1218,
+        "vertical_m": 110,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html",
+          "https://m.dianping.com/ugcdetail/246373147?bizType=29",
+          "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_5141633525749062364",
+          "https://www.xinfinite.net/t/topic/13723"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-shenshi"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "绅士道",
+        "number": "F1",
+        "label": "★★中级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "intermediate"
+        ],
+        "website_code": "F1",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669443699"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669443699"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--dashenshi",
+      "name": "大绅士",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "unknown",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://cnmobile.prnasia.com/story/556412-1.shtml",
+          "https://m.sohu.com/a/1102287315_393368/",
+          "http://cj.sina.cn/articles/1824588015/6cc100ef00101ard0"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--xiaobaihu",
+      "name": "小白虎",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "intermediate",
+        "length_m": 1393,
+        "vertical_m": 180,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-baihu"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "小白虎道",
+        "number": "E2",
+        "label": "★★中级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "intermediate"
+        ],
+        "website_code": "E2",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669443684"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669443684"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "length_mismatch"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--baihu",
+      "name": "白虎",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "advanced",
+        "length_m": 1136,
+        "vertical_m": 180,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html",
+          "https://m.dianping.com/ugcdetail/246373147?bizType=29",
+          "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_5141633525749062364",
+          "https://post.smzdm.com/p/a0vw0opw/"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-baihu"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "白虎道",
+        "number": "E1",
+        "label": "★★★高级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "advanced"
+        ],
+        "website_code": "E1",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669443670"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669443670"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--xiaojiangjun",
+      "name": "小将军",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "intermediate",
+        "length_m": 1893,
+        "vertical_m": 335,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-jiangjun"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "小将军道",
+        "number": "G5",
+        "label": "★★中级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "intermediate"
+        ],
+        "website_code": "G5",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669503571"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669503571"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "length_mismatch"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--dajiangjun",
+      "name": "大将军",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "advanced",
+        "length_m": 1585,
+        "vertical_m": 335,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-jiangjun"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "大将军道",
+        "number": "G1",
+        "label": "★★★高级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "advanced"
+        ],
+        "website_code": "G1",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669443691"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669443691"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--erjiangjun",
+      "name": "二将军",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "advanced",
+        "length_m": 1647,
+        "vertical_m": 335,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-jiangjun"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "二将军道",
+        "number": "G2",
+        "label": "★★★高级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "advanced"
+        ],
+        "website_code": "G2",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669503557"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669503557"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--sanjiangjun",
+      "name": "三将军",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "advanced",
+        "length_m": 1777,
+        "vertical_m": 335,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-jiangjun"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "三将军道",
+        "number": "G3",
+        "label": "★★★高级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "advanced"
+        ],
+        "website_code": "G3",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-1246264854"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-1246264854"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "length_mismatch"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--sijiangjun",
+      "name": "四将军",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "intermediate",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "http://www.66ski.com/pages/guides/changbaishanguide.html",
+          "https://www.xinfinite.net/t/topic/13723",
+          "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_5141633525749062364"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-jiangjun"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "四将军道",
+        "number": "G4",
+        "label": "★★中级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "intermediate"
+        ],
+        "website_code": "G4",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669453941"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669453941"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--tongshuai",
+      "name": "统帅",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "beginner",
+        "length_m": 1200,
+        "vertical_m": null,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html",
+          "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?allianceid=1072015&articleId=121880263",
+          "https://m.dianping.com/ugcdetail/246373147",
+          "https://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_5125408693987235101"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-shuai"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "统帅",
+        "number": "S",
+        "label": "★初级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "beginner"
+        ],
+        "website_code": null,
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669443747"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669443747"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--xiaoshuai",
+      "name": "小帅",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "advanced",
+        "length_m": 2109,
+        "vertical_m": 369,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html",
+          "https://post.m.smzdm.com/p/ak866489/",
+          "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_4942316802123192965",
+          "https://m.dianping.com/ugcdetail/246373147?bizType=29"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-shuai"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "小帅道",
+        "number": "S6",
+        "label": "★★中级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "intermediate"
+        ],
+        "website_code": "S6",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669443671"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669443671"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--dashuai",
+      "name": "大帅",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "expert",
+        "length_m": 1929,
+        "vertical_m": 369,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html",
+          "https://post.smzdm.com/p/a0vw0opw/",
+          "https://www.xinfinite.net/t/topic/13723"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-shuai"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "大帅道",
+        "number": "S1",
+        "label": "★★★高级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "advanced"
+        ],
+        "website_code": "S1",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669453940"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669453940"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "length_mismatch"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--cishuai",
+      "name": "次帅",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "expert",
+        "length_m": 1911,
+        "vertical_m": 369,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html",
+          "https://www.xinfinite.net/t/topic/13723",
+          "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_5141633525749062364"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-shuai"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "次帅道",
+        "number": "S2",
+        "label": "★★★高级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "advanced"
+        ],
+        "website_code": "S2",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669443690"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669443690"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "length_mismatch"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--heilong",
+      "name": "黑龙",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "advanced",
+        "length_m": 1458,
+        "vertical_m": 319,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-long"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "黑龙道",
+        "number": "L1",
+        "label": "★★★高级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "advanced"
+        ],
+        "website_code": "L1",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669443673"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669443673"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--qinglong",
+      "name": "青龙",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "advanced",
+        "length_m": 1495,
+        "vertical_m": 319,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-long"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "青龙道",
+        "number": "L2",
+        "label": "★★★高级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "advanced"
+        ],
+        "website_code": "L2",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669443697"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669443697"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--bailong",
+      "name": "白龙",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "advanced",
+        "length_m": 1693,
+        "vertical_m": 319,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html",
+          "https://cnmobile.prnasia.com/story/556412-1.shtml"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-long"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "白龙道",
+        "number": "L3",
+        "label": "★★★高级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "advanced"
+        ],
+        "website_code": "L3",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669503558"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669503558"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "length_mismatch"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--xiaolong",
+      "name": "小龙",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "advanced",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "http://www.66ski.com/pages/guides/changbaishanguide.html"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-long"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "小龙道",
+        "number": "L4",
+        "label": "★★★高级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "advanced"
+        ],
+        "website_code": "L4",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-1092453757"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-1092453757"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--shunv",
+      "name": "淑女",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "beginner",
+        "length_m": 1397,
+        "vertical_m": 141,
+        "source_urls": [
+          "http://www.66ski.com/pages/trails/trails.json",
+          "http://www.66ski.com/pages/guides/changbaishanguide.html"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-shunv",
+          "wanda-changbaishan--lift-shenshi"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "淑女道",
+        "number": "M1",
+        "label": "★★中级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "intermediate"
+        ],
+        "website_code": "M1",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669443688"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669443688"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--shenshi-shulin",
+      "name": "绅士树林道",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "unknown",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://cnmobile.prnasia.com/story/556412-1.shtml",
+          "https://m.sohu.com/a/1102287315_393368/"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--dajiangjun-shulin",
+      "name": "大将军树林道",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "unknown",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://cnmobile.prnasia.com/story/556412-1.shtml",
+          "https://m.sohu.com/a/1102287315_393368/"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--ucao-shulin",
+      "name": "U槽树林道",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "unknown",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://cnmobile.prnasia.com/story/556412-1.shtml",
+          "https://m.sohu.com/a/1102287315_393368/"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--taigeling-park",
+      "name": "泰格岭滑雪地形公园",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "terrain_park",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://www.toutiao.com/article/7441117155321512457/",
+          "https://new.qq.com/rain/a/20241125A05CWD00"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--ucao",
+      "name": "U槽（单板U型场地）",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "park",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://www.8264.com/xuechang-1575652-3",
+          "https://baike.sogou.com/v63435491.htm"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--mogul",
+      "name": "MOGUL场地",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "moguls",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://www.8264.com/xuechang-1575652-3",
+          "https://baike.sogou.com/v63435491.htm"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--xiaozhen-chujiqu",
+      "name": "小镇初级区",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "beginner",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://m.thepaper.cn/newsdetail_forward_34491178",
+          "https://e.weibo.com/2745603103/Qmkd4uSlP",
+          "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?allianceId=1049189&articleId=28724277",
+          "https://www.thepaper.cn/newsDetail_forward_29449881"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-motan"
+        ]
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--gelasi-chujiqu",
+      "name": "格蕾丝初级区",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "beginner",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://m.thepaper.cn/newsdetail_forward_34491178",
+          "https://e.weibo.com/2745603103/Qmkd4uSlP",
+          "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-motan"
+        ]
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--bake-chujiqu",
+      "name": "巴克初级区",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "beginner",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://m.thepaper.cn/newsdetail_forward_34491178",
+          "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-motan"
+        ]
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--wanhao-chujiqu",
+      "name": "万豪初级区",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "beginner",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-motan"
+        ]
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--guosong-motanqu",
+      "name": "果松魔毯区",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "beginner",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?allianceId=1049189&articleId=28724277",
+          "https://m.mafengwo.cn/mmobile/wanfaguide/?aggregate_id=1110000010813611370&gid=380624&source=default"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-motan"
+        ]
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--sanshuai",
+      "name": "三帅",
+      "qoder_fields": {
+        "number": "S5",
+        "difficulty_as_recorded": "expert",
+        "length_m": 628,
+        "vertical_m": null,
+        "source_urls": [
+          "https://m.thepaper.cn/newsdetail_forward_34491178",
+          "https://www.xinfinite.net/t/topic/13723",
+          "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v5_1.quark.cn&id=28_28b3a530a92cd864c1d1189c023c88fe",
+          "https://www.xuenarui.com/resorts/3",
+          "https://post.smzdm.com/p/a0vw0opw/"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-shuai"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "三帅道",
+        "number": "S3",
+        "label": "★★★高级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "reviewed_exact_name",
+        "categories": [
+          "advanced"
+        ],
+        "website_code": "S3",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-1092453761"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-1092453761"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--sishuai",
+      "name": "四帅",
+      "qoder_fields": {
+        "number": "S6",
+        "difficulty_as_recorded": "expert",
+        "length_m": 589,
+        "vertical_m": null,
+        "source_urls": [
+          "https://m.thepaper.cn/newsdetail_forward_34491178",
+          "https://www.xinfinite.net/t/topic/13723",
+          "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v5_1.quark.cn&id=28_28b3a530a92cd864c1d1189c023c88fe",
+          "https://www.xuenarui.com/resorts/3",
+          "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_5141633525749062364"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-shuai"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "四帅道",
+        "number": "S4",
+        "label": "★★★高级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "reviewed_exact_name",
+        "categories": [
+          "advanced"
+        ],
+        "website_code": "S4",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-1092453762"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-1092453762"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--jiangshuai",
+      "name": "将帅",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "unknown",
+        "length_m": 501,
+        "vertical_m": null,
+        "source_urls": [
+          "https://m.thepaper.cn/newsdetail_forward_34491178",
+          "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v5_1.quark.cn&id=28_28b3a530a92cd864c1d1189c023c88fe",
+          "https://www.xuenarui.com/resorts/3",
+          "https://zhidao.baidu.com/question/951208045021909572.html"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "将帅道",
+        "number": "S5",
+        "label": "★★中级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "reviewed_exact_name",
+        "categories": [
+          "intermediate"
+        ],
+        "website_code": "S5",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669503570"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669503570"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--suidao",
+      "name": "隧道",
+      "qoder_fields": {
+        "number": "E1",
+        "difficulty_as_recorded": "unknown",
+        "length_m": 435,
+        "vertical_m": null,
+        "source_urls": [
+          "https://m.thepaper.cn/newsdetail_forward_34491178",
+          "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide",
+          "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v5_1.quark.cn&id=28_28b3a530a92cd864c1d1189c023c88fe",
+          "https://www.xuenarui.com/resorts/3"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "隧道",
+        "number": "E3",
+        "label": "★★中级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "reviewed_exact_name",
+        "categories": [
+          "intermediate"
+        ],
+        "website_code": "E3",
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [
+        "osm-way-669453942"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-669453942"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--shenshi-baihu-lianjie",
+      "name": "绅士白虎连接道",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "beginner",
+        "length_m": 409,
+        "vertical_m": null,
+        "source_urls": [
+          "https://www.xuenarui.com/resorts/3",
+          "https://page.sm.cn/blm/node-page-new-995/index?h=iknow.v5_1.quark.cn&id=28_28b3a530a92cd864c1d1189c023c88fe"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": null,
+      "line_ids": [
+        "osm-way-1567009028"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-1567009028"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--junzi",
+      "name": "君子道",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "unknown",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://m.thepaper.cn/newsdetail_forward_34491178",
+          "https://news.tom.com/202610/4918377871.html"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--xiha-park",
+      "name": "嘻哈公园（君子）",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "park",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://m.thepaper.cn/newsdetail_forward_34491178",
+          "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--momo-shulin",
+      "name": "MOMO树林道",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "beginner",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://m.thepaper.cn/newsdetail_forward_34491178",
+          "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide",
+          "https://m.ctrip.com/webapp/you/tripshoot/paipai/detail/detail?allianceId=1049189&articleId=28724277"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-baihu"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "MOMO树林道",
+        "number": "momosld",
+        "label": "★初级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "beginner"
+        ],
+        "website_code": null,
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--sanjiangjun-shulin",
+      "name": "三将军树林道",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "unknown",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://m.thepaper.cn/newsdetail_forward_34491178",
+          "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-jiangjun"
+        ]
+      },
+      "operator_evidence": {
+        "resort_id": "wanda-changbaishan",
+        "name": "三将军树林道",
+        "number": "sanjiangjunsld",
+        "label": "★★中级道",
+        "url": "https://www.wandaresorts.com/cn/snow/",
+        "retrieved": "2026-11-18",
+        "published": null,
+        "season": "not_explicitly_versioned",
+        "binding_method": "unique_name_or_exact_code",
+        "categories": [
+          "intermediate"
+        ],
+        "website_code": null,
+        "average_slope_percent": null,
+        "current_opening_confirmed": false
+      },
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--weisiting-shulin",
+      "name": "威斯汀树林道",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "unknown",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--chuji-park",
+      "name": "初级公园（魔毯区）",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "park",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://m.thepaper.cn/newsdetail_forward_34491178",
+          "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-motan"
+        ]
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--quwei-park",
+      "name": "趣味公园（三将军）",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "park",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://m.thepaper.cn/newsdetail_forward_34491178",
+          "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-jiangjun"
+        ]
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--gaoji-park",
+      "name": "高级公园（黑龙）",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "park",
+        "length_m": null,
+        "vertical_m": null,
+        "source_urls": [
+          "https://m.thepaper.cn/newsdetail_forward_34491178",
+          "https://travelnews.qunar.com/qa_strategy/changbaishan-wanda-accommodation-skiing-guide"
+        ],
+        "lift_ids": [
+          "wanda-changbaishan--lift-long"
+        ]
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--chuji-xunliandao",
+      "name": "初级训练道",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "beginner",
+        "length_m": 294,
+        "vertical_m": null,
+        "source_urls": [
+          "https://www.xuenarui.com/resorts/3"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": null,
+      "line_ids": [
+        "osm-way-1092500619",
+        "osm-way-1092500637"
+      ],
+      "single_segment_preview_candidates": [
+        "osm-way-1092500619",
+        "osm-way-1092500637"
+      ],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "multiple_segments_do_not_autojoin",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--xuedao-1",
+      "name": "1号雪道",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "beginner",
+        "length_m": 222,
+        "vertical_m": null,
+        "source_urls": [
+          "https://www.xuenarui.com/resorts/3"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    },
+    {
+      "trail_id": "wanda-changbaishan--xuedao-2",
+      "name": "2号雪道",
+      "qoder_fields": {
+        "number": null,
+        "difficulty_as_recorded": "intermediate",
+        "length_m": 103,
+        "vertical_m": null,
+        "source_urls": [
+          "https://www.xuenarui.com/resorts/3"
+        ],
+        "lift_ids": []
+      },
+      "operator_evidence": null,
+      "line_ids": [],
+      "single_segment_preview_candidates": [],
+      "full_trail_extent_verified": false,
+      "review_codes": [
+        "no_matching_line",
+        "operator_grade_not_independently_bound"
+      ],
+      "routing_confirmed": false
+    }
+  ],
+  "lifts": [
+    {
+      "lift_id": "wanda-changbaishan--lift-jiangjun",
+      "name": "将军索（6人脱挂吊椅，北区大厅外直通山顶）",
+      "type_as_recorded": "detachable_chair",
+      "line_ids": [
+        "osm-way-669443675"
+      ],
+      "station_access_confirmed": false
+    },
+    {
+      "lift_id": "wanda-changbaishan--lift-baihu",
+      "name": "白虎索（6人脱挂吊椅）",
+      "type_as_recorded": "detachable_chair",
+      "line_ids": [
+        "osm-way-669443701"
+      ],
+      "station_access_confirmed": false
+    },
+    {
+      "lift_id": "wanda-changbaishan--lift-long",
+      "name": "龙索（6人脱挂吊椅，山顶，南区）",
+      "type_as_recorded": "detachable_chair",
+      "line_ids": [
+        "osm-way-669453937"
+      ],
+      "station_access_confirmed": false
+    },
+    {
+      "lift_id": "wanda-changbaishan--lift-shuai",
+      "name": "帅索（8人吊厢，山顶，12月中下旬开放）",
+      "type_as_recorded": "gondola",
+      "line_ids": [
+        "osm-way-669443672"
+      ],
+      "station_access_confirmed": false
+    },
+    {
+      "lift_id": "wanda-changbaishan--lift-shenshi",
+      "name": "绅士索（4人固定吊椅，北区雪具大厅旁）",
+      "type_as_recorded": "fixed_chair",
+      "line_ids": [
+        "osm-way-669443676"
+      ],
+      "station_access_confirmed": false
+    },
+    {
+      "lift_id": "wanda-changbaishan--lift-shunv",
+      "name": "淑女索（4人固定吊椅）",
+      "type_as_recorded": "fixed_chair",
+      "line_ids": [
+        "osm-way-669443738"
+      ],
+      "station_access_confirmed": false
+    },
+    {
+      "lift_id": "wanda-changbaishan--lift-motan",
+      "name": "魔毯群（10条，含400m小镇魔毯/帅区魔毯）",
+      "type_as_recorded": "magic_carpet",
+      "line_ids": [],
+      "station_access_confirmed": false
+    },
+    {
+      "lift_id": "wanda-changbaishan--lift-tuoqian",
+      "name": "拖牵群（2条）",
+      "type_as_recorded": "t_bar",
+      "line_ids": [],
+      "station_access_confirmed": false
+    },
+    {
+      "lift_id": "wanda-changbaishan--lift-taizi",
+      "name": "太子索（7条索道之一，太子区域近年暂未开放）",
+      "type_as_recorded": "unknown",
+      "line_ids": [],
+      "station_access_confirmed": false
+    },
+    {
+      "lift_id": "wanda-changbaishan--lift-liangdao",
+      "name": "粮道索（7条索道之一，近年暂未开放）",
+      "type_as_recorded": "unknown",
+      "line_ids": [],
+      "station_access_confirmed": false
+    }
+  ],
+  "archive_station_candidates": [
+    {
+      "related_lift_line_id": "osm-way-669443676",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.5042618,
+          42.1026744,
+          864.9
+        ]
+      },
+      "properties": {
+        "id": "10f5ef947fe415faf7551ec38d22189d3e54501c",
+        "exit": false,
+        "name": "绅士索（F）",
+        "type": "spot",
+        "entry": true,
+        "liftId": "3aa28e29d16f7f68872a0af21c8a222044209d39",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "way/1092453760",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "bottom",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.504390425,
+            42.10265175
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443676",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.4924926,
+          42.1048779,
+          982
+        ]
+      },
+      "properties": {
+        "id": "19aaef3468f65814323504766c78e597ffb6f15a",
+        "exit": true,
+        "name": "绅士索（F）",
+        "type": "spot",
+        "entry": false,
+        "liftId": "3aa28e29d16f7f68872a0af21c8a222044209d39",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "node/6268940155",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "top",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.4924926,
+            42.1048779
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443676",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.4924926,
+          42.1048779,
+          982
+        ]
+      },
+      "properties": {
+        "id": "27bae39edef2f477ae843706520806913f61ea49",
+        "exit": true,
+        "name": "绅士索（F）",
+        "type": "spot",
+        "entry": false,
+        "liftId": "3aa28e29d16f7f68872a0af21c8a222044209d39",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "way/1092453759",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "top",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.49241749999999,
+            42.104904825
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443676",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.5042618,
+          42.1026744,
+          864.9
+        ]
+      },
+      "properties": {
+        "id": "af1ee29bc3ab89bef3f3a6820b31ec5874016b64",
+        "exit": false,
+        "name": "绅士索（F）",
+        "type": "spot",
+        "entry": true,
+        "liftId": "3aa28e29d16f7f68872a0af21c8a222044209d39",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "node/6268940294",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "bottom",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.5042618,
+            42.1026744
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443701",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.4972508,
+          42.1082441,
+          1034.6
+        ]
+      },
+      "properties": {
+        "id": "06ab851951153dd7c65422095dc0e620133b1eb0",
+        "exit": true,
+        "name": "白虎索（E）",
+        "type": "spot",
+        "entry": false,
+        "liftId": "56738eb5da6085768dae12dd1a3109b63dd593d9",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "way/1092500621",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "top",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.49725876666666,
+            42.1082816
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443701",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.50464547490252,
+          42.1030977586728,
+          864
+        ]
+      },
+      "properties": {
+        "id": "7d6459b4e3f3a9dcc8083978d3efe1c75a87e8fa",
+        "exit": false,
+        "name": "白虎索（E）",
+        "type": "spot",
+        "entry": true,
+        "liftId": "56738eb5da6085768dae12dd1a3109b63dd593d9",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "way/1092500620",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "bottom",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.50468521666669,
+            42.10312976666666
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443701",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.4972508,
+          42.1082441,
+          1034.6
+        ]
+      },
+      "properties": {
+        "id": "f9cc9327fd3dee5224cdec92ed2e7f9296c91be4",
+        "exit": true,
+        "name": "白虎索（E）",
+        "type": "spot",
+        "entry": false,
+        "liftId": "56738eb5da6085768dae12dd1a3109b63dd593d9",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "node/6268940302",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "top",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.4972508,
+            42.1082441
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443701",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.5046678,
+          42.1030825,
+          864
+        ]
+      },
+      "properties": {
+        "id": "ffe711bf81117bedcf7160e8a89d4adcde8eb330",
+        "exit": false,
+        "name": "白虎索（E）",
+        "type": "spot",
+        "entry": true,
+        "liftId": "56738eb5da6085768dae12dd1a3109b63dd593d9",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "node/6268940520",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "bottom",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.5046678,
+            42.1030825
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443672",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.4883926,
+          42.0986229,
+          1204.6
+        ]
+      },
+      "properties": {
+        "id": "17abf99e0360cd3dde1c4cf32c3c16e6884638d4",
+        "exit": true,
+        "name": "帅索（S）",
+        "type": "spot",
+        "entry": false,
+        "liftId": "c2ec8424ccdb8847a8813d0e181c29fc29cae6a6",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "way/1092502786",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "top",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.488388875,
+            42.09860367500001
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443672",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.4807968,
+          42.1108049,
+          839.1
+        ]
+      },
+      "properties": {
+        "id": "6c577c9cae3e2c1f96d2ac04765e89cf319fa1fc",
+        "exit": false,
+        "name": "帅索（S）",
+        "type": "spot",
+        "entry": true,
+        "liftId": "c2ec8424ccdb8847a8813d0e181c29fc29cae6a6",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "node/6268940277",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "bottom",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.4807968,
+            42.1108049
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443672",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.48082772322097,
+          42.11075712048226,
+          839.3
+        ]
+      },
+      "properties": {
+        "id": "a05eb5193d7e80d3e0a2a51f9df92685f56de2d5",
+        "exit": false,
+        "name": "帅索（S）",
+        "type": "spot",
+        "entry": true,
+        "liftId": "c2ec8424ccdb8847a8813d0e181c29fc29cae6a6",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "way/1092453750",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "bottom",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.48081812000001,
+            42.1107537
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443672",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.4883926,
+          42.0986229,
+          1204.6
+        ]
+      },
+      "properties": {
+        "id": "b72789ace822b57678ad2b5604f032e9f735f9d3",
+        "exit": true,
+        "name": "帅索（S）",
+        "type": "spot",
+        "entry": false,
+        "liftId": "c2ec8424ccdb8847a8813d0e181c29fc29cae6a6",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "node/10005082373",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "top",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.4883926,
+            42.0986229
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443738",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.4817574,
+          42.1112479,
+          838.5
+        ]
+      },
+      "properties": {
+        "id": "200c4801dbd07d79acb71bf4dc630374152e1d2c",
+        "exit": true,
+        "name": null,
+        "type": "spot",
+        "entry": false,
+        "liftId": "d040b0db9b8efd20a98765eb6c79ac007dde87f4",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "node/6268940681",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "bottom",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.4817574,
+            42.1112479
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443738",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.4927579,
+          42.106541,
+          984.1
+        ]
+      },
+      "properties": {
+        "id": "7ce1e5ec9c30081e6928318bb4848fdb7ae4618f",
+        "exit": false,
+        "name": null,
+        "type": "spot",
+        "entry": true,
+        "liftId": "d040b0db9b8efd20a98765eb6c79ac007dde87f4",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "node/6269051792",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "top",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.4927579,
+            42.106541
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669453937",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.48901345876119,
+          42.09826455633979,
+          1195.5
+        ]
+      },
+      "properties": {
+        "id": "1e67c7a8a167295c8136c96ac6ea0ffefcf99551",
+        "exit": true,
+        "name": "龙索（L）",
+        "type": "spot",
+        "entry": false,
+        "liftId": "d5408b4d811b7f48bda2b2c3c6e085800dbef5f4",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "way/1092502785",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "top",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.48899782499998,
+            42.098252075000005
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669453937",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.4996113,
+          42.0910473,
+          878.8
+        ]
+      },
+      "properties": {
+        "id": "5d8434e1b01dd97619f192c453ebcce0c1da795d",
+        "exit": false,
+        "name": "龙索（L）",
+        "type": "spot",
+        "entry": true,
+        "liftId": "d5408b4d811b7f48bda2b2c3c6e085800dbef5f4",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "node/6268940242",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "bottom",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.4996113,
+            42.0910473
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669453937",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.489006,
+          42.0982697,
+          1195.8
+        ]
+      },
+      "properties": {
+        "id": "bb51a6548ed0ff55e4af54191c820e4c921b1214",
+        "exit": true,
+        "name": "龙索（L）",
+        "type": "spot",
+        "entry": false,
+        "liftId": "d5408b4d811b7f48bda2b2c3c6e085800dbef5f4",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "node/6268940153",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "top",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.489006,
+            42.0982697
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669453937",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.49953234269103,
+          42.09110043743023,
+          879.4
+        ]
+      },
+      "properties": {
+        "id": "fd706b0ebebd5428aca0e7a77a81bee16911bdd3",
+        "exit": false,
+        "name": "龙索（L）",
+        "type": "spot",
+        "entry": true,
+        "liftId": "d5408b4d811b7f48bda2b2c3c6e085800dbef5f4",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "way/1092453753",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "bottom",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.49947494999999,
+            42.091053475
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443675",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.4898138,
+          42.0985446,
+          1199.9
+        ]
+      },
+      "properties": {
+        "id": "052f025a2591d931cd9d637c3053ef5938aa9a30",
+        "exit": true,
+        "name": "将军索（G）",
+        "type": "spot",
+        "entry": false,
+        "liftId": "e52d8b0656581dca9ed6bf2a2d370c812384cb61",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "way/1092453756",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "top",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.48963208333333,
+            42.09854393333333
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443675",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.5048625,
+          42.102068,
+          865
+        ]
+      },
+      "properties": {
+        "id": "30568e77326772a53721f87d07eaec8ee524c989",
+        "exit": false,
+        "name": "将军索（G）",
+        "type": "spot",
+        "entry": true,
+        "liftId": "e52d8b0656581dca9ed6bf2a2d370c812384cb61",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "node/6268940523",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "bottom",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.5048625,
+            42.102068
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443675",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.50486180890994,
+          42.102067851369064,
+          865
+        ]
+      },
+      "properties": {
+        "id": "34211eaaf363bc319d96eaf2cc979fe93900da1a",
+        "exit": false,
+        "name": "将军索（G）",
+        "type": "spot",
+        "entry": true,
+        "liftId": "e52d8b0656581dca9ed6bf2a2d370c812384cb61",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "way/1092453754",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "bottom",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.50485509999999,
+            42.10208501666667
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    },
+    {
+      "related_lift_line_id": "osm-way-669443675",
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.4898138,
+          42.0985446,
+          1199.9
+        ]
+      },
+      "properties": {
+        "id": "fa05904c4cef83dca1370fa5c3250fee33f63d55",
+        "exit": true,
+        "name": "将军索（G）",
+        "type": "spot",
+        "entry": false,
+        "liftId": "e52d8b0656581dca9ed6bf2a2d370c812384cb61",
+        "places": [
+          {
+            "iso3166_2": "CN-JL",
+            "localized": {
+              "en": {
+                "region": "Jilin",
+                "country": "China",
+                "locality": null
+              }
+            },
+            "iso3166_1Alpha2": "CN"
+          }
+        ],
+        "sources": [
+          {
+            "id": "node/10005082372",
+            "type": "openstreetmap"
+          }
+        ],
+        "position": "top",
+        "skiAreas": [],
+        "spotType": "lift_station",
+        "viewportHint": {
+          "center": [
+            127.4898138,
+            42.0985446
+          ],
+          "bearing": null,
+          "minCameraY": 0,
+          "rotatedWidthMeters": 0,
+          "rotatedHeightMeters": 0
+        }
+      },
+      "scope": "archive_station_candidate_may_duplicate"
+    }
+  ],
+  "route_candidates": [
+    {
+      "resort_id": "wanda-changbaishan",
+      "trail_id": "wanda-changbaishan--xiaoshenshi",
+      "trail_name": "小绅士",
+      "lift_id": "wanda-changbaishan--lift-shenshi",
+      "lift_name": "绅士索（4人固定吊椅，北区雪具大厅旁）",
+      "run_line_id": "osm-way-669443687",
+      "lift_line_id": "osm-way-669443676",
+      "osm_way_names": [
+        "小绅士（F2）",
+        "绅士索（F）"
+      ],
+      "approximate_run_elevation_m": [
+        980.73,
+        866.32
+      ],
+      "top_endpoints_gap_m": 48.98,
+      "bottom_endpoints_gap_m": 35.73,
+      "status": "station_transfer_and_downhill_continuity_pending",
+      "endpoints_inferred_from_terrain": true,
+      "routing_confirmed": false,
+      "confirmed_branch_connections": []
+    },
+    {
+      "resort_id": "wanda-changbaishan",
+      "trail_id": "wanda-changbaishan--baihu",
+      "trail_name": "白虎",
+      "lift_id": "wanda-changbaishan--lift-baihu",
+      "lift_name": "白虎索（6人脱挂吊椅）",
+      "run_line_id": "osm-way-669443670",
+      "lift_line_id": "osm-way-669443701",
+      "osm_way_names": [
+        "白虎（E3）",
+        "白虎索（E）"
+      ],
+      "approximate_run_elevation_m": [
+        1035.32,
+        863.87
+      ],
+      "top_endpoints_gap_m": 28.5,
+      "bottom_endpoints_gap_m": 25.41,
+      "status": "station_transfer_and_downhill_continuity_pending",
+      "endpoints_inferred_from_terrain": true,
+      "routing_confirmed": false,
+      "confirmed_branch_connections": []
+    }
+  ],
+  "flagged_linework": [
+    {
+      "line_id": "osm-way-669443684",
+      "trail_id_or_lift_id": "wanda-changbaishan--xiaobaihu",
+      "flags": [
+        "length_mismatch"
+      ],
+      "withheld": false,
+      "reasons": [
+        "主表长度和线段里程相差较大，需判定分段与口径。"
+      ]
+    },
+    {
+      "line_id": "osm-way-669503571",
+      "trail_id_or_lift_id": "wanda-changbaishan--xiaojiangjun",
+      "flags": [
+        "length_mismatch"
+      ],
+      "withheld": false,
+      "reasons": [
+        "主表长度和线段里程相差较大，需判定分段与口径。"
+      ]
+    },
+    {
+      "line_id": "osm-way-1246264854",
+      "trail_id_or_lift_id": "wanda-changbaishan--sanjiangjun",
+      "flags": [
+        "length_mismatch"
+      ],
+      "withheld": false,
+      "reasons": [
+        "主表长度和线段里程相差较大，需判定分段与口径。"
+      ]
+    },
+    {
+      "line_id": "osm-way-669453940",
+      "trail_id_or_lift_id": "wanda-changbaishan--dashuai",
+      "flags": [
+        "length_mismatch"
+      ],
+      "withheld": false,
+      "reasons": [
+        "主表长度和线段里程相差较大，需判定分段与口径。"
+      ]
+    },
+    {
+      "line_id": "osm-way-669443690",
+      "trail_id_or_lift_id": "wanda-changbaishan--cishuai",
+      "flags": [
+        "length_mismatch"
+      ],
+      "withheld": false,
+      "reasons": [
+        "主表长度和线段里程相差较大，需判定分段与口径。"
+      ]
+    },
+    {
+      "line_id": "osm-way-669503558",
+      "trail_id_or_lift_id": "wanda-changbaishan--bailong",
+      "flags": [
+        "length_mismatch"
+      ],
+      "withheld": false,
+      "reasons": [
+        "主表长度和线段里程相差较大，需判定分段与口径。"
+      ]
+    }
+  ],
+  "confirmed_routes": []
+}
