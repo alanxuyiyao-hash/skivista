@@ -1,9 +1,42 @@
-import resortIndex from '../../data/wanda-changbaishan/index.json';
-import grid from '../../data/wanda-changbaishan/terrain.grid.json';
-import profiles from '../../data/wanda-changbaishan/profiles.json';
-import linesRaw from '../../data/wanda-changbaishan/lines.geojson?raw';
+import { getActiveResortId, getResortConfig, DEFAULT_RESORT_ID } from '../config/resorts.js';
 
-const lines = JSON.parse(linesRaw);
+const indexModules = import.meta.glob('../../data/*/index.json');
+const gridModules = import.meta.glob('../../data/*/terrain.grid.json');
+const profileModules = import.meta.glob('../../data/*/profiles.json');
+const linesModules = import.meta.glob('../../data/*/lines.geojson', { query: '?raw', import: 'default' });
+
+const activeId = getActiveResortId();
+const resortConfig = getResortConfig(activeId);
+
+async function loadResortBundle(dataDir) {
+  const base = `../../data/${dataDir}`;
+  const loadIndex = indexModules[`${base}/index.json`];
+  const loadGrid = gridModules[`${base}/terrain.grid.json`];
+  const loadProfiles = profileModules[`${base}/profiles.json`];
+  const loadLines = linesModules[`${base}/lines.geojson`];
+  if (!loadIndex || !loadGrid || !loadProfiles || !loadLines) {
+    if (dataDir !== DEFAULT_RESORT_ID) {
+      console.warn(`[skivista] 未找到雪场数据包 data/${dataDir}/，回退到默认雪场 ${DEFAULT_RESORT_ID}`);
+      return loadResortBundle(DEFAULT_RESORT_ID);
+    }
+    throw new Error(`Missing resort data bundle under data/${dataDir}/`);
+  }
+  const [idxMod, gridMod, profMod, linesRaw] = await Promise.all([
+    loadIndex(),
+    loadGrid(),
+    loadProfiles(),
+    loadLines(),
+  ]);
+  return {
+    dataDir,
+    resortIndex: idxMod.default || idxMod,
+    grid: gridMod.default || gridMod,
+    profiles: profMod.default || profMod,
+    lines: JSON.parse(typeof linesRaw === 'string' ? linesRaw : linesRaw.default),
+  };
+}
+
+const { dataDir, resortIndex, grid, profiles, lines } = await loadResortBundle(resortConfig.dataDir || activeId);
 
 export const DEG = Math.PI / 180;
 
@@ -58,12 +91,37 @@ const terrain = {
 /* ---------------- binding: master IDs -> operator evidence -> OSM line -> profile ---------------- */
 const profileById = new Map(profiles.features.map(f => [f.id, f]));
 const lineById = new Map(lines.features.map(f => [f.properties.id, f]));
-const liftById = new Map(resortIndex.lifts.map(l => [l.lift_id, l]));
+const liftById = new Map((resortIndex.lifts || []).map(l => [l.lift_id, l]));
 
-export const SCENE_TRAILS = [
-  { key: 'f2', trailId: 'wanda-changbaishan--xiaoshenshi', lineId: 'osm-way-669443687', liftId: 'wanda-changbaishan--lift-shenshi', color: 0x2e9e6b, css: 'f2' },
-  { key: 'e1', trailId: 'wanda-changbaishan--baihu', lineId: 'osm-way-669443670', liftId: 'wanda-changbaishan--lift-baihu', color: 0xd5493f, css: 'e1' },
-];
+const FALLBACK_COLORS = [0x2e9e6b, 0xd5493f, 0x3b82c4, 0xd98a2b];
+const FALLBACK_KEYS = ['f2', 'e1'];
+
+function resolveSceneTrails() {
+  const configured = (resortConfig.sceneTrails || []).filter(def =>
+    resortIndex.trails.some(t => t.trail_id === def.trailId) && profileById.has(def.lineId)
+  );
+  if (configured.length > 0) return configured;
+
+  // DIY 自动兜底：若注册表未手写 sceneTrails，则自动挑出前 2 条有高程剖面的雪道
+  const auto = [];
+  for (const t of resortIndex.trails || []) {
+    const lineId = (t.line_ids || []).find(id => profileById.has(id));
+    if (!lineId) continue;
+    const idx = auto.length;
+    auto.push({
+      key: FALLBACK_KEYS[idx] || `t${idx + 1}`,
+      trailId: t.trail_id,
+      lineId,
+      liftId: t.qoder_fields?.lift_ids?.[0] || null,
+      color: FALLBACK_COLORS[idx % FALLBACK_COLORS.length],
+      css: FALLBACK_KEYS[idx] || (idx === 0 ? 'f2' : 'e1'),
+    });
+    if (auto.length >= 2) break;
+  }
+  return auto;
+}
+
+export const SCENE_TRAILS = resolveSceneTrails();
 
 const SLOPE_NOTE = '坡度为基于高程剖面（Copernicus GLO-30 DSM 采样）的估算，非实测雪面坡度';
 const UNVERIFIED = {
@@ -73,34 +131,46 @@ const UNVERIFIED = {
   full_trail_extent: '待核',
 };
 
-const trails = SCENE_TRAILS.map(def => {
+const DIFF_LABELS = {
+  beginner: '初级道',
+  intermediate: '中级道',
+  advanced: '高级道',
+  expert: '专家道',
+  novice: '入门道',
+};
+
+const trails = SCENE_TRAILS.map((def, idx) => {
   const meta = resortIndex.trails.find(t => t.trail_id === def.trailId);
   const prof = profileById.get(def.lineId);
   const line = lineById.get(def.lineId);
   const pts = prof.world_xyz_m;
   const dist = prof.distance_m;
   const L = dist[dist.length - 1];
-  const lift = liftById.get(def.liftId);
-  const op = meta.operator_evidence;
+  const lift = def.liftId ? liftById.get(def.liftId) : null;
+  const op = meta.operator_evidence || {};
+  const qf = meta.qoder_fields || {};
+  const fallbackLabel = DIFF_LABELS[qf.difficulty_as_recorded] || '雪道';
+  const code = op.website_code || qf.number || def.key.toUpperCase();
+  const label = op.label || fallbackLabel;
   const drop = prof.start_elevation_m - prof.end_elevation_m;
   return {
     ...def, meta, prof, line, pts, dist, L, lift,
-    code: op.website_code,
-    label: op.label,
-    name: meta.name,
+    code,
+    label,
+    name: meta.name || `雪道 ${idx + 1}`,
     startElev: prof.start_elevation_m,
     endElev: prof.end_elevation_m,
     delivery: {
       trail_id: meta.trail_id,
-      number: op.website_code,
+      number: code,
       name: meta.name,
       difficulty: {
-        official_label: op.label,
-        categories: op.categories,
-        recorded_in_master: meta.qoder_fields.difficulty_as_recorded,
-        source_url: op.url,
-        retrieved: op.retrieved,
-        binding_method: op.binding_method,
+        official_label: op.label || null,
+        categories: op.categories || (qf.difficulty_as_recorded ? [qf.difficulty_as_recorded] : []),
+        recorded_in_master: qf.difficulty_as_recorded || null,
+        source_url: op.url || null,
+        retrieved: op.retrieved || null,
+        binding_method: op.binding_method || null,
       },
       coordinates: {
         frame: 'local metric: x east / y elevation minus reference / z south',
@@ -123,12 +193,12 @@ const trails = SCENE_TRAILS.map(def => {
       },
       avg_slope_percent_est: Math.round(drop / L * 1000) / 10,
       master_fields: {
-        length_m: meta.qoder_fields.length_m,
-        vertical_m: meta.qoder_fields.vertical_m,
+        length_m: qf.length_m ?? null,
+        vertical_m: qf.vertical_m ?? null,
       },
       unverified: { ...UNVERIFIED },
-      lift_ids: meta.qoder_fields.lift_ids,
-      review_codes: meta.review_codes,
+      lift_ids: qf.lift_ids || [],
+      review_codes: meta.review_codes || [],
     },
   };
 });
@@ -163,10 +233,11 @@ export function sampleTrail(tr, s, slopeWindow = 15) {
 }
 
 /* ---------------- inventory of every researched trail: what is missing ---------------- */
-const inventory = resortIndex.trails.map(t => {
+const inventory = (resortIndex.trails || []).map(t => {
   const op = t.operator_evidence;
-  const hasLine = t.line_ids.length > 0;
-  const hasElev = t.line_ids.some(id => profileById.has(id));
+  const qf = t.qoder_fields || {};
+  const hasLine = (t.line_ids || []).length > 0;
+  const hasElev = (t.line_ids || []).some(id => profileById.has(id));
   const hasDiff = !!op;
   const missing = [];
   if (!hasLine) missing.push('缺线位');
@@ -176,34 +247,35 @@ const inventory = resortIndex.trails.map(t => {
     trail_id: t.trail_id,
     name: t.name,
     number_operator: op ? op.website_code : null,
-    number_qoder: t.qoder_fields.number,
-    difficulty_recorded: t.qoder_fields.difficulty_as_recorded,
+    number_qoder: qf.number ?? null,
+    difficulty_recorded: qf.difficulty_as_recorded ?? null,
     difficulty_operator: op ? op.label : null,
     in_scene: SCENE_TRAILS.some(d => d.trailId === t.trail_id),
     has_line: hasLine,
     has_elevation: hasElev,
     has_difficulty_source: hasDiff,
     missing,
-    line_ids: t.line_ids,
-    length_m: t.qoder_fields.length_m,
-    vertical_m: t.qoder_fields.vertical_m,
-    review_codes: t.review_codes,
+    line_ids: t.line_ids || [],
+    length_m: qf.length_m ?? null,
+    vertical_m: qf.vertical_m ?? null,
+    review_codes: t.review_codes || [],
   };
 });
 
 export const resort = {
-  resort_id: resortIndex.resort_id,
-  name: resortIndex.name,
+  resort_id: resortIndex.resort_id || resortConfig.id,
+  name: resortIndex.name || resortConfig.name,
+  config: resortConfig,
   source_date: resortIndex.source_date,
   sources: [
-    'data/wanda-changbaishan/index.json',
-    'data/wanda-changbaishan/terrain.grid.json',
-    'data/wanda-changbaishan/lines.geojson',
-    'data/wanda-changbaishan/profiles.json',
+    `data/${dataDir}/index.json`,
+    `data/${dataDir}/terrain.grid.json`,
+    `data/${dataDir}/lines.geojson`,
+    `data/${dataDir}/profiles.json`,
   ],
   terrain,
   trails,
-  lifts: resortIndex.lifts,
+  lifts: resortIndex.lifts || [],
   profileById,
   lineById,
   inventory,

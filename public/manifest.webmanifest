@@ -1,0 +1,20 @@
+{
+  "name": "雪瞰 SKIVISTA · 中国雪场 3D 图鉴",
+  "short_name": "雪瞰",
+  "description": "滑之前，先站到坡上看一眼。中国 457 家雪场图鉴与长白山万达 3D 实景雪道预习。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#191b19",
+  "theme_color": "#191b19",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

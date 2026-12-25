@@ -4,10 +4,18 @@ import {createArchiveViewer} from './relief-archive.js';
 import {bindReliefRegister} from './relief-register.js';
 import {roll,split,sfx} from '../fx/fx.js';
 import {addReliefFeatures} from './relief-features.js';
+import {getResortEntryUrl} from '../config/resorts.js';
 
 const $=id=>document.getElementById(id);
 const smooth=(a,b,t)=>THREE.MathUtils.smoothstep(t,a,b);
 const V=(x=0,y=0,z=0)=>new THREE.Vector3(x,y,z);
+function safeRtType(renderer){
+  const cap=renderer.capabilities;
+  const hasHF=cap.isWebGL2
+    ? (renderer.extensions.has('EXT_color_buffer_float')||renderer.extensions.has('EXT_color_buffer_half_float'))
+    : renderer.extensions.has('EXT_color_buffer_half_float');
+  return hasHF?THREE.HalfFloatType:THREE.UnsignedByteType;
+}
 
 function lineMesh(points,radius,color){
   const curve=new THREE.CatmullRomCurve3(points);
@@ -140,7 +148,7 @@ export function createReliefView({renderer,liveScene,liveCamera,resort,prepare,l
   function blend(f){
     cloudU.camY.value=cam.position.y;
     const size=renderer.getDrawingBufferSize(new THREE.Vector2());
-    if(!buffers)buffers=[0,1].map(()=>new THREE.WebGLRenderTarget(size.x,size.y,{type:THREE.HalfFloatType}));
+    if(!buffers)buffers=[0,1].map(()=>new THREE.WebGLRenderTarget(size.x,size.y,{type:safeRtType(renderer)}));
     for(const b of buffers)if(b.width!==size.x||b.height!==size.y)b.setSize(size.x,size.y);
     renderer.setRenderTarget(buffers[0]);renderer.render(stage,cam);
     renderer.setRenderTarget(buffers[1]);renderer.render(liveScene,cam);
@@ -192,7 +200,7 @@ export function createReliefView({renderer,liveScene,liveCamera,resort,prepare,l
     cursor.position.copy(point(tr,selection,6));const grade=slopeAt(tr,selection).toFixed(0);pin.textContent='↘ '+selection+' m  ·  约 '+grade+'°';
     roll($('reliefAt'),selection,{stagger:0});$('reliefSlope').textContent='此处坡面约 '+grade+'°';pin.setAttribute('aria-label','从'+tr.name+selection+'米处起滑');
     $('reliefGo').setAttribute('aria-label','站到'+tr.name+selection+'米处');
-    $('reliefDuo').href='validate.html?style=real&duo=1&back='+tr.key+':'+selection;   // compare, then come back to this trail and distance
+    $('reliefDuo').href=getResortEntryUrl(resort.resort_id,{duo:true,back:tr.key+':'+selection});   // compare, then come back to this trail and distance
   }
   function place(el,world,dx,dy){
     const p=world.clone().project(cam),x=(.5+.5*p.x)*innerWidth,y=(.5-.5*p.y)*innerHeight;
@@ -210,7 +218,7 @@ export function createReliefView({renderer,liveScene,liveCamera,resort,prepare,l
   function warmBlend(){
     if(blendReady)return blendReady;
     const size=renderer.getDrawingBufferSize(new THREE.Vector2());
-    buffers=[0,1].map(()=>new THREE.WebGLRenderTarget(size.x,size.y,{type:THREE.HalfFloatType}));
+    buffers=[0,1].map(()=>new THREE.WebGLRenderTarget(size.x,size.y,{type:safeRtType(renderer)}));
     for(const b of buffers)renderer.initRenderTarget(b);
     renderer.setRenderTarget(buffers[0]);const off=renderer.compileAsync(stage,cam);renderer.setRenderTarget(null);
     blendReady=Promise.all([off,renderer.compileAsync(mixScene,mixCam)]).catch(()=>{});
@@ -466,16 +474,43 @@ export function createReliefView({renderer,liveScene,liveCamera,resort,prepare,l
     if(alpha<=0)show(stage);else if(alpha>=1)show(liveScene);else{if(!f.mixed){f.mixed=true;performance.mark('relief:blend');}blend(alpha);}
     if(u>=1){close();land();performance.mark('relief:landed');}
   }
-  hit.addEventListener('pointerdown',e=>{if(flight)return;intro=null;handMoved=true;angleGoal=null;hit.setPointerCapture(e.pointerId);pointer={id:e.pointerId,x:e.clientX,y:e.clientY,a:angle,p:pitch};});
-  hit.addEventListener('pointermove',e=>{if(pointer?.id!==e.pointerId)return;angle=pointer.a-(e.clientX-pointer.x)*.004;pitch=THREE.MathUtils.clamp(pointer.p+(e.clientY-pointer.y)*.002,.32,.95);});
+  const activePointers=new Map();
+  let pinchStart=null;
+  hit.addEventListener('pointerdown',e=>{
+    if(flight)return;
+    intro=null;handMoved=true;angleGoal=null;
+    hit.setPointerCapture(e.pointerId);
+    activePointers.set(e.pointerId,[e.clientX,e.clientY]);
+    if(activePointers.size===2){
+      const [[x1,y1],[x2,y2]]=[...activePointers.values()];
+      pinchStart={d:Math.max(10,Math.hypot(x2-x1,y2-y1)),z:zoom};
+      pointer=null;
+    }else if(activePointers.size===1){
+      pointer={id:e.pointerId,x:e.clientX,y:e.clientY,a:angle,p:pitch};
+    }
+  });
+  hit.addEventListener('pointermove',e=>{
+    if(activePointers.has(e.pointerId))activePointers.set(e.pointerId,[e.clientX,e.clientY]);
+    if(pinchStart&&activePointers.size===2){
+      const [[x1,y1],[x2,y2]]=[...activePointers.values()];
+      const dist=Math.max(10,Math.hypot(x2-x1,y2-y1));
+      zoom=THREE.MathUtils.clamp(pinchStart.z*(pinchStart.d/dist),.73,1.48);
+      return;
+    }
+    if(pointer?.id!==e.pointerId)return;
+    angle=pointer.a-(e.clientX-pointer.x)*.004;
+    pitch=THREE.MathUtils.clamp(pointer.p+(e.clientY-pointer.y)*.002,.32,.95);
+  });
   hit.addEventListener('pointerup',e=>{
+    activePointers.delete(e.pointerId);
+    if(activePointers.size<2)pinchStart=null;
     if(pointer?.id!==e.pointerId)return;
     const click=Math.hypot(e.clientX-pointer.x,e.clientY-pointer.y)<6;pointer=null;
     if(!click)return;let best=32,found=null;
     for(const path of paths)path.pts.forEach((v,i)=>{const p=v.clone().project(cam),dist=Math.hypot((p.x*.5+.5)*innerWidth-e.clientX,(.5-p.y*.5)*innerHeight-e.clientY);if(dist<best){best=dist;found=[path.tr.key,path.tr.L*i/(path.pts.length-1)];}});
     if(found){if(found[0]!==selected.tr.key)choosePath(found[0]);setDistance(found[1]);}
   });
-  hit.addEventListener('pointercancel',()=>{pointer=null;});
+  hit.addEventListener('pointercancel',e=>{activePointers.delete(e.pointerId);if(activePointers.size<2)pinchStart=null;pointer=null;});
   hit.addEventListener('wheel',e=>{e.preventDefault();if(!flight)zoom=THREE.MathUtils.clamp(zoom*Math.exp(e.deltaY*.0008),.73,1.48);},{passive:false});
   range.addEventListener('input',()=>setDistance(Number(range.value)));
   otherTag.onclick=()=>choosePath(otherTag.dataset.route);
@@ -491,6 +526,6 @@ export function createReliefView({renderer,liveScene,liveCamera,resort,prepare,l
     if(e.key==='Escape'){e.preventDefault();e.stopPropagation();if(drone){endDrone();return;}if(network){clearNetwork();return;}cancel();}
     if(e.key==='Tab'){const focus=[...panel.querySelectorAll('button,input,a[href],select')].filter(el=>el.getClientRects().length&&!el.closest('dialog')&&getComputedStyle(el).visibility!=='hidden');const last=focus.length-1;if(document.activeElement===focus[e.shiftKey?0:last]){e.preventDefault();focus[e.shiftKey?last:0].focus();}}
   });
-  return {open,prime,render,get active(){return active;},get mixing(){return !!flight?.mixed;}};
+  return {open,prime,render,get active(){return active;},get mixing(){return !!flight?.mixed;},getSelection(){return {trail:selected?.tr?.key||null,at:selection};}};
 }
 

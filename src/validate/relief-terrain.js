@@ -25,7 +25,7 @@ function groundMaterial(terrain) {
   winter.colorSpace=THREE.SRGBColorSpace;
   const cover=loader.load('real/winter-cover.webp');
   winter.anisotropy=4;cover.anisotropy=4;
-  const snowGrain=loader.load('real/snow_01_nor_gl_1k.jpg');
+  const snowGrain=loader.load('real/snow_01_nor_gl_1k.webp');
   snowGrain.wrapS=snowGrain.wrapT=THREE.RepeatWrapping;snowGrain.anisotropy=4;
   const material=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.94,metalness:0,normalMap:snowGrain});
   // Slope heat-map: mix 0..1, and a scan plane (height, metres above datum) that sweeps down from the summit.

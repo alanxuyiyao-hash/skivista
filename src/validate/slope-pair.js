@@ -1,21 +1,22 @@
 import * as THREE from 'three';
 import { sfx } from '../fx/fx.js';
+import { getResortEntryUrl } from '../config/resorts.js';
 
 const $ = id => document.getElementById(id);
 // Coming from trail selection, the page carries back=<trail>:<metres>; returning restores exactly that.
-function backHref(){
-  const m=/^(e1|f2):(\d+)$/.exec(new URLSearchParams(location.search).get('back')||'');
-  return 'validate.html?style=real&relief=1'+(m?'&trail='+m[1]+'&at='+m[2]:'');
+function backHref(resortId){
+  const m=/^([a-z0-9_-]+):(\d+)$/i.exec(new URLSearchParams(location.search).get('back')||'');
+  return getResortEntryUrl(resortId, m ? { trail: m[1], at: Number(m[2]), relief: true } : { relief: true });
 }
 
 export function createSlopePair({scene,renderer,camera,resort,realLayer,sightLine,sharedShadow,from,to,startAt,pace}){
-  const trails=['f2','e1'].map(key=>resort.trails.find(tr=>tr.key===key));
+  const trails=resort.trails.slice(0,2);
   const start=Math.max(from, Math.min(to, Number.isFinite(startAt)?startAt:from));
   let distance=start,playing=false,dirty=true,layouts=[];
   const target=new THREE.Vector3();
   const panel=document.createElement('main');panel.id='slopePair';panel.setAttribute('aria-labelledby','pairTitle');
-  panel.innerHTML=`<header class="pair-bar"><a href="./" aria-label="返回雪瞰首页"><span class="pair-peaks">◢</span> 雪瞰 <small>SKIVISTA</small></a><a id="pairBack" href="${backHref()}">↖ 全山选道</a></header>
-    <section class="pair-intro"><div class="pair-place">长白山万达</div><h1 id="pairTitle">同段比坡</h1>
+  panel.innerHTML=`<header class="pair-bar"><a href="./" aria-label="返回雪瞰首页"><span class="pair-peaks">◢</span> 雪瞰 <small>SKIVISTA</small></a><a id="pairBack" href="${backHref(resort.resort_id)}">↖ 全山选道</a></header>
+    <section class="pair-intro"><div class="pair-place">${resort.config?.name || resort.name}</div><h1 id="pairTitle">同段比坡</h1>
       <div class="pair-distance"><span>同步里程</span><p><output id="pairMetres"></output><small> m</small></p></div>
       <div class="pair-controls"><button id="pairPlay" type="button" aria-pressed="false">▶ 同步滑行</button>
       <label class="pair-scrub"><input id="pairRange" aria-label="同步选择两条雪道的里程" type="range" step="1"><span><i>${from} m</i><i>${to} m</i></span></label></div>
@@ -39,7 +40,7 @@ export function createSlopePair({scene,renderer,camera,resort,realLayer,sightLin
   function redrawReadout(){
     const value=Math.round(distance);
     counter.value=String(value);range.value=value;range.setAttribute('aria-valuetext',value+' 米');
-    for(const {tr,visit} of windows)visit.href='validate.html?trail='+tr.key+'&style=real&preview=1&eye=1.7&play=0&s='+value;
+    for(const {tr,visit} of windows)visit.href=getResortEntryUrl(resort.resort_id,{trail:tr.key,preview:true,eye:1.7,play:0,s:value});
     range.style.setProperty('--travel',100*(distance-from)/(to-from)+'%');dirty=true;
   }
   function setPlaying(on){

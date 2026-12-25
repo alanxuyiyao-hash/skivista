@@ -113,7 +113,7 @@ dialog::backdrop{background:#121510ae;backdrop-filter:blur(5px)}
 }
 @media(max-width:760px){
   :root{--side:clamp(19px,5.4vw,35px)}
-  .atlas-head{height:58px;gap:10px}.wordmark{gap:6px}.wordmark svg{width:30px;height:24px}.wordmark b{font-size:20px}.wordmark span{font-size:9px;margin-left:3px}.edition{display:none}.index-link{font-size:10px;gap:7px}
+  .atlas-head{height:58px;gap:8px}.wordmark{gap:6px;white-space:nowrap;flex-shrink:0}.wordmark svg{width:28px;height:22px}.wordmark b{font-size:19px}.wordmark span{font-size:9px;margin-left:2px}.edition{display:none}.atlas-head nav{display:flex;align-items:center;gap:10px;white-space:nowrap;flex-shrink:0}.index-link{font-size:10px;gap:6px;white-space:nowrap}
   .island-spread{grid-template-columns:1fr;height:auto;min-height:0;padding-top:21px}
   .cover-copy{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:10px;padding:0;z-index:2}
   .location{grid-column:1/-1;font-size:10px;gap:7px}.location:before{width:20px}

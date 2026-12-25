@@ -15,11 +15,12 @@ export default defineConfig({
   // Relative base: the built site works from any sub-path, e.g. GitHub Pages /<repo>/
   base: './',
   build: {
-    target: 'es2020',
+    target: 'es2022',
     chunkSizeWarningLimit: 1600,
     rollupOptions: {
       input: {
         main: resolve(root, 'index.html'),
+        resort: resolve(root, 'resort.html'),
         validate: resolve(root, 'validate.html'),
       },
     },

@@ -16,6 +16,31 @@ import { createSkier } from './skier.js';
 import { createSlopeGauge } from './slope-gauge.js';
 import { createPractice, PRACTICE_RECT, RIDE_SECONDS } from './practice.js';
 import { resort, DEG, sampleTrail } from './resort.js';
+import { getResortEntryUrl } from '../config/resorts.js';
+
+const isMobile = matchMedia('(pointer: coarse)').matches || /Mobi|Android|iPhone|iPad|MicroMessenger/i.test(navigator.userAgent);
+function setLoadingStage(text) {
+  const el = document.getElementById('loadingStage');
+  if (el) el.textContent = text;
+}
+/* Hydrate page branding & headings from active resort config (supports DIY resorts) */
+{
+  const cfg = resort.config || {};
+  const displayName = cfg.name || resort.name || '雪场';
+  document.title = `雪瞰 · ${displayName} 3D 雪场`;
+  const bp = document.getElementById('brandPlace'); if (bp && cfg.regionSlash) bp.textContent = cfg.regionSlash;
+  const hr = document.getElementById('headingRegion'); if (hr && cfg.region) hr.textContent = cfg.region;
+  const ht = document.getElementById('headingTitle');
+  if (ht && cfg.shortName && cfg.fullName) {
+    const rest = cfg.fullName.startsWith(cfg.shortName) ? cfg.fullName.slice(cfg.shortName.length) : '';
+    ht.innerHTML = rest ? `${cfg.shortName}<span>${rest}</span>` : cfg.fullName;
+  }
+  const hro = document.getElementById('headingRoman'); if (hro && cfg.roman) hro.textContent = cfg.roman;
+  const rr = document.getElementById('reliefRegion'); if (rr && cfg.region) rr.textContent = cfg.region;
+  const rrn = document.getElementById('reliefResortName'); if (rrn) rrn.textContent = displayName;
+  const rrr = document.getElementById('reliefRegisterResort'); if (rrr) rrr.textContent = displayName;
+  setLoadingStage(`正在展开${displayName}…`);
+}
 
 /* scene model: one shared terrain + per-trail line/profile, all from the handoff package */
 const {
@@ -47,11 +72,28 @@ function elevAtDist(tr, s) {
 
 /* ---------------- renderer / scene ---------------- */
 const canvas = document.getElementById('gl');
-const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
+let renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: !isMobile, powerPreference: isMobile ? 'default' : 'high-performance' });
+} catch (err) {
+  const loading = document.getElementById('loading');
+  if (loading) loading.innerHTML = '<div style="max-width:300px;text-align:center;line-height:1.7">当前浏览器暂不支持 WebGL 3D 渲染。<br><small style="opacity:.7">建议在系统自带浏览器（Safari / Chrome）中打开。</small><br><a href="./" style="display:inline-block;margin-top:12px;color:#d14428">返回首页</a></div>';
+  throw err;
+}
+canvas.addEventListener('webglcontextlost', e => {
+  e.preventDefault();
+  const t = document.getElementById('toast');
+  if (t) { t.textContent = '3D 画面暂时中断，正在恢复…'; t.hidden = false; }
+});
+canvas.addEventListener('webglcontextrestored', () => {
+  renderer.shadowMap.needsUpdate = true;
+  const t = document.getElementById('toast');
+  if (t) { t.textContent = '3D 画面已恢复'; setTimeout(() => { t.hidden = true; }, 1800); }
+});
 // Bloom, tilt-shift, speed blur, vignette and grain for every 3D frame on this page (see post.js).
-const post = createPost(renderer, { reduced: matchMedia('(prefers-reduced-motion: reduce)').matches }); post.warm();
+const post = createPost(renderer, { reduced: matchMedia('(prefers-reduced-motion: reduce)').matches, mobile: isMobile }); post.warm();
 let fxTurn=0;
-renderer.setPixelRatio(rec?Math.max(2,window.devicePixelRatio):Math.min(window.devicePixelRatio,matchMedia('(pointer:coarse)').matches?1.65:2));
+renderer.setPixelRatio(rec?Math.max(2,window.devicePixelRatio):Math.min(window.devicePixelRatio,isMobile?1.5:2));
 renderer.setSize(window.innerWidth, window.innerHeight);
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -70,7 +112,8 @@ scene.add(hemi);
 const SUN_TARGET = new THREE.Vector3(450, 100, -480);
 const sun = new THREE.DirectionalLight(0xfff1dc, 2.6);
 sun.castShadow = true;
-sun.shadow.mapSize.set(2048, 2048);
+const shadowRes = isMobile ? 1024 : 2048;
+sun.shadow.mapSize.set(shadowRes, shadowRes);
 sun.shadow.camera.left = -2300; sun.shadow.camera.right = 2300;
 sun.shadow.camera.top = 2300; sun.shadow.camera.bottom = -2300;
 sun.shadow.camera.near = 200; sun.shadow.camera.far = 7000;
@@ -297,17 +340,15 @@ for (const tr of trails) {
 /* ---------------- lifts (ground alignment + schematic cable) ---------------- */
 const liftGroup = new THREE.Group();
 scene.add(liftGroup);
-const LIFT_DEFS = [
-  { liftId: 'wanda-changbaishan--lift-shenshi', lineId: 'osm-way-669443676', short: '绅士索' },
-  { liftId: 'wanda-changbaishan--lift-baihu', lineId: 'osm-way-669443701', short: '白虎索' },
-];
+const LIFT_DEFS = (resort.config?.lifts || []).filter(def => profileById.has(def.lineId));
 const liftViews=new Map();
 for(const [i,def] of LIFT_DEFS.entries()){
   const pts=profileById.get(def.lineId).world_xyz_m.map(([x,y,z])=>new THREE.Vector3(x,heightAt(x,z),z));
-  const lift=createLift(pts,i===0?4:6,heightAt);
+  const seats = def.seats || (i===0?4:6);
+  const lift=createLift(pts,seats,heightAt);
   liftViews.set(def.short,lift);liftGroup.add(lift.group);
   const mid=lift.base.clone().lerp(lift.top,i===0?.49:.64);mid.y=heightAt(mid.x,mid.z)+30;
-  const lineLabel=addLabel(def.short+(i===0?' · 四人吊椅':' · 六人吊椅'),'lift line-name',mid,0,-10);lineLabel.el.dataset.liftName=def.short;
+  const lineLabel=addLabel(def.short+(seats===4?' · 四人吊椅':seats===6?' · 六人吊椅':' · 索道'),'lift line-name',mid,0,-10);lineLabel.el.dataset.liftName=def.short;
   for(const [key,p] of [['下站',lift.base],['上站',lift.top]]){
     const label=addLabel(def.short+' · '+key,'lift station',p.clone().add(new THREE.Vector3(0,12,0)));
     label.el.dataset.station=def.short+key;
@@ -328,18 +369,21 @@ function nearSkiArea(x,z) {
     return (x-a.x-t*dx)**2+(z-a.z-t*dz)**2 < 18**2;
   }));
 }
-const villageReady=Promise.all(['wanda-buildings','wanda-ground'].map(async layer=>{
-  const response=await fetch('real/'+layer+'.json');if(!response.ok)throw Error(layer+' '+response.status);
-  return response.json();
-})).then(([records,ways])=>{
-  developedGround=buildingsAndForecourts(records,ways);
-  const village=buildVillage(records,heightAt);
-  village.mesh.traverse(mesh=>{if(mesh.isMesh)villageParts.push([mesh,mesh.material]);});
-  setVillageMaterials(realOn);scene.add(village.mesh);hotelPos=village.hotel;
-  villageSurface=winterVillage(ways,heightAt,{X_MIN,X_MAX,Z_MIN,Z_MAX},nearSkiArea);
-  villageSurface.visible=realOn;scene.add(villageSurface);
-  if(hotelPos){const l=addLabel('长白山柏悦酒店','lift station',hotelPos);l.el.dataset.station='柏悦';}
-}).catch(err=>console.error(err));
+const villageAssets = resort.config?.assets;
+const villageReady = (villageAssets?.buildings && villageAssets?.ground)
+  ? Promise.all([villageAssets.buildings, villageAssets.ground].map(async url=>{
+      const response=await fetch(url);if(!response.ok)throw Error(url+' '+response.status);
+      return response.json();
+    })).then(([records,ways])=>{
+      developedGround=buildingsAndForecourts(records,ways);
+      const village=buildVillage(records,heightAt);
+      village.mesh.traverse(mesh=>{if(mesh.isMesh)villageParts.push([mesh,mesh.material]);});
+      setVillageMaterials(realOn);scene.add(village.mesh);hotelPos=village.hotel;
+      villageSurface=winterVillage(ways,heightAt,{X_MIN,X_MAX,Z_MIN,Z_MAX},nearSkiArea);
+      villageSurface.visible=realOn;scene.add(villageSurface);
+      if(hotelPos&&villageAssets.hotelLabel){const l=addLabel(villageAssets.hotelLabel,'lift station',hotelPos);l.el.dataset.station='柏悦';}
+    }).catch(err=>console.error(err))
+  : Promise.resolve();
 /* ---------------- scale reference kit (schematic, same dimensions on both trails) ---------------- */
 const rnd = i => { const x = Math.sin(i * 127.1 + 13.7) * 43758.5453; return x - Math.floor(x); };
 const refGroup = new THREE.Group();
@@ -425,7 +469,8 @@ function makeInstanced(geo, mat, items, yOffset = 0) {
 }
 
 // The base station is the geographic anchor for the end-of-run look.
-const landmarkTop=liftViews.get('白虎索').base.clone().add(new THREE.Vector3(0,7,0));
+const primaryLift = liftViews.get('白虎索') || [...liftViews.values()][0];
+const landmarkTop = (primaryLift ? primaryLift.base.clone() : trails[0].pts[trails[0].pts.length - 1].clone()).add(new THREE.Vector3(0, 7, 0));
 /* ---------------- beginner practice area: magic carpet + practice slope (3D 示意) ---------------- */
 const practice = createPractice({ scene, heightAt });
 const PRACTICE_CENTER = new THREE.Vector3(790, heightAt(790, 145), 145);
@@ -573,6 +618,7 @@ function ensureReal() {
   realPending = (async () => {
 
     try {
+      setLoadingStage(`正在载入${resort.config?.name || resort.name}雪景与林线…`);
       await villageReady;performance.mark('snow:assemble');
       realLayer = await createSnowLayer({
         scene, heightAt, trails, pathPoint, camera, canvas,
@@ -2213,7 +2259,35 @@ document.getElementById('surfaceMode').addEventListener('click',async()=>{
 });
 document.getElementById('switchTrail').addEventListener('click',()=>startCompare(state.selected==='e1'?'f2':'e1',state.s>=CMP.from&&state.s<=CMP.to?state.s:CMP.from,state.playing,true));
 document.getElementById('wholeRoute').addEventListener('click',()=>{state.seg=null;state.fullRoute=true;resetRun();syncHud();});
-document.getElementById('compareStart').addEventListener('click',()=>location.assign('validate.html?style=real&duo=1'));
+document.getElementById('compareStart').addEventListener('click',()=>location.assign(getResortEntryUrl(resort.resort_id,{duo:true})));
+async function shareCurrentView(){
+  const sel = reliefView?.active ? reliefView.getSelection?.() : null;
+  const trailKey = sel?.trail || state.selected || resort.config?.defaultTrail || 'e1';
+  const tr = trails.find(t=>t.key===trailKey) || trails[0];
+  const dist = sel?.at ?? (state.mode==='preview' ? Math.round(state.s) : null);
+  const relHref = getResortEntryUrl(resort.resort_id,
+    state.mode==='preview'
+      ? { trail: trailKey, preview: true, eye: isFP()?1.7:3.5, play: 0, s: dist ?? 320 }
+      : { trail: trailKey, relief: true, at: dist }
+  );
+  const shareUrl = new URL(relHref, location.href).href;
+  const title = `雪瞰 · ${resort.config?.name || resort.name}${tr ? ' ' + tr.name : ''}`;
+  const text = tr && dist != null
+    ? `滑之前先看一眼：${resort.config?.name || resort.name} ${tr.code} ${tr.name} ${Math.round(dist)} m 处坡面`
+    : `滑之前，先在手机上 3D 看一眼${resort.config?.name || resort.name}雪道坡度`;
+  if (navigator.share) {
+    try { await navigator.share({ title, text, url: shareUrl }); return; }
+    catch (err) { if (err?.name === 'AbortError') return; }
+  }
+  try {
+    await navigator.clipboard.writeText(shareUrl);
+    toast('已复制坡段链接，可直接发给雪友');
+  } catch {
+    prompt('复制下方链接分享给雪友：', shareUrl);
+  }
+}
+document.getElementById('shareBtn')?.addEventListener('click', shareCurrentView);
+document.getElementById('reliefShare')?.addEventListener('click', shareCurrentView);
 document.getElementById('stationBack').addEventListener('click',goHome);
 const moreTools=document.getElementById('fieldTools'),lightBox=document.getElementById('lightTools');
 function closeLightTools(){

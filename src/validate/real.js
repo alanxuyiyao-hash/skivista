@@ -17,9 +17,9 @@ export async function createRealLayer({ scene, heightAt, trails, pathPoint, came
   const [pineMeta, pineBuf, barkDiff, barkNor, barkArm, twigDiff, twigNor, twigArm, snowNor, snowRough] = await Promise.all([
     fetch(BASE + 'pine.json').then(r => r.json()),
     fetch(BASE + 'pine.bin').then(r => r.arrayBuffer()),
-    tex('bark_diff.jpg', true), tex('bark_nor.jpg'), tex('bark_arm.jpg'),
-    tex('twig_diff.jpg', true), tex('twig_nor.jpg'), tex('twig_arm.jpg'),
-    tex('snow_01_nor_gl_1k.jpg'), tex('snow_01_rough_1k.jpg'),
+    tex('bark_diff.webp', true), tex('bark_nor.webp'), tex('bark_arm.webp'),
+    tex('twig_diff.webp', true), tex('twig_nor.webp'), tex('twig_arm.webp'),
+    tex('snow_01_nor_gl_1k.webp'), tex('snow_01_rough_1k.webp'),
   ]);
 
   const group = new THREE.Group();

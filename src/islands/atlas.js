@@ -6,20 +6,16 @@ import {soundToggle} from '../fx/sound.js';
 soundToggle(document.querySelector('.atlas-head nav'));sfx.ambience(.45);
 const snow=snowfall(document.getElementById('snowfx'));cursor();
 const $=id=>document.getElementById(id);
-const featured={
-  'wanda-changbaishan':['长白山','Changbaishan','吉林 · 抚松','从白虎的坡肩，到小绅士的林间缓坡。'],
-  'wanlong':['万龙','Wanlong','河北 · 崇礼'],
-  'kekutuohai':['可可托海','Koktokay','新疆 · 富蕴'],
-  'beidahu':['北大湖','Beidahu','吉林 · 永吉'],
-  'yabuli-sun-mountain':['亚布力','Yabuli','黑龙江 · 尚志'],
-  'jikepulin':['吉克普林','Jikepulin','新疆 · 禾木'],
-  'thaiwoo':['太舞','Thaiwoo','河北 · 崇礼'],
-  'jiangjunshan':['将军山','Jiangjunshan','新疆 · 阿勒泰'],
-  'vanke-songhuahu':['松花湖','Songhua Lake','吉林 · 吉林市'],
-  'xiling-snowmountain':['西岭雪山','Xiling Snow Mountain','四川 · 大邑']
-};
-const prime='wanda-changbaishan';
-const covers={'wanda-changbaishan':'changbai-forest',wanlong:'wanlong-plate',kekutuohai:'koktokay-plate','vanke-songhuahu':'songhua-plate'};
+import {
+  DEFAULT_RESORT_ID,
+  FEATURED_ISLANDS as featured,
+  ISLAND_COVERS as covers,
+  RAIL_RESORT_IDS,
+  hasFull3DResort,
+  getResortConfig,
+  getResortEntryUrl,
+} from '../config/resorts.js';
+const prime = DEFAULT_RESORT_ID;
 const plate=p=>covers[p.id]&&'islands/'+covers[p.id]+'.webp';
 const order=Object.keys(featured), get=(p,i)=>featured[p.id]?.[i];
 const name=p=>get(p,0)||p.name;
@@ -127,9 +123,10 @@ function choose(id,save=true){
   if($('placeRoman').dataset.text!==roman){$('placeRoman').dataset.text=roman;scramble($('placeRoman'),roman.toUpperCase(),{duration:760});}
   fitRoman();
   $('placeNote').textContent=get(p,3)||[p.type==='indoor'?'室内雪馆':p.name!==name(p)?p.name:''].filter(Boolean).join('　·　')||scope(p);
-  $('enterText').textContent=p.id===prime?'进入全山':'查看雪场档案';
+  const is3D=hasFull3DResort(p.id);
+  $('enterText').textContent=is3D?'进入全山':'查看雪场档案';
   fitName();fitRoman();
-  $('venueAction').href=p.id===prime?'validate.html?style=real&trail=e1&relief=1'+(take?'&take=1':''):'?island='+encodeURIComponent(p.id)+'#details';
+  $('venueAction').href=is3D?getResortEntryUrl(p.id,{take}):'?island='+encodeURIComponent(p.id)+'#details';
   $('placeCount').textContent=String(current+1).padStart(2,'0')+' / '+index.length;
   $('buddyPrev').querySelector('span').textContent=name(last);$('buddyNext').querySelector('span').textContent=name(next);
   for(const [b,place] of [[$('buddyPrev'),last],[$('buddyNext'),next]]){
@@ -138,7 +135,7 @@ function choose(id,save=true){
   }
   if(showCover){
     const art=$('heroArt'),img=art.querySelector('img');img.src=plate(p);img.alt=name(p)+'的雪岛封面';
-    art.setAttribute('aria-label',(p.id===prime?'进入':'查看')+p.name);
+    art.setAttribute('aria-label',(is3D?'进入':'查看')+p.name);
   }
   $('heroArt').hidden=!showCover;$('heroArt').inert=!showCover;$('heroArt').classList.toggle('depart',!showCover);
   fleet?.select(id);syncRegion();
@@ -147,7 +144,7 @@ function choose(id,save=true){
 }
 function renderRail(){
   const rail=$('placesRail'),p=index[current];
-  const list=['wanda-changbaishan','wanlong','kekutuohai','beidahu','yabuli-sun-mountain','vanke-songhuahu','thaiwoo'].map(id=>byId.get(id)).filter(Boolean);
+  const list=RAIL_RESORT_IDS.map(id=>byId.get(id)).filter(Boolean);
   if(!list.includes(p))list.splice(3,0,p);
   rail.replaceChildren(...list.map((v)=>{
     const b=small('button');b.className='place-ticket';
@@ -175,7 +172,8 @@ detail.addEventListener('close',()=>{if(!detail.open)closeRegion();});
 $('regionMinus').onclick=()=>stage?.zoomBy(1/1.22);$('regionPlus').onclick=()=>stage?.zoomBy(1.22);
 function openDetail(trigger){
   const p=index[current];$('detailArea').textContent=region(p);$('detailName').textContent=p.name;
-  $('detailScope').textContent=[scope(p),status[p.status],p.id===prime?'可进入白虎和小绅士预习':'第一人称雪道尚待制作'].filter(Boolean).join('　·　');
+  const cfg=hasFull3DResort(p.id)?getResortConfig(p.id):null;
+  $('detailScope').textContent=[scope(p),status[p.status],cfg?(cfg.entryHint||'可进入 3D 雪场预习'):'3D 实景雪场待建 · 支持开源 DIY 接入'].filter(Boolean).join('　·　');
   const stats=$('detailsStats');stats.replaceChildren(...facts(p).map(([v,u,k])=>{const el=small('div'),num=small('strong',String(Math.round(v)));num.append(small('em',u));el.append(num,small('small',k));return el;}));stats.hidden=!stats.children.length;
   $('detailTrailsTitle').textContent=p.trails.length?'已收录雪道档案 · '+p.trails.length+' 条'+(p.paths?.length?'（其中 '+p.paths.length+' 段有线位）':''):'雪道资料待补';
   $('detailTrails').replaceChildren(...p.trails.map(([n,d])=>{const s=small('span',n);s.append(small('i',degree[d]||''));return s;}));
@@ -184,7 +182,7 @@ function openDetail(trigger){
 }
 let transitionTimer=0;
 function enter(trigger){
-  if(leaving)return;const p=index[current];if(p.id!==prime){openDetail(trigger);return;}
+  if(leaving)return;const p=index[current];if(!hasFull3DResort(p.id)){openDetail(trigger);return;}
   leaving=true;$('islandViewport').classList.add('departing');if(fleet?.enabled)fleet.enter();else stage?.enter();
   // The dive: the island rushes at the lens, the snow streaks past, black burns out to snow white.
   document.body.classList.add('diving');snow.warp();sfx.whoosh(.8,1.3);
@@ -274,8 +272,8 @@ function renderResults(){
   updateDial(found.map(([p])=>p),prov||indexArea||(n?'搜索结果':'全国收录'),indexArea,index[current]?.id);
   $('indexChangbai').hidden=Boolean(n||prov||indexArea);   // the featured way in belongs to the unfiltered national view only
   $('matchCount').textContent=found.length?(prov||indexArea||'全国')+' · '+found.length+' 家雪场':'0 家雪场';
-  const rows=found.map(([p])=>{const b=small('button');b.className='index-row';b.toggleAttribute('data-prime',p.id===prime);
-    const depth=p.id===prime?'可滑行':p.trails?.length?p.trails.length+' 条档案':p.land?'地形':'';
+  const rows=found.map(([p])=>{const b=small('button');b.className='index-row';const is3D=hasFull3DResort(p.id);b.toggleAttribute('data-prime',is3D);
+    const depth=is3D?'可滑行':p.trails?.length?p.trails.length+' 条档案':p.land?'地形':'';
     b.append(small('b',p.name),small('span',status[p.status]||region(p)));if(depth)b.append(small('em',depth));
     b.onclick=()=>selectFromIndex(p);return b;});
   if(!found.length){
@@ -291,7 +289,7 @@ $('openIndex').onclick=e=>openNational('',e.currentTarget);
 $('indexChangbai').addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();openedBy=$('venueAction');modal.close();choose(prime);enter($('venueAction'));});
 $('province').onchange=renderResults;$('islandSearch').addEventListener('input',renderResults);
 roll($('headCount'),index.length);roll($('censusCount'),index.length,{stagger:120});choose(index[current].id,false);
-if(location.hash==='#details'&&index[current].id!==prime)openDetail($('venueAction'));
+if(location.hash==='#details'&&!hasFull3DResort(index[current].id))openDetail($('venueAction'));
 const canvas=$('islandsCanvas');
 try{
   const r=await fetch('islands/relief.bin');if(!r.ok)throw Error('terrain');

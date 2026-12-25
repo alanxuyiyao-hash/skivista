@@ -13,10 +13,16 @@ function pass(fragmentShader, uniforms) {
   return { material, scene, uniforms };
 }
 
-export function createPost(renderer, { reduced = false } = {}) {
+export function createPost(renderer, { reduced = false, mobile = false } = {}) {
   const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
-  const opts = { type: THREE.HalfFloatType, depthBuffer: false };
-  const main = new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType, samples: 4 });
+  const cap = renderer.capabilities;
+  const hasHF = cap.isWebGL2
+    ? (renderer.extensions.has('EXT_color_buffer_float') || renderer.extensions.has('EXT_color_buffer_half_float'))
+    : renderer.extensions.has('EXT_color_buffer_half_float');
+  const rtType = hasHF ? THREE.HalfFloatType : THREE.UnsignedByteType;
+  const opts = { type: rtType, depthBuffer: false };
+  // Mobile WebGL (especially iOS Safari & WeChat WebView) can OOM or render black on 4x MSAA HalfFloat FBOs.
+  const main = new THREE.WebGLRenderTarget(1, 1, { type: rtType, samples: (!mobile && cap.isWebGL2) ? 4 : 0 });
   const half = [new THREE.WebGLRenderTarget(1, 1, opts), new THREE.WebGLRenderTarget(1, 1, opts)];
   const quarter = [new THREE.WebGLRenderTarget(1, 1, opts), new THREE.WebGLRenderTarget(1, 1, opts)];
 
@@ -95,15 +101,20 @@ export function createPost(renderer, { reduced = false } = {}) {
       if (!enabled) return;
       const now = performance.now(), k = 1 - Math.exp(-(now - last) / 1000 * 6); last = now;
       for (const key in target) current[key] += (target[key] - current[key]) * k;
-      // Soft copy (½ res): tilt-shift source.
-      copy.uniforms.src.value = main.texture; draw(copy, half[0]);
-      blur.uniforms.src.value = half[0].texture; blur.uniforms.step.value.set(1.6 / half[0].width, 0); draw(blur, half[1]);
-      blur.uniforms.src.value = half[1].texture; blur.uniforms.step.value.set(0, 1.6 / half[0].height); draw(blur, half[0]);
-      // Bloom (¼ res, two iterations).
-      bright.uniforms.src.value = main.texture; bright.uniforms.threshold.value = current.threshold; draw(bright, quarter[0]);
-      for (const r of [1, 2.2]) {
-        blur.uniforms.src.value = quarter[0].texture; blur.uniforms.step.value.set(r / quarter[0].width, 0); draw(blur, quarter[1]);
-        blur.uniforms.src.value = quarter[1].texture; blur.uniforms.step.value.set(0, r / quarter[0].height); draw(blur, quarter[0]);
+      // Soft copy (½ res): tilt-shift source (skip when tilt-shift is inactive).
+      if (current.tilt > 0.001) {
+        copy.uniforms.src.value = main.texture; draw(copy, half[0]);
+        blur.uniforms.src.value = half[0].texture; blur.uniforms.step.value.set(1.6 / half[0].width, 0); draw(blur, half[1]);
+        blur.uniforms.src.value = half[1].texture; blur.uniforms.step.value.set(0, 1.6 / half[0].height); draw(blur, half[0]);
+      }
+      // Bloom (¼ res): single pass on mobile, two passes on desktop.
+      if (current.bloom > 0.001) {
+        bright.uniforms.src.value = main.texture; bright.uniforms.threshold.value = current.threshold; draw(bright, quarter[0]);
+        const radii = mobile ? [1.5] : [1, 2.2];
+        for (const r of radii) {
+          blur.uniforms.src.value = quarter[0].texture; blur.uniforms.step.value.set(r / quarter[0].width, 0); draw(blur, quarter[1]);
+          blur.uniforms.src.value = quarter[1].texture; blur.uniforms.step.value.set(0, r / quarter[0].height); draw(blur, quarter[0]);
+        }
       }
       const u = grade.uniforms;
       u.scene.value = main.texture; u.soft.value = half[0].texture; u.glow.value = quarter[0].texture;
